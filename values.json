@@ -3707,7 +3707,7 @@
             "image": "/images/Hive_model_icy_crowned.webp",
             "acronyms": null,
             "demand": 3,
-            "last_updated": "2026-10-24T03:30:12.186Z",
+            "last_updated": "2026-11-29T03:04:18.622Z",
             "history": [
               {
                 "date": "2025-06-20",
@@ -4026,10 +4026,16 @@
                 "demand": 3,
                 "value_min": "46",
                 "value_max": "49"
+              },
+              {
+                "date": "2026-11-29",
+                "demand": 3,
+                "value_min": "43",
+                "value_max": "46"
               }
             ],
-            "value_min": "46",
-            "value_max": "49"
+            "value_min": "43",
+            "value_max": "46"
           },
           "Pink Hive Skin": {
             "image": "/images/Hive_model_basic_pink.webp",
