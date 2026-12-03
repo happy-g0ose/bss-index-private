@@ -18417,9 +18417,9 @@
     "name": "Розовые очки",
     "englishName": "Pink Shades",
     "category": "Биквипы",
-    "value": 2250.5,
+    "value": 1600.5,
     "valueLow": 1.0,
-    "valueHigh": 4500.0,
+    "valueHigh": 3200.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -18476,16 +18476,16 @@
           },
           {
             "rollName": "4★ Pot",
-            "valueLow": 14.0,
-            "valueHigh": 15.0,
-            "value": 14.5,
+            "valueLow": 13.0,
+            "valueHigh": 14.0,
+            "value": 13.5,
             "demand": "Высокий"
           },
           {
             "rollName": "5★ Pot",
-            "valueLow": 29.0,
-            "valueHigh": 31.0,
-            "value": 30.0,
+            "valueLow": 26.0,
+            "valueHigh": 29.0,
+            "value": 27.5,
             "demand": "Хайп"
           },
           {
@@ -18670,118 +18670,118 @@
         "rolls": [
           {
             "rollName": "{HB} 1 Scc + {HB} 10 Scp",
-            "valueLow": 860.0,
-            "valueHigh": 860.0,
-            "value": 860.0,
+            "valueLow": 625.0,
+            "valueHigh": 625.0,
+            "value": 625.0,
             "demand": "Хайп",
-            "valueText": ">=860",
+            "valueText": ">=625",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 11 Scp",
-            "valueLow": 1125.0,
-            "valueHigh": 1125.0,
-            "value": 1125.0,
+            "valueLow": 825.0,
+            "valueHigh": 825.0,
+            "value": 825.0,
             "demand": "Хайп",
-            "valueText": ">=1125",
+            "valueText": ">=825",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 12 Scp",
-            "valueLow": 1400.0,
-            "valueHigh": 1400.0,
-            "value": 1400.0,
+            "valueLow": 1025.0,
+            "valueHigh": 1025.0,
+            "value": 1025.0,
             "demand": "Хайп",
-            "valueText": ">=1400",
+            "valueText": ">=1025",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 13 Scp",
-            "valueLow": 1800.0,
-            "valueHigh": 1800.0,
-            "value": 1800.0,
+            "valueLow": 1425.0,
+            "valueHigh": 1425.0,
+            "value": 1425.0,
             "demand": "Хайп",
-            "valueText": ">=1800",
+            "valueText": ">=1425",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 14 Scp",
-            "valueLow": 2900.0,
-            "valueHigh": 2900.0,
-            "value": 2900.0,
+            "valueLow": 2050.0,
+            "valueHigh": 2050.0,
+            "value": 2050.0,
             "demand": "Хайп",
-            "valueText": ">=2900",
+            "valueText": ">=2050",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 15 Scp",
-            "valueLow": 4000.0,
-            "valueHigh": 4000.0,
-            "value": 4000.0,
+            "valueLow": 2975.0,
+            "valueHigh": 2975.0,
+            "value": 2975.0,
             "demand": "Хайп",
-            "valueText": ">=4000",
+            "valueText": ">=2975",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 2 Scp",
-            "valueLow": 32.0,
-            "valueHigh": 35.0,
-            "value": 33.5,
+            "valueLow": 26.0,
+            "valueHigh": 29.0,
+            "value": 27.5,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 3 Scp",
-            "valueLow": 66.0,
-            "valueHigh": 70.0,
-            "value": 68.0,
+            "valueLow": 45.0,
+            "valueHigh": 50.0,
+            "value": 47.5,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 4 Scp",
-            "valueLow": 102.0,
-            "valueHigh": 107.0,
-            "value": 104.5,
+            "valueLow": 69.0,
+            "valueHigh": 74.0,
+            "value": 71.5,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 5 Scp",
-            "valueLow": 155.0,
-            "valueHigh": 165.0,
-            "value": 160.0,
+            "valueLow": 110.0,
+            "valueHigh": 120.0,
+            "value": 115.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 6 Scp",
-            "valueLow": 230.0,
-            "valueHigh": 250.0,
-            "value": 240.0,
+            "valueLow": 205.0,
+            "valueHigh": 225.0,
+            "value": 215.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 7 Scp",
-            "valueLow": 380.0,
-            "valueHigh": 380.0,
-            "value": 380.0,
+            "valueLow": 300.0,
+            "valueHigh": 300.0,
+            "value": 300.0,
             "demand": "Хайп",
-            "valueText": ">=380",
+            "valueText": ">=300",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 8 Scp",
-            "valueLow": 490.0,
-            "valueHigh": 490.0,
-            "value": 490.0,
+            "valueLow": 370.0,
+            "valueHigh": 370.0,
+            "value": 370.0,
             "demand": "Хайп",
-            "valueText": ">=490",
+            "valueText": ">=370",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Scc + {HB} 9 Scp",
-            "valueLow": 650.0,
-            "valueHigh": 650.0,
-            "value": 650.0,
+            "valueLow": 485.0,
+            "valueHigh": 485.0,
+            "value": 485.0,
             "demand": "Хайп",
-            "valueText": ">=650",
+            "valueText": ">=485",
             "isFloor": true
           }
         ]
@@ -18791,95 +18791,104 @@
         "rolls": [
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 10 Scp",
-            "valueLow": 925.0,
-            "valueHigh": 925.0,
-            "value": 925.0,
+            "valueLow": 675.0,
+            "valueHigh": 675.0,
+            "value": 675.0,
             "demand": "Хайп",
-            "valueText": ">=925",
+            "valueText": ">=675",
             "isFloor": true
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 11 Scp",
-            "valueLow": 1200.0,
-            "valueHigh": 1200.0,
-            "value": 1200.0,
+            "valueLow": 900.0,
+            "valueHigh": 900.0,
+            "value": 900.0,
             "demand": "Хайп",
-            "valueText": ">=1200",
+            "valueText": ">=900",
             "isFloor": true
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 12 Scp",
-            "valueLow": 1500.0,
-            "valueHigh": 1500.0,
-            "value": 1500.0,
+            "valueLow": 1125.0,
+            "valueHigh": 1125.0,
+            "value": 1125.0,
             "demand": "Хайп",
-            "valueText": ">=1500",
+            "valueText": ">=1125",
             "isFloor": true
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 13 Scp",
-            "valueLow": 2000.0,
-            "valueHigh": 2000.0,
-            "value": 2000.0,
+            "valueLow": 1575.0,
+            "valueHigh": 1575.0,
+            "value": 1575.0,
             "demand": "Хайп",
-            "valueText": ">=2000",
+            "valueText": ">=1575",
             "isFloor": true
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 14 Scp",
-            "valueLow": 3250.0,
-            "valueHigh": 3250.0,
-            "value": 3250.0,
+            "valueLow": 2250.0,
+            "valueHigh": 2250.0,
+            "value": 2250.0,
             "demand": "Хайп",
-            "valueText": ">=3250",
+            "valueText": ">=2250",
             "isFloor": true
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 15 Scp",
-            "valueLow": 4500.0,
-            "valueHigh": 4500.0,
-            "value": 4500.0,
+            "valueLow": 3200.0,
+            "valueHigh": 3200.0,
+            "value": 3200.0,
             "demand": "Хайп",
-            "valueText": ">=4500",
+            "valueText": ">=3200",
             "isFloor": true
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 2 Scp",
-            "valueLow": 37.0,
-            "valueHigh": 40.0,
-            "value": 38.5,
+            "valueLow": 30.0,
+            "valueHigh": 33.0,
+            "value": 31.5,
             "demand": "Хайп"
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 3 Scp",
-            "valueLow": 71.0,
-            "valueHigh": 75.0,
-            "value": 73.0,
+            "valueLow": 50.0,
+            "valueHigh": 55.0,
+            "value": 52.5,
             "demand": "Хайп"
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 4 Scp",
-            "valueLow": 110.0,
-            "valueHigh": 115.0,
-            "value": 112.5,
+            "valueLow": 75.0,
+            "valueHigh": 80.0,
+            "value": 77.5,
             "demand": "Хайп"
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 5 Scp",
-            "valueLow": 165.0,
-            "valueHigh": 175.0,
-            "value": 170.0,
+            "valueLow": 125.0,
+            "valueHigh": 135.0,
+            "value": 130.0,
             "demand": "Хайп"
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 6 Scp",
-            "valueLow": 250.0,
-            "valueHigh": 270.0,
-            "value": 260.0,
+            "valueLow": 230.0,
+            "valueHigh": 250.0,
+            "value": 240.0,
             "demand": "Хайп"
           },
           {
             "rollName": "Focus + {HB} 1 Scc + {HB} 7 Scp",
+            "valueLow": 320.0,
+            "valueHigh": 320.0,
+            "value": 320.0,
+            "demand": "Хайп",
+            "valueText": ">=320",
+            "isFloor": true
+          },
+          {
+            "rollName": "Focus + {HB} 1 Scc + {HB} 8 Scp",
             "valueLow": 400.0,
             "valueHigh": 400.0,
             "value": 400.0,
@@ -18888,21 +18897,12 @@
             "isFloor": true
           },
           {
-            "rollName": "Focus + {HB} 1 Scc + {HB} 8 Scp",
-            "valueLow": 540.0,
-            "valueHigh": 540.0,
-            "value": 540.0,
-            "demand": "Хайп",
-            "valueText": ">=540",
-            "isFloor": true
-          },
-          {
             "rollName": "Focus + {HB} 1 Scc + {HB} 9 Scp",
-            "valueLow": 700.0,
-            "valueHigh": 700.0,
-            "value": 700.0,
+            "valueLow": 525.0,
+            "valueHigh": 525.0,
+            "value": 525.0,
             "demand": "Хайп",
-            "valueText": ">=700",
+            "valueText": ">=525",
             "isFloor": true
           }
         ]
@@ -21284,9 +21284,9 @@
           },
           {
             "rollName": "5★ Pot",
-            "valueLow": 19.0,
-            "valueHigh": 22.0,
-            "value": 20.5,
+            "valueLow": 18.0,
+            "valueHigh": 20.0,
+            "value": 19.0,
             "demand": "Хайп"
           },
           {
