@@ -13276,9 +13276,9 @@
     "name": "Cyan Hilted Sword",
     "englishName": "Cyan Hilted Sword",
     "category": "Разное",
-    "value": 5.25,
-    "valueLow": 5.0,
-    "valueHigh": 5.5,
+    "value": 4.25,
+    "valueLow": 4.0,
+    "valueHigh": 4.5,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(59, 130, 246, 0.25)",
@@ -13299,7 +13299,8 @@
       9.75,
       8.75,
       7.75,
-      5.25
+      5.25,
+      4.25
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_cyan_hilted_sword.webp",
     "historicalDates": [
@@ -13315,7 +13316,8 @@
       "2026-07-21",
       "2026-10-13",
       "2026-11-04",
-      "2026-11-18"
+      "2026-11-18",
+      "2026-12-03"
     ],
     "historicalDemand": [
       null,
@@ -13329,6 +13331,7 @@
       4,
       4,
       4,
+      3,
       3,
       3
     ]
@@ -17785,30 +17788,30 @@
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 16 Ptc",
-            "valueLow": 11.0,
-            "valueHigh": 12.0,
-            "value": 11.5,
+            "valueLow": 10.0,
+            "valueHigh": 11.0,
+            "value": 10.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 17 Ptc",
-            "valueLow": 31.0,
-            "valueHigh": 33.0,
-            "value": 32.0,
+            "valueLow": 27.0,
+            "valueHigh": 29.0,
+            "value": 28.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 18 Ptc",
-            "valueLow": 63.0,
-            "valueHigh": 66.0,
-            "value": 64.5,
+            "valueLow": 56.0,
+            "valueHigh": 60.0,
+            "value": 58.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 19 Ptc",
-            "valueLow": 125.0,
-            "valueHigh": 135.0,
-            "value": 130.0,
+            "valueLow": 110.0,
+            "valueHigh": 120.0,
+            "value": 115.0,
             "demand": "Низкий"
           },
           {
@@ -17836,30 +17839,30 @@
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 16 Ptc",
-            "valueLow": 13.0,
-            "valueHigh": 15.0,
-            "value": 14.0,
+            "valueLow": 12.0,
+            "valueHigh": 14.0,
+            "value": 13.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 17 Ptc",
-            "valueLow": 37.0,
-            "valueHigh": 39.0,
-            "value": 38.0,
+            "valueLow": 32.0,
+            "valueHigh": 34.0,
+            "value": 33.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 18 Ptc",
-            "valueLow": 75.0,
-            "valueHigh": 83.0,
-            "value": 79.0,
+            "valueLow": 68.0,
+            "valueHigh": 75.0,
+            "value": 71.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 19 Ptc",
-            "valueLow": 160.0,
-            "valueHigh": 175.0,
-            "value": 167.5,
+            "valueLow": 145.0,
+            "valueHigh": 155.0,
+            "value": 150.0,
             "demand": "Низкий"
           },
           {
@@ -17887,30 +17890,30 @@
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 16 Ptc",
-            "valueLow": 10.0,
-            "valueHigh": 10.5,
-            "value": 10.25,
+            "valueLow": 9.5,
+            "valueHigh": 10.0,
+            "value": 9.75,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 17 Ptc",
-            "valueLow": 26.0,
-            "valueHigh": 28.0,
-            "value": 27.0,
+            "valueLow": 22.0,
+            "valueHigh": 24.0,
+            "value": 23.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 18 Ptc",
-            "valueLow": 53.0,
-            "valueHigh": 56.0,
-            "value": 54.5,
+            "valueLow": 48.0,
+            "valueHigh": 51.0,
+            "value": 49.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 19 Ptc",
-            "valueLow": 100.0,
-            "valueHigh": 110.0,
-            "value": 105.0,
+            "valueLow": 90.0,
+            "valueHigh": 100.0,
+            "value": 95.0,
             "demand": "Низкий"
           },
           {
@@ -17938,30 +17941,30 @@
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 16 Ptc",
-            "valueLow": 9.5,
-            "valueHigh": 10.0,
-            "value": 9.75,
+            "valueLow": 9.0,
+            "valueHigh": 9.5,
+            "value": 9.25,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 17 Ptc",
-            "valueLow": 22.0,
-            "valueHigh": 24.0,
-            "value": 23.0,
+            "valueLow": 19.0,
+            "valueHigh": 21.0,
+            "value": 20.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 18 Ptc",
-            "valueLow": 46.0,
-            "valueHigh": 48.0,
-            "value": 47.0,
+            "valueLow": 42.0,
+            "valueHigh": 44.0,
+            "value": 43.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 19 Ptc",
-            "valueLow": 80.0,
-            "valueHigh": 90.0,
-            "value": 85.0,
+            "valueLow": 70.0,
+            "valueHigh": 80.0,
+            "value": 75.0,
             "demand": "Низкий"
           },
           {
@@ -17994,30 +17997,30 @@
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 16 Ptc + 1 Ar",
-            "valueLow": 12.0,
-            "valueHigh": 14.0,
-            "value": 13.0,
+            "valueLow": 11.0,
+            "valueHigh": 13.0,
+            "value": 12.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 17 Ptc + 1 Ar",
-            "valueLow": 34.0,
-            "valueHigh": 37.0,
-            "value": 35.5,
+            "valueLow": 30.0,
+            "valueHigh": 32.0,
+            "value": 31.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 18 Ptc + 1 Ar",
-            "valueLow": 73.0,
-            "valueHigh": 77.0,
-            "value": 75.0,
+            "valueLow": 65.0,
+            "valueHigh": 70.0,
+            "value": 67.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 19 Ptc + 1 Ar",
-            "valueLow": 145.0,
-            "valueHigh": 160.0,
-            "value": 152.5,
+            "valueLow": 130.0,
+            "valueHigh": 145.0,
+            "value": 137.5,
             "demand": "Низкий"
           },
           {
@@ -18045,30 +18048,30 @@
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 16 Ptc + 1 Ar",
-            "valueLow": 16.0,
-            "valueHigh": 18.0,
-            "value": 17.0,
+            "valueLow": 13.0,
+            "valueHigh": 15.0,
+            "value": 14.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 17 Ptc + 1 Ar",
-            "valueLow": 42.0,
-            "valueHigh": 46.0,
-            "value": 44.0,
+            "valueLow": 38.0,
+            "valueHigh": 41.0,
+            "value": 39.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 18 Ptc + 1 Ar",
-            "valueLow": 98.0,
-            "valueHigh": 106.0,
-            "value": 102.0,
-            "demand": "Низкий"
+            "valueLow": 88.0,
+            "valueHigh": 97.0,
+            "value": 92.5,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 19 Ptc + 1 Ar",
-            "valueLow": 180.0,
-            "valueHigh": 200.0,
-            "value": 190.0,
+            "valueLow": 160.0,
+            "valueHigh": 180.0,
+            "value": 170.0,
             "demand": "Низкий"
           },
           {
@@ -18096,30 +18099,30 @@
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 16 Ptc + 1 Ar",
-            "valueLow": 11.0,
-            "valueHigh": 11.5,
-            "value": 11.25,
+            "valueLow": 10.5,
+            "valueHigh": 11.0,
+            "value": 10.75,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 17 Ptc + 1 Ar",
-            "valueLow": 28.0,
-            "valueHigh": 30.0,
-            "value": 29.0,
+            "valueLow": 24.0,
+            "valueHigh": 26.0,
+            "value": 25.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 18 Ptc + 1 Ar",
-            "valueLow": 59.0,
-            "valueHigh": 63.0,
-            "value": 61.0,
+            "valueLow": 53.0,
+            "valueHigh": 57.0,
+            "value": 55.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 19 Ptc + 1 Ar",
-            "valueLow": 115.0,
-            "valueHigh": 125.0,
-            "value": 120.0,
+            "valueLow": 100.0,
+            "valueHigh": 110.0,
+            "value": 105.0,
             "demand": "Низкий"
           },
           {
@@ -18147,30 +18150,30 @@
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 16 Ptc + 1 Ar",
-            "valueLow": 10.0,
-            "valueHigh": 10.5,
-            "value": 10.25,
+            "valueLow": 9.5,
+            "valueHigh": 10.0,
+            "value": 9.75,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 17 Ptc + 1 Ar",
-            "valueLow": 23.0,
-            "valueHigh": 26.0,
-            "value": 24.5,
+            "valueLow": 20.0,
+            "valueHigh": 22.0,
+            "value": 21.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 18 Ptc + 1 Ar",
-            "valueLow": 49.0,
-            "valueHigh": 51.0,
-            "value": 50.0,
+            "valueLow": 44.0,
+            "valueHigh": 46.0,
+            "value": 45.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 19 Ptc + 1 Ar",
-            "valueLow": 95.0,
-            "valueHigh": 105.0,
-            "value": 100.0,
+            "valueLow": 85.0,
+            "valueHigh": 95.0,
+            "value": 90.0,
             "demand": "Низкий"
           },
           {
@@ -18203,30 +18206,30 @@
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 16 Ptc + 2 Ar",
-            "valueLow": 15.0,
-            "valueHigh": 17.0,
-            "value": 16.0,
+            "valueLow": 13.0,
+            "valueHigh": 15.0,
+            "value": 14.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 17 Ptc + 2 Ar",
-            "valueLow": 40.0,
-            "valueHigh": 44.0,
-            "value": 42.0,
+            "valueLow": 36.0,
+            "valueHigh": 40.0,
+            "value": 38.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 18 Ptc + 2 Ar",
-            "valueLow": 94.0,
-            "valueHigh": 102.0,
-            "value": 98.0,
+            "valueLow": 83.0,
+            "valueHigh": 91.0,
+            "value": 87.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 19 Ptc + 2 Ar",
-            "valueLow": 185.0,
-            "valueHigh": 205.0,
-            "value": 195.0,
+            "valueLow": 165.0,
+            "valueHigh": 185.0,
+            "value": 175.0,
             "demand": "Низкий"
           },
           {
@@ -18245,30 +18248,30 @@
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 16 Ptc + 2 Ar",
-            "valueLow": 21.0,
-            "valueHigh": 23.0,
-            "value": 22.0,
+            "valueLow": 19.0,
+            "valueHigh": 21.0,
+            "value": 20.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 17 Ptc + 2 Ar",
-            "valueLow": 54.0,
-            "valueHigh": 58.0,
-            "value": 56.0,
+            "valueLow": 48.0,
+            "valueHigh": 52.0,
+            "value": 50.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 18 Ptc + 2 Ar",
-            "valueLow": 125.0,
-            "valueHigh": 135.0,
-            "value": 130.0,
+            "valueLow": 110.0,
+            "valueHigh": 120.0,
+            "value": 115.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 19 Ptc + 2 Ar",
-            "valueLow": 250.0,
-            "valueHigh": 270.0,
-            "value": 260.0,
+            "valueLow": 220.0,
+            "valueHigh": 240.0,
+            "value": 230.0,
             "demand": "Низкий"
           },
           {
@@ -18287,30 +18290,30 @@
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 16 Ptc + 2 Ar",
-            "valueLow": 12.0,
-            "valueHigh": 14.0,
-            "value": 13.0,
-            "demand": "Средний"
+            "valueLow": 11.0,
+            "valueHigh": 13.0,
+            "value": 12.0,
+            "demand": "Высокий"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 17 Ptc + 2 Ar",
-            "valueLow": 33.0,
-            "valueHigh": 36.0,
-            "value": 34.5,
+            "valueLow": 28.0,
+            "valueHigh": 31.0,
+            "value": 29.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 18 Ptc + 2 Ar",
-            "valueLow": 72.0,
-            "valueHigh": 76.0,
-            "value": 74.0,
+            "valueLow": 65.0,
+            "valueHigh": 70.0,
+            "value": 67.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 19 Ptc + 2 Ar",
-            "valueLow": 135.0,
-            "valueHigh": 150.0,
-            "value": 142.5,
+            "valueLow": 120.0,
+            "valueHigh": 135.0,
+            "value": 127.5,
             "demand": "Низкий"
           },
           {
@@ -18329,30 +18332,30 @@
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 16 Ptc + 2 Ar",
-            "valueLow": 11.0,
-            "valueHigh": 12.0,
-            "value": 11.5,
+            "valueLow": 10.0,
+            "valueHigh": 11.0,
+            "value": 10.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 17 Ptc + 2 Ar",
-            "valueLow": 27.0,
-            "valueHigh": 29.0,
-            "value": 28.0,
+            "valueLow": 23.0,
+            "valueHigh": 24.0,
+            "value": 23.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 18 Ptc + 2 Ar",
-            "valueLow": 57.0,
-            "valueHigh": 61.0,
-            "value": 59.0,
+            "valueLow": 51.0,
+            "valueHigh": 55.0,
+            "value": 53.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 19 Ptc + 2 Ar",
-            "valueLow": 115.0,
-            "valueHigh": 125.0,
-            "value": 120.0,
+            "valueLow": 100.0,
+            "valueHigh": 110.0,
+            "value": 105.0,
             "demand": "Низкий"
           }
         ]
@@ -20097,9 +20100,9 @@
     "name": "Смайлик",
     "englishName": "Smiley Sticker",
     "category": "Биквипы",
-    "value": 112.5,
+    "value": 117.5,
     "valueLow": 0.0,
-    "valueHigh": 225.0,
+    "valueHigh": 235.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -20128,100 +20131,100 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Honey Mark + 10 Md",
-            "valueLow": 92.0,
-            "valueHigh": 95.0,
-            "value": 93.5,
+            "valueLow": 97.0,
+            "valueHigh": 100.0,
+            "value": 98.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + 11 Md",
-            "valueLow": 96.0,
-            "valueHigh": 100.0,
-            "value": 98.0,
+            "valueLow": 101.0,
+            "valueHigh": 106.0,
+            "value": 103.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + 12 Md",
-            "valueLow": 101.0,
-            "valueHigh": 105.0,
-            "value": 103.0,
+            "valueLow": 106.0,
+            "valueHigh": 111.0,
+            "value": 108.5,
             "demand": "Средний"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + 13 Md",
-            "valueLow": 106.0,
-            "valueHigh": 112.0,
-            "value": 109.0,
+            "valueLow": 112.0,
+            "valueHigh": 117.0,
+            "value": 114.5,
             "demand": "Средний"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + 14 Md",
-            "valueLow": 113.0,
-            "valueHigh": 120.0,
-            "value": 116.5,
+            "valueLow": 118.0,
+            "valueHigh": 125.0,
+            "value": 121.5,
             "demand": "Средний"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + 7 Md",
-            "valueLow": 80.0,
-            "valueHigh": 83.0,
-            "value": 81.5,
+            "valueLow": 85.0,
+            "valueHigh": 88.0,
+            "value": 86.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + 8 Md",
-            "valueLow": 84.0,
-            "valueHigh": 87.0,
-            "value": 85.5,
+            "valueLow": 89.0,
+            "valueHigh": 92.0,
+            "value": 90.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + 9 Md",
-            "valueLow": 88.0,
-            "valueHigh": 91.0,
-            "value": 89.5,
+            "valueLow": 93.0,
+            "valueHigh": 96.0,
+            "value": 94.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + {HB} 1 Md + 10 Md",
-            "valueLow": 174.0,
-            "valueHigh": 181.0,
-            "value": 177.5,
+            "valueLow": 192.0,
+            "valueHigh": 200.0,
+            "value": 196.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + {HB} 1 Md + 11 Md (Full Waxed)",
-            "valueLow": 188.0,
-            "valueHigh": 195.0,
-            "value": 191.5,
+            "valueLow": 205.0,
+            "valueHigh": 215.0,
+            "value": 210.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + {HB} 1 Md + 12 Md",
-            "valueLow": 215.0,
-            "valueHigh": 225.0,
-            "value": 220.0,
+            "valueLow": 225.0,
+            "valueHigh": 235.0,
+            "value": 230.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + {HB} 1 Md + 8 Md",
-            "valueLow": 154.0,
-            "valueHigh": 159.0,
-            "value": 156.5,
+            "valueLow": 170.0,
+            "valueHigh": 176.0,
+            "value": 173.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + {HB} 1 Md + 9 Md",
-            "valueLow": 163.0,
-            "valueHigh": 169.0,
-            "value": 166.0,
+            "valueLow": 181.0,
+            "valueHigh": 187.0,
+            "value": 184.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + {HB} 1 Md + ≤ 7 Md",
-            "valueLow": 145.0,
-            "valueHigh": 150.0,
-            "value": 147.5,
+            "valueLow": 160.0,
+            "valueHigh": 165.0,
+            "value": 162.5,
             "demand": "Низкий"
           },
           {
@@ -20236,19 +20239,19 @@
           {
             "rollName": "{+Ability from wax} Honey Mark + ≤ 6 Md",
             "valueLow": 0.0,
-            "valueHigh": 80.0,
-            "value": 40.0,
+            "valueHigh": 85.0,
+            "value": 42.5,
             "demand": "Высокий",
-            "valueText": "<=80",
+            "valueText": "<=85",
             "isFloor": false
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + ≥ 15 Md",
-            "valueLow": 130.0,
-            "valueHigh": 130.0,
-            "value": 130.0,
+            "valueLow": 135.0,
+            "valueHigh": 135.0,
+            "value": 135.0,
             "demand": "Средний",
-            "valueText": ">=130",
+            "valueText": ">=135",
             "isFloor": true
           }
         ]
