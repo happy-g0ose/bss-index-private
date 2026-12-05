@@ -14411,11 +14411,11 @@
           "Turpentine": {
             "image": "/images/turpentine_1782326222267_7ad87885.webp",
             "acronyms": "Turp",
-            "note": null,
-            "last_updated": "2026-10-11T20:55:31.553Z",
+            "note": "Some turpentine sellers may charge higher rates per turpentine due to having an established and loyal customer base. Many players are willing to pay these premiums because of the trust those sellers have built within the community.",
+            "last_updated": "2026-12-04T23:25:44.056Z",
             "demand": 5,
             "value_min": "1.5",
-            "value_max": "2.5",
+            "value_max": "2",
             "history": [
               {
                 "date": "2026-10-09",
@@ -14428,6 +14428,12 @@
                 "demand": 5,
                 "value_min": "1.5",
                 "value_max": "2.5"
+              },
+              {
+                "date": "2026-12-04",
+                "demand": 5,
+                "value_min": "1.5",
+                "value_max": "2"
               }
             ]
           }
@@ -17552,8 +17558,8 @@
       "image": "/images/Autumn_Sunhat.png",
       "acronyms": null,
       "is_beesmas": false,
-      "note": null,
-      "last_updated": "2026-11-30T01:26:20.040Z",
+      "note": "High {HB} capacity may increase the value of sunhats. Current values do not factor this in.",
+      "last_updated": "2026-12-04T23:27:04.614Z",
       "stat_groups": {
         "White Field Capacity (Full Waxed)": {
           "10 Wfc": {
@@ -24171,8 +24177,8 @@
       "image": "/images/Electric_Candle.png",
       "acronyms": null,
       "is_beesmas": true,
-      "note": null,
-      "last_updated": "2026-06-21T17:53:35.085Z",
+      "note": "All Electric Candles are considered worthless, as they serve no purpose.",
+      "last_updated": "2026-12-04T23:27:54.927Z",
       "stat_groups": {
         "Base (Full Waxed)": {
           "Base": {
@@ -31658,8 +31664,8 @@
       "image": "/images/Pink_Eraser.png",
       "acronyms": null,
       "is_beesmas": false,
-      "note": null,
-      "last_updated": "2026-06-21T17:53:35.115Z",
+      "note": "All Pink Erasers are considered worthless, as they serve no purpose.",
+      "last_updated": "2026-12-04T23:28:32.529Z",
       "stat_groups": {
         "Honey From Instant Conversion (Full Waxed)": {
           "{HB} Honey From Instant Conversion": {
@@ -34743,131 +34749,6 @@
       "note": "BGP and RP values are currently outdated.",
       "last_updated": "2026-12-03T02:27:33.929Z",
       "stat_groups": {
-        "Bee Gather Pollen (Full Waxed)": {
-          "{HB} 10 Bgp": {
-            "demand": 1,
-            "value_min": "3",
-            "value_max": "4",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "3",
-                "value_max": "4"
-              }
-            ]
-          },
-          "{HB} 11 Bgp": {
-            "demand": 1,
-            "value_min": "5",
-            "value_max": "6",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "5",
-                "value_max": "6"
-              }
-            ]
-          },
-          "{HB} 12 Bgp": {
-            "demand": 1,
-            "value_min": "8",
-            "value_max": "9",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "8",
-                "value_max": "9"
-              }
-            ]
-          },
-          "{HB} 13 Bgp": {
-            "demand": 1,
-            "value_min": "12",
-            "value_max": "14",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "12",
-                "value_max": "14"
-              }
-            ]
-          },
-          "{HB} 14 Bgp": {
-            "demand": 1,
-            "value_min": "17",
-            "value_max": "19",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "17",
-                "value_max": "19"
-              }
-            ]
-          },
-          "{HB} 15 Bgp": {
-            "demand": 1,
-            "value_min": "25",
-            "value_max": "25",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "25",
-                "value_max": "25"
-              }
-            ]
-          },
-          "{HB} 6 Bgp": {
-            "demand": 1,
-            "value_min": "0.5",
-            "value_max": "0.75",
-            "history": []
-          },
-          "{HB} 7 Bgp": {
-            "demand": 1,
-            "value_min": "0.75",
-            "value_max": "1",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "0.75",
-                "value_max": "1"
-              }
-            ]
-          },
-          "{HB} 8 Bgp": {
-            "demand": 1,
-            "value_min": "1",
-            "value_max": "1.5",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "1",
-                "value_max": "1.5"
-              }
-            ]
-          },
-          "{HB} 9 Bgp": {
-            "demand": 1,
-            "value_min": "1.5",
-            "value_max": "2",
-            "history": [
-              {
-                "date": "2026-03-26",
-                "demand": 0,
-                "value_min": "1.5",
-                "value_max": "2"
-              }
-            ]
-          }
-        },
         "Potential (Unwaxed)": {
           "4★ Pot": {
             "demand": 3,

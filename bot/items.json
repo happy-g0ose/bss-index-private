@@ -18924,91 +18924,20 @@
     "valueLow": 0.5,
     "valueHigh": 340.0,
     "demand": "Низкий",
-    "stability": "Стабильно",
+    "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
     "historicalPrices": [
-      3.5
+      2.75,
+      3.75,
+      3.25
     ],
     "historicalDates": [
-      "2026-03-26"
+      "2026-03-26",
+      "2026-04-15",
+      "2026-05-01"
     ],
     "image": "https://bssmvalues.com/images/Poinsettia.png",
     "beequipData": [
-      {
-        "groupName": "Bee Gather Pollen (Full Waxed)",
-        "rolls": [
-          {
-            "rollName": "{HB} 10 Bgp",
-            "valueLow": 3.0,
-            "valueHigh": 4.0,
-            "value": 3.5,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 11 Bgp",
-            "valueLow": 5.0,
-            "valueHigh": 6.0,
-            "value": 5.5,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 12 Bgp",
-            "valueLow": 8.0,
-            "valueHigh": 9.0,
-            "value": 8.5,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 13 Bgp",
-            "valueLow": 12.0,
-            "valueHigh": 14.0,
-            "value": 13.0,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 14 Bgp",
-            "valueLow": 17.0,
-            "valueHigh": 19.0,
-            "value": 18.0,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 15 Bgp",
-            "valueLow": 25.0,
-            "valueHigh": 25.0,
-            "value": 25.0,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 6 Bgp",
-            "valueLow": 0.5,
-            "valueHigh": 0.75,
-            "value": 0.625,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 7 Bgp",
-            "valueLow": 0.75,
-            "valueHigh": 1.0,
-            "value": 0.875,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 8 Bgp",
-            "valueLow": 1.0,
-            "valueHigh": 1.5,
-            "value": 1.25,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 9 Bgp",
-            "valueLow": 1.5,
-            "valueHigh": 2.0,
-            "value": 1.75,
-            "demand": "Низкий"
-          }
-        ]
-      },
       {
         "groupName": "Potential (Unwaxed)",
         "rolls": [
@@ -19650,7 +19579,9 @@
       }
     ],
     "historicalDemand": [
-      0
+      0,
+      0,
+      3
     ]
   },
   {
