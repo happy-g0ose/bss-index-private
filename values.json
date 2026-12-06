@@ -35929,7 +35929,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-11-29T20:00:37.962Z",
+      "last_updated": "2026-12-06T07:19:09.635Z",
       "stat_groups": {
         "Baby Love (Full Waxed)": {
           "{+Ability from wax} Baby Love": {
@@ -36015,8 +36015,8 @@
         "Bond From Treats (Full Waxed)": {
           "{HB} 1 Bond from Treats": {
             "demand": 3,
-            "value_min": "100",
-            "value_max": "110",
+            "value_min": "90",
+            "value_max": "100",
             "history": [
               {
                 "date": "2026-03-09",
@@ -36065,6 +36065,12 @@
                 "demand": 3,
                 "value_min": "100",
                 "value_max": "110"
+              },
+              {
+                "date": "2026-12-06",
+                "demand": 3,
+                "value_min": "90",
+                "value_max": "100"
               }
             ]
           }

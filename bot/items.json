@@ -19644,9 +19644,9 @@
         "rolls": [
           {
             "rollName": "{HB} 1 Bond from Treats",
-            "valueLow": 100.0,
-            "valueHigh": 110.0,
-            "value": 105.0,
+            "valueLow": 90.0,
+            "valueHigh": 100.0,
+            "value": 95.0,
             "demand": "Средний"
           }
         ]
