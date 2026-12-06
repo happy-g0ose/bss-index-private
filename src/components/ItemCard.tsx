@@ -17,9 +17,10 @@ interface ItemCardProps {
   lang: Language;
   searchQuery?: string;
   showWeekBadge?: boolean;
+  showSparkline?: boolean;
 }
 
-export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, index: _index, lang, searchQuery, showWeekBadge = true }: ItemCardProps) {
+export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, index: _index, lang, searchQuery, showWeekBadge = true, showSparkline = true }: ItemCardProps) {
   const [coords, setCoords] = useState({ x: 0, y: 0 });
 
   const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
@@ -96,6 +97,31 @@ export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, in
   // computed once at build time in scripts/lib/change.cjs and shipped with the
   // data, so every surface shows the same number.
   const weekChange = showWeekBadge ? (item.change7d ?? null) : null;
+
+  // Tiny trend line for the card: the last 14 snapshots, min/max scaled.
+  // It is decoration, not a precise chart — the modal has the real one — but
+  // it lets the eye spot a spike while scrolling the grid.
+  const spark = (() => {
+    // Beequips are not priced like stickers (their value lives in the rolls),
+    // so a price trend line there is noise — the user asked to drop it.
+    if (!showSparkline || item.category === 'Биквипы') return null;
+    const prices = (item.historicalPrices || []).filter(
+      (v): v is number => typeof v === 'number' && Number.isFinite(v)
+    );
+    if (prices.length < 3) return null;
+    const pts = prices.slice(-14);
+    const lo = Math.min(...pts);
+    const hi = Math.max(...pts);
+    const span = hi - lo || 1;
+    const path = pts
+      .map((v, i) => {
+        const x = (i / (pts.length - 1)) * 100;
+        const y = 19 - ((v - lo) / span) * 16;
+        return (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+      })
+      .join(' ');
+    return { path, up: pts[pts.length - 1] >= pts[0] };
+  })();
 
   // Custom vector background illustration matching categories
   const renderItemIllustration = () => {
@@ -201,6 +227,23 @@ export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, in
           )}
         </div>
       </div>
+
+      {/* Sparkline: last 14 snapshots */}
+      {spark && (
+        <div className="relative z-10 -mt-1 mb-1 select-none" aria-hidden="true">
+          <svg viewBox="0 0 100 22" preserveAspectRatio="none" className="w-full h-[22px] opacity-75">
+            <path
+              d={spark.path}
+              fill="none"
+              stroke={spark.up ? '#34d399' : '#fb7185'}
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              vectorEffect="non-scaling-stroke"
+            />
+          </svg>
+        </div>
+      )}
 
       {/* Stats and Calculator triggers */}
       <div className="relative z-10 pt-4 border-t border-white/5 space-y-4">

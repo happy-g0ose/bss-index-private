@@ -1,7 +1,7 @@
 {
-  "timestamp": 1793169597698,
-  "version": "2.2.0",
-  "message": "feat: remove copy-link button, improve date display on item pages",
-  "author": "BSS Index Developer",
-  "sha": "238d941312f6ab3610e57dfe4ce0eacddb4e6773"
+  "timestamp": 1796530524716,
+  "version": "2.5.0",
+  "message": "fix(seo): drop duplicate urls from the sitemap",
+  "author": "happy goose",
+  "sha": "8cb5f173c52e604261a82af449c95d4fd4d074a7"
 }

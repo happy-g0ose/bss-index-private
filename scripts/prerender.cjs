@@ -92,6 +92,17 @@ function fmtValue(v) {
   return String(Number(v.toFixed(2)));
 }
 
+/**
+ * "0.03 – 0.05", but just "0.05" when the source has no lower bound. A missing
+ * low used to render as "— – 0.05", which reads like broken data on the page.
+ */
+function valueRangeOf(low, high) {
+  const lo = Number(low) || 0;
+  const hi = Number(high) || 0;
+  if (!hi || lo === hi) return '';
+  return lo > 0 ? `${fmtValue(lo)} – ${fmtValue(hi)}` : fmtValue(hi);
+}
+
 function buildSeoFields(item, lang) {
   const en = lang === 'en';
   const isBeequip = item.category === 'Биквипы';
@@ -109,15 +120,16 @@ function buildSeoFields(item, lang) {
       ? `${displayName} — цена и роллы биквипа Bee Swarm Simulator`
       : `${displayName} — цена в Bee Swarm Simulator`;
 
+  const range = valueRangeOf(item.valueLow, item.valueHigh);
   let description;
   if (en) {
     description = isBeequip
-      ? `${item.englishName}: ${fmtValue(item.value)}★${item.valueLow !== item.valueHigh ? ` (${fmtValue(item.valueLow)}–${fmtValue(item.valueHigh)})` : ''}. Demand: ${demandEn}. Category: ${categoryEn}.`
-      : `${item.englishName}: ${fmtValue(item.value)}★${item.valueLow !== item.valueHigh ? ` (${fmtValue(item.valueLow)}–${fmtValue(item.valueHigh)})` : ''}. Demand: ${demandEn}. Category: ${categoryEn}.`;
+      ? `${item.englishName}: ${fmtValue(item.value)}★${range ? ` (${range})` : ''}. Demand: ${demandEn}. Category: ${categoryEn}.`
+      : `${item.englishName}: ${fmtValue(item.value)}★${range ? ` (${range})` : ''}. Demand: ${demandEn}. Category: ${categoryEn}.`;
   } else {
     description = isBeequip
-      ? `${displayName}: ${fmtValue(item.value)}★${item.valueLow !== item.valueHigh ? ` (${fmtValue(item.valueLow)}–${fmtValue(item.valueHigh)})` : ''}. Спрос: ${demandRu}. Категория: ${categoryRu}.`
-      : `${displayName}: ${fmtValue(item.value)}★${item.valueLow !== item.valueHigh ? ` (${fmtValue(item.valueLow)}–${fmtValue(item.valueHigh)})` : ''}. Спрос: ${demandRu}. Категория: ${categoryRu}.`;
+      ? `${displayName}: ${fmtValue(item.value)}★${range ? ` (${range})` : ''}. Спрос: ${demandRu}. Категория: ${categoryRu}.`
+      : `${displayName}: ${fmtValue(item.value)}★${range ? ` (${range})` : ''}. Спрос: ${demandRu}. Категория: ${categoryRu}.`;
   }
 
   const keywords = en
@@ -145,7 +157,7 @@ function buildSeoFields(item, lang) {
     demandEn,
     demand: en ? demandEn : demandRu,
     stability: en ? ({ 'Растет': 'Rising', 'Падает': 'Falling', 'Стабильно': 'Stable' }[item.stability] || item.stability) : item.stability,
-    valueLowText: item.valueLow !== item.valueHigh ? `${fmtValue(item.valueLow)} – ${fmtValue(item.valueHigh)}★` : '',
+    valueLowText: range ? `${range}★` : '',
   };
 }
 
@@ -183,6 +195,56 @@ function buildJsonLd(item, url, seo) {
   return payload;
 }
 
+/**
+ * Catmull-Rom spline rendered as cubic Béziers — the same curve the in-app
+ * modal uses, so the server-rendered chart and the React chart agree.
+ *
+ * Points are [x, y] pairs already in viewBox space. Nothing is interpolated
+ * into the data: the snapshots stay exactly where they are, only the segment
+ * between two of them is drawn as a curve instead of a straight line.
+ */
+function smoothPath(points, tension = 0.18) {
+  if (!points.length) return '';
+  if (points.length < 3) {
+    return 'M ' + points.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join(' L ');
+  }
+  let d = `M ${points[0][0].toFixed(1)} ${points[0][1].toFixed(1)}`;
+  for (let i = 0; i < points.length - 1; i += 1) {
+    const p0 = points[i - 1] || points[i];
+    const p1 = points[i];
+    const p2 = points[i + 1];
+    const p3 = points[i + 2] || p2;
+    const c1x = p1[0] + (p2[0] - p0[0]) * tension;
+    const c1y = p1[1] + (p2[1] - p0[1]) * tension;
+    const c2x = p2[0] - (p3[0] - p1[0]) * tension;
+    const c2y = p2[1] - (p3[1] - p1[1]) * tension;
+    d += ` C ${c1x.toFixed(1)} ${c1y.toFixed(1)}, ${c2x.toFixed(1)} ${c2y.toFixed(1)}, ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+  }
+  return d;
+}
+
+/**
+ * Round axis ticks to 1 / 2 / 2.5 / 5 x 10^n so the labels read as 200 / 400 /
+ * 600 instead of whatever the padded data bounds happen to be.
+ */
+function axisTicks(lo, hi, target = 3) {
+  const span = hi - lo || 1;
+  const raw = span / target;
+  const mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  let step = 10 * mag;
+  for (const m of [1, 2, 2.5, 5, 10]) {
+    if (m * mag >= raw) { step = m * mag; break; }
+  }
+  const build = (s) => {
+    const ticks = [];
+    for (let v = Math.ceil(lo / s) * s; v <= hi + 1e-9; v += s) ticks.push(Number(v.toFixed(6)));
+    return ticks;
+  };
+  let ticks = build(step);
+  if (ticks.length < 2) ticks = build(step / 2);
+  return ticks.length >= 2 ? ticks : [lo, hi];
+}
+
 function countRolls(item) {
   if (!Array.isArray(item.beequipData)) return 0;
   return item.beequipData.reduce((sum, g) => sum + (Array.isArray(g.rolls) ? g.rolls.length : 0), 0);
@@ -197,20 +259,128 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
   const history = Array.isArray(item.historicalPrices) ? item.historicalPrices : [];
   const dates = Array.isArray(item.historicalDates) ? item.historicalDates : [];
 
-  let historyBlock = '';
-  if (history.length > 0) {
-    const rows = history
-      .map((v, i) => {
-        const d = dates[i]
-          ? dates[i].split('-').reverse().join(en ? '-' : '.')
-          : `${en ? 'Week' : 'неделя'} ${history.length - i}`;
-        return `<tr><td>${esc(d)}</td><td>${esc(fmtValue(v))}★</td></tr>`;
+  // Server-rendered price chart: plain SVG, no script, so crawlers see the
+  // same picture a visitor does. Every label stays in HTML around the SVG,
+  // because the chart is stretched with preserveAspectRatio="none" and that
+  // would stretch any <text> inside it too.
+  let chartBlock = '';
+  if (history.length >= 2) {
+    const CW = 720;
+    const CH = 190;
+    const cPadT = 10;
+    const cPadB = 10;
+    const cPlotH = CH - cPadT - cPadB;
+    const cMin = Math.min(...history);
+    const cMax = Math.max(...history);
+    const cSpan = cMax - cMin || 10;
+    const cLo = Math.max(0, cMin - cSpan * 0.08);
+    const cHi = cMax + cSpan * 0.08;
+    const cRange = cHi - cLo || 10;
+    const cx = (i) => (i * CW) / Math.max(1, history.length - 1);
+    const cy = (v) => cPadT + cPlotH - ((v - cLo) / cRange) * cPlotH;
+    const cPoints = history.map((v, i) => [cx(i), cy(v)]);
+    const cLine = smoothPath(cPoints);
+    const cLast = cPoints[cPoints.length - 1];
+    const cTicks = axisTicks(cLo, cHi, 3.5);
+    const cGrid = cTicks
+      .map((v) => {
+        const y = cy(v).toFixed(1);
+        return `<line x1="0" y1="${y}" x2="${CW}" y2="${y}" stroke="rgba(255,255,255,.07)" stroke-width="1" stroke-dasharray="2 5" />`;
       })
       .join('');
+    const cVert = [0, 1 / 3, 2 / 3, 1]
+      .map((f) => {
+        const x = (CW * f).toFixed(1);
+        return `<line x1="${x}" y1="${cPadT}" x2="${x}" y2="${cPadT + cPlotH}" stroke="rgba(255,255,255,.04)" stroke-width="1" />`;
+      })
+      .join('');
+    const cYLabels = cTicks.slice().reverse().map((v) => `<span>${esc(v === 0 ? '0' : fmtValue(v))}</span>`).join('');
+    const cIdx = dates.length
+      ? [0, Math.floor((dates.length - 1) / 3), Math.floor(((dates.length - 1) * 2) / 3), dates.length - 1]
+      : [];
+    const cXLabels = cIdx.map((i) => `<span>${esc(dates[i].split('-').reverse().join('.'))}</span>`).join('');
+    const cSpanText = dates.length
+      ? `${dates[0].split('-').reverse().join('.')} – ${dates[dates.length - 1].split('-').reverse().join('.')}`
+      : '';
+    // The line takes the item's own colour, so every page has its own accent
+    // instead of 330 identical amber charts.
+    const cStroke = (getCategoryStyles(item.category) || {}).hexColor || '#fbbf24';
+    // Everything the hover tooltip needs, in viewBox units so the script only
+    // has to convert to CSS pixels at read time.
+    const cData = JSON.stringify({
+      dates,
+      labels: history.map((v) => fmtValue(v)),
+      points: cPoints.map((q) => [Number(q[0].toFixed(2)), Number(q[1].toFixed(2))]),
+    });
+    chartBlock = `
+      <section class="card chart-card">
+        <div class="chart-head">
+          <h2>${en ? 'Price history' : 'Динамика цены'}</h2>
+          <span class="chart-span">${esc(cSpanText)}</span>
+        </div>
+        <div class="chartwrap">
+          <div class="yaxis">${cYLabels}</div>
+          <div class="chartbox">
+            <svg class="chart" viewBox="0 0 ${CW} ${CH}" preserveAspectRatio="none" role="img"
+                 aria-label="${esc(en ? 'Price history chart' : 'График динамики цены')}">
+              ${cVert}
+              ${cGrid}
+              <line class="chart-guide" x1="0" y1="${cPadT}" x2="0" y2="${cPadT + cPlotH}"
+                    stroke="rgba(255,255,255,.22)" stroke-width="1" stroke-dasharray="3 5"
+                    vector-effect="non-scaling-stroke" />
+              <path d="${cLine}" fill="none" stroke="${cStroke}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+              <circle cx="${cLast[0].toFixed(1)}" cy="${cLast[1].toFixed(1)}" r="4" fill="${cStroke}" />
+              <circle class="chart-dot" cx="0" cy="0" r="5" fill="${cStroke}" stroke="#050506" stroke-width="2" />
+            </svg>
+            <div class="chart-tip" hidden>
+              <span class="tip-d"></span>
+              <b class="tip-v"></b>
+            </div>
+            <script type="application/json" class="chart-data">${cData}</script>
+          </div>
+        </div>
+        <div class="xaxis">${cXLabels}</div>
+      </section>`;
+  }
+
+  let historyBlock = '';
+  if (history.length > 0) {
+    // Newest first: a value list is read from "now" backwards. The full table
+    // sits behind a native <details>, so the page stays short without hiding
+    // anything from a crawler — no script is involved.
+    // A bare date/value pair leaves half the row empty and says nothing about
+    // direction. The third cell carries the move against the previous snapshot,
+    // computed from the source values — nothing is estimated.
+    const deltaFor = (v, i) => {
+      const prev = i > 0 ? history[i - 1] : null;
+      if (!prev) return '<span class="delta flat">—</span>';
+      const pct = ((v - prev) / prev) * 100;
+      if (!Number.isFinite(pct) || Math.abs(pct) < 0.05) return '<span class="delta flat">0%</span>';
+      const sign = pct > 0 ? '+' : '';
+      const cls = pct > 0 ? 'up' : 'down';
+      const arrow = pct > 0 ? '↗' : '↘';
+      return `<span class="delta ${cls}">${arrow} ${sign}${pct.toFixed(1)}%</span>`;
+    };
+    const rowFor = (v, i) => {
+      const d = dates[i]
+        ? dates[i].split('-').reverse().join(en ? '-' : '.')
+        : `${en ? 'Snapshot' : 'снимок'} ${i + 1}`;
+      return `<tr><td>${esc(d)}</td><td>${esc(fmtValue(v))}★</td><td class="num">${deltaFor(v, i)}</td></tr>`;
+    };
+    const recentCount = Math.min(8, history.length);
+    const recentRows = [];
+    for (let i = history.length - 1; i >= history.length - recentCount; i -= 1) {
+      recentRows.push(rowFor(history[i], i));
+    }
+    const headRow = `<thead><tr><th>${en ? 'Date' : 'Дата'}</th><th>${en ? 'Price' : 'Цена'}</th><th class="num">${en ? 'Change' : 'Изм.'}</th></tr></thead>`;
+    const allRows = history.map((v, i) => rowFor(v, i)).reverse().join('');
     historyBlock = `
       <section class="card">
-        <h2>${en ? 'Price history (6 weeks)' : 'Динамика цены (6 недель)'}</h2>
-        <table><thead><tr><th>${en ? 'Date' : 'Дата'}</th><th>${en ? 'Price' : 'Цена'}</th></tr></thead><tbody>${rows}</tbody></table>
+        <h2>${en ? 'Recent snapshots' : 'Последние снимки'}</h2>
+        <table>${headRow}<tbody>${recentRows.join('')}</tbody></table>
+        ${history.length > recentCount
+          ? `<details class="more"><summary>${en ? `Show all ${history.length} snapshots` : `Показать все ${history.length} снимков`}</summary><table>${headRow}<tbody>${allRows}</tbody></table></details>`
+          : ''}
       </section>`;
   }
 
@@ -265,7 +435,7 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
           </div>
           <div class="stat">
             <div class="stat-k">${en ? 'Range' : 'Диапазон'}</div>
-            <div class="stat-v">${selectedRoll.valueLow !== selectedRoll.valueHigh ? `${esc(fmtValue(selectedRoll.valueLow))}–${esc(fmtValue(selectedRoll.valueHigh))}★` : ''}</div>
+            <div class="stat-v">${valueRangeOf(selectedRoll.valueLow, selectedRoll.valueHigh) ? `${esc(valueRangeOf(selectedRoll.valueLow, selectedRoll.valueHigh))}★` : ''}</div>
           </div>
           <div class="stat">
             <div class="stat-k">${en ? 'Demand' : 'Спрос'}</div>
@@ -328,8 +498,11 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
       </section>`
     : '';
 
+  // The category owns the page accent: chart, price, links and CTAs all follow
+  // it, so a Cub Skins page and a Flowers page do not look identical.
+  const accent = (getCategoryStyles(item.category) || {}).hexColor || '#fbbf24';
   return `
-  <main class="wrap">
+  <main class="wrap" style="--accent:${esc(accent)}">
     <nav class="crumbs">
       <a href="${en ? '/' : '/ru/'}">← BSS Index</a> <span>/</span> <a href="${en ? '/' : '/ru/'}">${esc(seo.category)}</a>
       <span class="langswitch">
@@ -337,37 +510,67 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
       </span>
     </nav>
 
-    <header class="hero">
-      ${
-        item.image
-          ? `<div class="iconbox" style="--glow:${esc(getCategoryStyles(item.category).glowColor)}">
-               <img class="icon" src="${esc(item.image)}" alt="${esc(en ? item.englishName : item.name)}" loading="eager" width="96" height="96">
-             </div>`
-          : ''
-      }
-      <div>
-        <h1>${esc(selectedRoll ? selectedRoll.rollName : (en ? item.englishName : item.name))}</h1>
-        ${selectedRoll
-          ? (en ? `<p class="alt">${esc(item.englishName || item.name)} — beequip</p>` : `<p class="alt">${esc(item.name || item.englishName)} — биквип</p>`)
-          : (en
-            ? (item.name && item.name !== item.englishName ? `<p class="alt">${esc(item.name)}</p>` : '')
-            : (item.englishName && item.englishName !== item.name ? `<p class="alt">${esc(item.englishName)}</p>` : ''))}
-        <p class="tag">${esc(selectedRoll ? (en ? 'Beequip roll' : 'Ролл биквипа') : seo.category)}</p>
+    <section class="hero-card" style="--glow:${esc(getCategoryStyles(item.category).glowColor)}">
+      <div class="hero-top">
+        ${
+          item.image
+            ? `<div class="iconbox">
+                 <img class="icon" src="${esc(item.image)}" alt="${esc(en ? item.englishName : item.name)}" loading="eager" width="96" height="96">
+               </div>`
+            : ''
+        }
+        <div class="hero-id">
+          <p class="tag">${esc(selectedRoll ? (en ? 'Beequip roll' : 'Ролл биквипа') : seo.category)}</p>
+          <h1>${esc(selectedRoll ? selectedRoll.rollName : (en ? item.englishName : item.name))}</h1>
+          ${selectedRoll
+            ? (en ? `<p class="alt">${esc(item.englishName || item.name)} — beequip</p>` : `<p class="alt">${esc(item.name || item.englishName)} — биквип</p>`)
+            : (en
+              ? (item.name && item.name !== item.englishName ? `<p class="alt">${esc(item.name)}</p>` : '')
+              : (item.englishName && item.englishName !== item.name ? `<p class="alt">${esc(item.englishName)}</p>` : ''))}
+        </div>
+        <div class="hero-price">
+          <div class="hp-v">${selectedRoll ? esc(fmtValue(selectedRoll.value)) : (item.value > 0 ? esc(fmtValue(item.value)) : (en ? 'TBD' : '—'))}<span>★</span></div>
+          <div class="hp-n">${selectedRoll
+            ? (valueRangeOf(selectedRoll.valueLow, selectedRoll.valueHigh) ? `${esc(valueRangeOf(selectedRoll.valueLow, selectedRoll.valueHigh))}★` : '&nbsp;')
+            : (seo.valueLowText || '&nbsp;')}</div>
+        </div>
       </div>
-    </header>
 
-    <p class="lead">${esc(seo.description)}</p>
+      <div class="hero-meta">
+        <div class="hm">
+          <span class="hm-k">${en ? 'Demand' : 'Спрос'}</span>
+          <span class="chip ${demandChip}">${esc(seo.demand)}</span>
+        </div>
+        <div class="hm">
+          <span class="hm-k">${en ? 'Trend' : 'Динамика'}</span>
+          <span class="hm-row">
+            <span class="chip ${stabilityChip}">${esc(seo.stability || '—')}</span>
+            ${changeChip}
+          </span>
+        </div>
+        <div class="hm">
+          <span class="hm-k">${en ? 'Category' : 'Категория'}</span>
+          <span class="hm-v">${esc(seo.category)}</span>
+        </div>
+        <div class="hm">
+          <span class="hm-k">${en ? 'Snapshots' : 'Снимков'}</span>
+          <span class="hm-v">${history.length || '—'}</span>
+        </div>
+      </div>
 
-    <div class="cta">
-      <a href="#app">${en
-        ? (seo.isBeequip ? 'Open beequip in the app' : 'Open in the trade calculator')
-        : (seo.isBeequip ? 'Открыть биквип в приложении' : 'Открыть в калькуляторе обменов')} ↓</a>
-      <a href="${en ? '/' : '/ru/'}" class="ghost">${en ? 'All items' : 'Все предметы'}</a>
-    </div>
+      <p class="lead">${esc(seo.description)}</p>
 
-    ${isBeequip ? '' : statsBlock}
+      <div class="cta">
+        <a href="#app">${en
+          ? (seo.isBeequip ? 'Open beequip in the app' : 'Open in the trade calculator')
+          : (seo.isBeequip ? 'Открыть биквип в приложении' : 'Открыть в калькуляторе обменов')} ↓</a>
+        <a href="${en ? '/' : '/ru/'}" class="ghost">${en ? 'All items' : 'Все предметы'}</a>
+      </div>
+    </section>
+
     ${rollsBlock}
     ${isBeequip ? statsBlock : ''}
+    ${chartBlock}
     ${historyBlock}
     ${rollDetailBlock}
     ${relatedBlock}
@@ -447,6 +650,17 @@ function injectIntoTemplate(template, item, seo, url, altUrl, related, selectedR
     ${absolutise(cssLink)}
     ${absolutise(moduleScript)}
     ${THEME_BOOT}
+    <link rel="preload" href="/stickers/files.json" as="fetch" crossorigin="anonymous">
+    <script src="/sticker-wall.js" defer></script>
+    <script>
+      /* Static pages have no React, so the wall is mounted here. The engine
+         itself checks the saved theme, the "sticker background" setting, the
+         motion preference and data-saver connections. */
+      document.addEventListener('DOMContentLoaded', function () {
+        var root = document.getElementById('bss-sticker-bg');
+        if (root && window.BSSStickerWall) window.BSSStickerWall.mount({ root: root });
+      });
+    </script>
 `;
 
   // Replace the original <head>...</head> with our generated head.
@@ -459,7 +673,7 @@ function injectIntoTemplate(template, item, seo, url, altUrl, related, selectedR
   const body = renderBody(item, seo, url, altUrl, related, selectedRoll);
   return html.replace(
     '<div id="app"></div>',
-    `${STATIC_START}\n${body}\n${STATIC_END}\n<div id="app"></div>`
+    `<div class="sticker-bg" id="bss-sticker-bg" aria-hidden="true"></div>\n${STATIC_START}\n${body}\n${STATIC_END}\n<div id="app"></div>`
   );
 }
 
@@ -470,9 +684,49 @@ const THEME_BOOT = `
         try {
           var r = document.documentElement;
           if (localStorage.getItem('bss_theme') === 'light') r.classList.add('light');
-          r.setAttribute('data-bsbg', localStorage.getItem('bss_bg') || 'grid');
         } catch (e) {}
       })();
+      /* Price chart hover: move along the line and read the exact snapshot.
+         Plain DOM, no framework — these pages are prerendered HTML. */
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.chartbox').forEach(function (box) {
+          var svg = box.querySelector('svg.chart');
+          var guide = box.querySelector('.chart-guide');
+          var dot = box.querySelector('.chart-dot');
+          var tip = box.querySelector('.chart-tip');
+          var dataEl = box.querySelector('.chart-data');
+          if (!svg || !guide || !dot || !tip || !dataEl) return;
+          var data;
+          try { data = JSON.parse(dataEl.textContent); } catch (e) { return; }
+          var n = (data.points || []).length;
+          if (n < 2) return;
+          var VB_W = 720, VB_H = 190;
+          var dateEl = tip.querySelector('.tip-d');
+          var valEl = tip.querySelector('.tip-v');
+
+          function hide() { box.classList.remove('is-hover'); tip.hidden = true; }
+
+          box.addEventListener('mouseleave', hide);
+          box.addEventListener('mousemove', function (ev) {
+            var r = svg.getBoundingClientRect();
+            if (!r.width || !r.height) return;
+            var idx = Math.round(((ev.clientX - r.left) / r.width) * (n - 1));
+            idx = Math.max(0, Math.min(n - 1, idx));
+            var pt = data.points[idx];
+            var px = pt[0], py = pt[1];
+            guide.setAttribute('x1', px); guide.setAttribute('x2', px);
+            dot.setAttribute('cx', px); dot.setAttribute('cy', py);
+            tip.style.left = (px / VB_W) * r.width + 'px';
+            tip.style.top = (py / VB_H) * r.height + 'px';
+            var parts = String(data.dates[idx] || '').split('-');
+            dateEl.textContent = parts.length === 3 ? parts[2] + '.' + parts[1] + '.' + parts[0] : '';
+            valEl.textContent = (data.labels[idx] || '') + '★';
+            tip.hidden = false;
+            box.classList.add('is-hover');
+          });
+        });
+      });
+
       function copyLink(url, btn) {
         navigator.clipboard.writeText(url).then(() => {
           btn.classList.add('copied');
@@ -498,14 +752,16 @@ const ITEM_PAGE_CSS = `
 
     /* Theme tokens — swapped wholesale for the light theme. */
     .wrap {
-      --bg: #0b0f19;
+      --bg: #050506;
       --bg-img: none;
-      --card: rgba(11, 15, 25, .65);
+      --card: rgba(9, 9, 11, .7);
       --border: rgba(255, 255, 255, .07);
       --text: #e5e5e5;
       --muted: #a1a1aa;
       --faint: #71717a;
       --icon-bg: rgba(255, 255, 255, .04);
+      /* Each category brings its own accent; pages override this inline. */
+      --accent: #fbbf24;
     }
     html.light .wrap {
       --bg: #f4f5f7;
@@ -519,7 +775,7 @@ const ITEM_PAGE_CSS = `
 
     body {
       margin: 0;
-      background: #0b0f19;
+      background: #050506;
       color: #e5e5e5;
       font-family: Inter, system-ui, -apple-system, sans-serif;
       line-height: 1.6;
@@ -527,7 +783,7 @@ const ITEM_PAGE_CSS = `
     html.light body { background: #f4f5f7; color: #18181b; }
 
     .wrap {
-      max-width: 720px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 24px 20px 64px;
       background-color: var(--bg);
@@ -535,53 +791,79 @@ const ITEM_PAGE_CSS = `
       color: var(--text);
     }
 
-    /* Background presets — mirror the ones offered in the app settings. */
-    html[data-bsbg="grid"] .wrap {
-      --bg-img:
-        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
-      background-size: 44px 44px;
+    /* One smooth surface, matching the app: a soft light from the top. */
+    .wrap {
+      background-image: radial-gradient(ellipse 120% 70% at 50% -25%, rgba(255,255,255,.04), transparent 70%);
+      background-repeat: no-repeat;
     }
-    html[data-bsbg="dots"] .wrap {
-      --bg-img: radial-gradient(rgba(255,255,255,.08) 1px, transparent 1.5px);
-      background-size: 26px 26px;
-    }
-    html[data-bsbg="solid"] .wrap { --bg-img: none; }
-    html[data-bsbg="aurora"] .wrap {
-      --bg-img:
-        radial-gradient(ellipse 70% 45% at 15% 0%, rgba(168,85,247,.12), transparent 60%),
-        radial-gradient(ellipse 60% 40% at 85% 15%, rgba(56,189,248,.10), transparent 60%),
-        radial-gradient(ellipse 70% 50% at 50% 100%, rgba(245,158,11,.08), transparent 62%);
-    }
-    html[data-bsbg="halloween"] .wrap {
-      --bg-img:
-        radial-gradient(circle at 20% 30%, rgba(245,158,11,.15), transparent 40%),
-        radial-gradient(circle at 80% 70%, rgba(245,158,11,.1), transparent 40%),
-        repeating-linear-gradient(45deg, rgba(245,158,11,.06) 0, rgba(245,158,11,.06) 4px, transparent 4px, transparent 8px),
-        repeating-linear-gradient(-45deg, rgba(245,158,11,.06) 0, rgba(245,158,11,.06) 4px, transparent 4px, transparent 8px);
-      background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
-    }
-    /* Light theme needs darker pattern strokes, otherwise white-on-white. */
-    html.light[data-bsbg="grid"] .wrap {
-      --bg-img:
-        linear-gradient(rgba(15,23,42,.06) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(15,23,42,.06) 1px, transparent 1px);
-    }
-    html.light[data-bsbg="dots"] .wrap {
-      --bg-img: radial-gradient(rgba(15,23,42,.16) 1px, transparent 1.5px);
-    }
-    html.light[data-bsbg="halloween"] .wrap {
-      --bg-img:
-        repeating-linear-gradient(45deg, rgba(15,23,42,.05) 0, rgba(15,23,42,.05) 4px, transparent 4px, transparent 8px),
-        repeating-linear-gradient(-45deg, rgba(15,23,42,.05) 0, rgba(15,23,42,.05) 4px, transparent 4px, transparent 8px);
-      background-size: 24px 24px, 24px 24px;
+    html.light .wrap {
+      background-image: radial-gradient(ellipse 120% 70% at 50% -25%, #ffffff, transparent 70%);
     }
 
     .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 24px; display: flex; gap: 8px; align-items: center; }
-    .crumbs a { color: #fbbf24; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 7px; }
+    .crumbs a { color: var(--accent); text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 7px; }
     .crumbs a:hover { text-decoration: underline; }
     .crumbs .brandlogo { height: 20px; width: auto; display: block; filter: drop-shadow(0 2px 6px rgba(245,158,11,.22)); }
     .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+
+    /* ===== Product hero =====
+       One card carries identity, the current price and the facts that matter,
+       so the top of the page answers "what is it, and what is it worth"
+       before anything else competes for attention. */
+    /* The card carries the category's own colour as a soft wash from the top
+       left, so two item pages never look identical without shouting. */
+    .hero-card {
+      position: relative;
+      background-color: var(--card);
+      background-image: radial-gradient(120% 130% at 0% 0%, var(--glow, transparent), transparent 58%);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      margin: 8px 0 22px;
+      overflow: hidden;
+    }
+    /* A single hairline of light along the top edge: depth without haze. */
+    .hero-card::before {
+      content: "";
+      position: absolute; inset: 0 0 auto;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 45%, transparent), transparent);
+    }
+    .hero-top { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .hero-id { flex: 1 1 240px; min-width: 0; }
+    .hero-id h1 { margin: 0; }
+    .hero-price { margin-left: auto; text-align: right; flex-shrink: 0; }
+    .hp-v {
+      font-family: ui-monospace, monospace;
+      font-size: clamp(34px, 5vw, 46px);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -.02em;
+      background: linear-gradient(135deg,
+        color-mix(in srgb, var(--accent) 32%, white) 0%,
+        var(--accent) 52%,
+        color-mix(in srgb, var(--accent) 78%, black) 100%);
+      -webkit-background-clip: text; background-clip: text;
+      -webkit-text-fill-color: transparent; color: var(--accent);
+    }
+    .hp-v span { margin-left: 2px; font-size: .45em; color: color-mix(in srgb, var(--accent) 70%, transparent); }
+    .hp-n { margin-top: 6px; font-family: ui-monospace, monospace; font-size: 12px; color: var(--faint); }
+    .hero-meta {
+      display: flex; flex-wrap: wrap; gap: 12px 34px;
+      margin-top: 22px; padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .hm { display: flex; flex-direction: column; gap: 5px; }
+    .hm-k {
+      font-size: 10px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: .12em; color: var(--faint);
+    }
+    .hm-v { font-size: 14px; font-weight: 700; color: var(--text); }
+    .hm-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .hm .chip { align-self: flex-start; }
+    .hero-card .lead { margin: 18px 0 0; font-size: 15px; }
+    .hero-card .cta { margin-top: 18px; }
+
     /* Every sticker gets the same hatched fill treatment, tinted per item. */
     .iconbox {
       position: relative;
@@ -610,26 +892,33 @@ const ITEM_PAGE_CSS = `
        fixed dark colour on every h1-h6, which breaks the light theme. */
     h1 { margin: 0; color: var(--text); font-size: clamp(26px, 5vw, 40px); font-weight: 900; line-height: 1.1; text-transform: uppercase; }
     .alt { margin: 4px 0 0; color: var(--faint); font-size: 14px; font-family: ui-monospace, monospace; }
-    .tag { margin: 8px 0 0; color: #fbbf24; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+    .tag { margin: 8px 0 0; color: var(--accent); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
     .lead { margin: 28px 0; font-size: 16px; color: var(--muted); }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin: 20px 0; }
-    .card h2 { margin: 0 0 14px; font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; color: #fbbf24; }
+    .card h2 { margin: 0 0 14px; font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); }
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
     th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--border); }
-    thead th { color: #fbbf24; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
-    tbody th { font-weight: 700; color: #fbbf24; width: 45%; }
+    thead th { color: var(--accent); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+    tbody th { font-weight: 700; color: var(--accent); width: 45%; }
     tbody td { font-family: ui-monospace, monospace; color: var(--text); font-weight: 700; }
-    tbody td a { color: #fbbf24; text-decoration: none; font-weight: 700; }
+    tbody td a { color: var(--accent); text-decoration: none; font-weight: 700; }
     tbody td a:hover { text-decoration: underline; }
+    th.num, td.num { text-align: right; white-space: nowrap; }
+    /* Snapshot delta: colour carries the direction, the arrow repeats it so the
+       meaning survives greyscale and colour-blind reading. */
+    .delta { font-family: ui-monospace, monospace; font-size: 12px; font-weight: 700; }
+    .delta.up { color: #34d399; }
+    .delta.down { color: #f87171; }
+    .delta.flat { color: var(--faint); }
     .foot { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--faint); }
-    .foot a { color: #fbbf24; text-decoration: none; font-weight: 700; }
+    .foot a { color: var(--accent); text-decoration: none; font-weight: 700; }
     .foot a:hover { text-decoration: underline; }
 
     /* Colour-coded stat tiles */
     .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-bottom: 20px; }
-    .stat-k { font-size: 10px; text-transform: uppercase; letter-spacing: .12em; color: #fbbf24; font-weight: 800; margin-bottom: 8px; }
+    .stat-k { font-size: 10px; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); font-weight: 800; margin-bottom: 8px; }
     .stat-v { font-size: 20px; font-weight: 800; line-height: 1.1; }
-    .stat-v.price { color: #fbbf24; font-family: ui-monospace, monospace; }
+    .stat-v.price { color: var(--accent); font-family: ui-monospace, monospace; }
     .stat-n { font-size: 11px; color: var(--faint); margin-top: 6px; font-family: ui-monospace, monospace; }
     .chip { display: inline-block; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 6px; border: 1px solid; }
     .c-red { background: rgba(248,113,113,.12); color: #f87171; border-color: rgba(248,113,113,.25); }
@@ -641,13 +930,13 @@ const ITEM_PAGE_CSS = `
     table.meta tbody td { color: var(--text); font-weight: 600; }
     .langswitch { margin-left: auto; display: inline-flex; gap: 8px; }
     .langswitch a { padding: 2px 9px; border: 1px solid var(--border); border-radius: 6px; font-size: 11px; letter-spacing: .08em; }
-    .langswitch a:hover { border-color: #fbbf24; }
+    .langswitch a:hover { border-color: var(--accent); }
 
     .cta { margin-top: 28px; display: flex; gap: 10px; flex-wrap: wrap; }
-    .cta a { display: inline-block; background: #f59e0b; color: #0b0f19; font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; padding: 12px 20px; border-radius: 12px; text-decoration: none; }
-    .cta a:hover { background: #fbbf24; }
+    .cta a { display: inline-block; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 80%, white), var(--accent)); color: #0b0f19; font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; padding: 12px 20px; border-radius: 12px; text-decoration: none; }
+    .cta a:hover { background: var(--accent); }
     .cta a.ghost { background: transparent; color: #d4d4d8; border: 1px solid rgba(255,255,255,.14); }
-    .cta a.ghost:hover { background: rgba(255,255,255,.06); color: #fbbf24; }
+    .cta a.ghost:hover { background: rgba(255,255,255,.06); color: var(--accent); }
     html.light .cta a.ghost { color: #3f3f46; border-color: rgba(15,23,42,.16); }
     html.light .cta a.ghost:hover { background: rgba(15,23,42,.04); color: #b45309; }
 
@@ -659,9 +948,9 @@ const ITEM_PAGE_CSS = `
       background: var(--icon-bg); text-decoration: none; color: var(--text);
       font-size: 13px; font-weight: 700; transition: border-color .15s, color .15s;
     }
-    .cats a:hover { border-color: #fbbf24; color: #fbbf24; }
+    .cats a:hover { border-color: var(--accent); color: var(--accent); }
     .cats a em { font-style: normal; font-size: 11px; color: var(--faint); font-family: ui-monospace, monospace; }
-    .upd { display: inline-flex; align-items: center; gap: 7px; color: #fbbf24; font-weight: 700; font-size: 12px; margin: 0; }
+    .upd { display: inline-flex; align-items: center; gap: 7px; color: var(--accent); font-weight: 700; font-size: 12px; margin: 0; }
     .upd::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #34d399; box-shadow: 0 0 8px #34d399; }
 
     /* Related items */
@@ -672,8 +961,8 @@ const ITEM_PAGE_CSS = `
       background: rgba(255,255,255,.02); text-decoration: none; color: var(--text);
       font-size: 13px; font-weight: 600; transition: border-color .2s, background .2s;
     }
-    .relitem:hover { border-color: #fbbf24; background: rgba(245,158,11,.06); }
-    .relitem span { color: #fbbf24; font-family: ui-monospace, monospace; font-size: 12px; white-space: nowrap; }
+    .relitem:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+    .relitem span { color: var(--accent); font-family: ui-monospace, monospace; font-size: 12px; white-space: nowrap; }
 
     /* Copy-link buttons on roll rows */
     .copy-link {
@@ -682,8 +971,56 @@ const ITEM_PAGE_CSS = `
       background: var(--icon-bg); color: var(--text); font-size: 11px;
       cursor: pointer; transition: all .15s; margin-left: 6px; line-height: 1; padding: 0 6px;
     }
-    .copy-link:hover { border-color: #fbbf24; color: #fbbf24; background: rgba(245,158,11,.06); }
+    .copy-link:hover { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
     .copy-link.copied { border-color: #34d399; color: #34d399; background: rgba(52,211,153,.1); }
+
+    /* Price chart on item pages: an SVG with every label kept in HTML. */
+    .chart-card { padding: 20px 20px 12px; }
+    .chart-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+    .chart-head h2 { margin: 0; }
+    .chart-span { font-size: 10px; color: var(--faint); font-family: ui-monospace, monospace; letter-spacing: .04em; white-space: nowrap; }
+    .chartwrap { display: flex; gap: 10px; align-items: stretch; }
+    .yaxis { display: flex; flex-direction: column; justify-content: space-between; padding: 4px 0; min-width: 38px; text-align: right; font-size: 11px; color: var(--muted); font-family: ui-monospace, monospace; }
+    .chartbox { position: relative; flex: 1; min-width: 0; }
+    .chart { width: 100%; height: 180px; display: block; overflow: visible; }
+    /* Hover: a vertical guide, a dot on the curve and a small price card.
+       Everything is driven by the numbers already on the page, nothing is
+       estimated. */
+    .chart-guide, .chart-dot { opacity: 0; transition: opacity .12s ease; }
+    .chartbox.is-hover .chart-guide, .chartbox.is-hover .chart-dot { opacity: 1; }
+    .chart-tip {
+      position: absolute; z-index: 3; pointer-events: none;
+      transform: translate(-50%, -128%);
+      padding: 7px 10px; border-radius: 10px;
+      background: rgba(8, 8, 10, .96);
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, .45);
+      font-family: ui-monospace, monospace; white-space: nowrap;
+      text-align: center;
+    }
+    .chart-tip[hidden] { display: none; }
+    .chart-tip .tip-d { display: block; font-size: 10px; color: var(--muted); letter-spacing: .04em; }
+    .chart-tip .tip-v { display: block; margin-top: 2px; font-size: 14px; font-weight: 800; color: var(--accent); }
+    html.light .chart-tip { background: #fff; box-shadow: 0 12px 28px rgba(15, 23, 42, .18); }
+    .xaxis { display: flex; justify-content: space-between; margin-top: 12px; padding: 8px 0 0 48px; border-top: 1px solid var(--border); font-size: 11px; color: var(--muted); font-family: ui-monospace, monospace; }
+    html.light .chart line { stroke: rgba(15, 23, 42, .10); }
+
+    details.more { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 4px; }
+    details.more summary { cursor: pointer; list-style: none; padding: 8px 0; font-size: 12px; font-weight: 700; color: var(--accent); }
+    details.more summary::-webkit-details-marker { display: none; }
+    details.more summary::before { content: "+ "; }
+    details.more[open] summary::before { content: "− "; }
+    details.more table { margin-top: 6px; }
+
+    /* Sticker wall behind the page (public/sticker-wall.js, the same engine the
+       app uses). The sheet has to be see-through for the canvas to show; the
+       body keeps the black fallback, so a disabled or failed wall still leaves
+       a solid dark page. */
+    .sticker-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+    .sticker-bg canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.45s ease; filter: saturate(0.88) blur(0.4px); }
+    .sticker-bg.is-ready canvas { opacity: 1; }
+    html.light .sticker-bg canvas { filter: saturate(0.72) blur(0.4px); }
+    .wrap { position: relative; z-index: 1; background-color: transparent; }
   `;
 
 /**
@@ -897,6 +1234,8 @@ function buildLanding(template, items, isEn) {
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png" />
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/sticker-wall.js" as="script" />
+    <link rel="preload" href="/stickers/files.json" as="fetch" crossorigin="anonymous" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">

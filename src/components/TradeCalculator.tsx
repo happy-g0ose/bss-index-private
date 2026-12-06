@@ -1,9 +1,8 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Scale, X, ArrowLeftRight, Plus, Check, Link2, Camera } from 'lucide-react';
+import { Scale, X, ArrowLeftRight, Plus, Check, Link2, Camera, ArrowUpDown } from 'lucide-react';
 import type { BSSItem } from '../data/items';
-import html2canvas from 'html2canvas';
-import type { Language } from '../locales';
+import { drawTradeCard } from '../tradeImage';import type { Language } from '../locales';
 import { t } from '../locales';
 import ItemPickerModal from './ItemPickerModal';
 
@@ -16,6 +15,156 @@ interface TradeCalculatorProps {
   onRemoveFromSideB: (index: number) => void;
   onClearTrade: () => void;
   lang: Language;
+}
+
+const ACCENT = {
+  A: {
+    title: 'text-violet-400',
+    rule: 'border-violet-500/10',
+    badge: 'bg-violet-500/10 text-violet-400 border-violet-500/20',
+    tile: 'hover:border-violet-500/40 hover:bg-violet-500/[0.06]',
+    add: 'border-violet-500/25 text-violet-400/70 hover:border-violet-500/60 hover:bg-violet-500/[0.07] hover:text-violet-300',
+    plus: 'bg-violet-500/10 group-hover:bg-violet-500/20',
+    total: 'text-violet-400',
+  },
+  B: {
+    title: 'text-emerald-400',
+    rule: 'border-emerald-500/10',
+    badge: 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20',
+    tile: 'hover:border-emerald-500/40 hover:bg-emerald-500/[0.06]',
+    add: 'border-emerald-500/25 text-emerald-400/70 hover:border-emerald-500/60 hover:bg-emerald-500/[0.07] hover:text-emerald-300',
+    plus: 'bg-emerald-500/10 group-hover:bg-emerald-500/20',
+    total: 'text-emerald-400',
+  },
+} as const;
+
+/**
+ * One half of the trade: a grid of square item tiles instead of a list.
+ *
+ * Square tiles are how people actually scan an offer — the picture is the
+ * identifier, the price is the second thing the eye needs, and a grid keeps
+ * both visible without scrolling. The dashed square at the end is the add
+ * button, so the grid never has a hole in it.
+ */
+function TradeSide({
+  side,
+  items,
+  title,
+  badge,
+  total,
+  hidePrices,
+  lang,
+  onRemove,
+  onAdd,
+}: {
+  side: 'A' | 'B';
+  items: BSSItem[];
+  title: string;
+  badge: string;
+  total: number;
+  hidePrices: boolean;
+  lang: Language;
+  onRemove: (index: number) => void;
+  onAdd: () => void;
+}) {
+  const accent = ACCENT[side];
+  const [sortByValue, setSortByValue] = useState(false);
+
+  // Sort for display only: removal still uses the original index, so the
+  // parent's array is never reordered behind its back.
+  const entries = items.map((item, index) => ({ item, index }));
+  if (sortByValue) entries.sort((a, b) => b.item.value - a.item.value);
+
+  return (
+    <div className="rounded-xl bg-neutral-900/40 border border-white/5 p-4 flex flex-col min-h-[280px]">
+      <h3 className={`text-sm font-bold ${accent.title} border-b ${accent.rule} pb-2 mb-3 flex justify-between items-center`}>
+        <span className="flex items-center gap-2">
+          {title}
+          <span className="text-[10px] font-mono font-bold text-neutral-500">{items.length}</span>
+        </span>
+        <span className="flex items-center gap-1.5">
+          <button
+            onClick={() => setSortByValue(!sortByValue)}
+            title={lang === 'ru' ? 'Сортировать по цене' : 'Sort by value'}
+            aria-pressed={sortByValue}
+            className={`flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full border transition-colors cursor-pointer ${
+              sortByValue
+                ? 'bg-amber-500/15 text-amber-400 border-amber-500/30'
+                : 'bg-neutral-950/40 text-neutral-500 border-white/5 hover:text-neutral-300 hover:border-white/10'
+            }`}
+          >
+            <ArrowUpDown className="h-3 w-3" />
+            {lang === 'ru' ? 'Сорт' : 'Sort'}
+          </button>
+          <span className={`text-[10px] uppercase px-2 py-0.5 rounded-full border ${accent.badge}`}>
+            {badge}
+          </span>
+        </span>
+      </h3>
+
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 flex-1 content-start">
+        <AnimatePresence mode="popLayout">
+          {entries.map(({ item, index: idx }) => (
+            <motion.div
+              layout
+              key={`side${side}-${item.id}-${idx}`}
+              initial={{ opacity: 0, scale: 0.92 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.92 }}
+              className={`group relative aspect-square rounded-xl border border-white/5 bg-[#0e1220]/60 p-2 flex flex-col items-center text-center transition-colors ${accent.tile}`}
+              title={item.description || undefined}
+            >
+              <button
+                onClick={() => onRemove(idx)}
+                aria-label={lang === 'ru' ? 'Убрать' : 'Remove'}
+                className="absolute top-1 right-1 z-10 p-1 rounded-md bg-neutral-950/80 border border-white/5 text-neutral-500 hover:text-red-400 hover:border-red-500/30 opacity-70 sm:opacity-0 sm:group-hover:opacity-100 transition-all cursor-pointer"
+              >
+                <X className="h-3 w-3" />
+              </button>
+
+              <div className="flex-1 w-full min-h-0 flex items-center justify-center">
+                <img
+                  src={item.image}
+                  alt=""
+                  loading="lazy"
+                  className="max-h-full max-w-full object-contain drop-shadow-[0_4px_10px_rgba(0,0,0,0.55)]"
+                  onError={(e) => { e.currentTarget.style.display = 'none'; }}
+                />
+              </div>
+
+              <div className="w-full min-w-0 mt-1">
+                <div className="text-[10px] font-semibold text-neutral-300 leading-tight line-clamp-2">
+                  {lang === 'ru' ? item.name : item.englishName}
+                </div>
+                <div className={`mt-0.5 text-[10px] font-mono font-black ${hidePrices ? 'text-neutral-500' : 'text-amber-400'}`}>
+                  {hidePrices ? '???' : `${Number(item.value.toFixed(2))}★`}
+                </div>
+              </div>
+            </motion.div>
+          ))}
+        </AnimatePresence>
+
+        <button
+          onClick={onAdd}
+          className={`aspect-square rounded-xl border-2 border-dashed flex flex-col items-center justify-center gap-1.5 transition-all cursor-pointer group ${accent.add}`}
+        >
+          <span className={`p-1.5 rounded-full transition-colors ${accent.plus}`}>
+            <Plus className="h-4 w-4" />
+          </span>
+          <span className="text-[10px] font-bold uppercase tracking-wider">
+            {lang === 'ru' ? 'Добавить' : 'Add'}
+          </span>
+        </button>
+      </div>
+
+      <div className="mt-4 pt-3 border-t border-white/5 flex justify-between items-center text-xs font-bold font-mono">
+        <span className="text-neutral-400">{t('calc.total', lang)}</span>
+        <span className={`text-base whitespace-nowrap ${hidePrices ? 'text-neutral-500' : accent.total}`}>
+          {hidePrices ? '???' : `${Number(total.toFixed(2))}★`}
+        </span>
+      </div>
+    </div>
+  );
 }
 
 export default function TradeCalculator({
@@ -121,37 +270,25 @@ export default function TradeCalculator({
   };
 
   const handleCopyImage = async () => {
-    if (!calculatorRef.current || (sideA.length === 0 && sideB.length === 0)) return;
+    if (sideA.length === 0 && sideB.length === 0) return;
 
     try {
-      const canvas = await html2canvas(calculatorRef.current, {
-        backgroundColor: '#0b0f19',
-        scale: 2,
-        useCORS: true,
-      });
+      const canvas = await drawTradeCard(sideA, sideB);
 
       canvas.toBlob(async (blob) => {
-        if (blob) {
-          try {
-            await navigator.clipboard.write([
-              new ClipboardItem({
-                [blob.type]: blob
-              })
-            ]);
-            setCopiedImage(true);
-            setTimeout(() => setCopiedImage(false), 2000);
-          } catch (clipErr) {
-            console.error('Failed to copy image to clipboard, downloading instead', clipErr);
-            // Fallback: download the image
-            const image = canvas.toDataURL("image/png");
-            const a = document.createElement("a");
-            a.href = image;
-            a.download = `bss-trade-${Date.now()}.png`;
-            a.click();
-            setCopiedImage(true);
-            setTimeout(() => setCopiedImage(false), 2000);
-          }
+        if (!blob) return;
+        try {
+          await navigator.clipboard.write([new ClipboardItem({ [blob.type]: blob })]);
+        } catch {
+          // Clipboard permissions vary per browser: fall back to a download.
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = `bss-trade-${Date.now()}.png`;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 4000);
         }
+        setCopiedImage(true);
+        setTimeout(() => setCopiedImage(false), 2000);
       }, 'image/png');
     } catch (err) {
       console.error('Failed to capture trade image', err);
@@ -233,148 +370,30 @@ export default function TradeCalculator({
           </div>
 
           {/* Side A: You Give */}
-          <div className="rounded-xl bg-neutral-900/40 border border-white/5 p-4 flex flex-col min-h-[280px]">
-            <h3 className="text-sm font-bold text-violet-400 border-b border-violet-500/10 pb-2 mb-3 flex justify-between items-center">
-              <span>{t('calc.sideA', lang)}</span>
-              <span className="text-[10px] uppercase bg-violet-500/10 text-violet-400 px-2 py-0.5 rounded-full border border-violet-500/20">
-                {t('calc.sideA.badge', lang)}
-              </span>
-            </h3>
-            
-            <div className="space-y-2 pr-1 flex-1">
-              <AnimatePresence mode="popLayout">
-                {sideA.map((item, idx) => (
-                  <motion.div
-                    layout
-                    key={`sideA-${item.id}-${idx}`}
-                    initial={{ opacity: 0, x: -10 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    exit={{ opacity: 0, x: -10 }}
-                    className="flex items-center justify-between p-2 rounded-lg bg-[#0e1220]/60 border border-white/5 hover:border-violet-500/20 transition-colors"
-                  >
-                    <div className="flex items-center gap-2.5 min-w-0">
-                      <div className="h-6 w-6 rounded bg-neutral-950/80 border border-white/5 flex items-center justify-center overflow-hidden shrink-0 select-none">
-                        <img
-                          src={item.image}
-                          alt=""
-                          className="h-5.5 w-5.5 object-contain"
-                          onError={(e) => { e.currentTarget.style.display = 'none'; }}
-                        />
-                      </div>
-                      <span className="text-xs font-semibold text-neutral-200 leading-tight break-words">
-                        {lang === 'ru' ? item.name : item.englishName}
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-2 shrink-0">
-                      <div className="flex flex-col items-end leading-none text-right px-1">
-                        <span className={`text-xs font-mono ${hidePrices ? 'text-neutral-500 font-semibold' : 'font-black text-amber-400'}`}>
-                          {hidePrices ? '???' : `${Number(item.value.toFixed(2))}★`}
-                        </span>
-                      </div>
-                      <button
-                        onClick={() => onRemoveFromSideA(idx)}
-                        className="p-1 rounded text-neutral-500 hover:text-red-400 hover:bg-red-500/10 cursor-pointer transition-colors"
-                      >
-                        <X className="h-3.5 w-3.5" />
-                      </button>
-                    </div>
-                  </motion.div>
-                ))}
-              </AnimatePresence>
-
-              {/* Add Button */}
-              <button
-                onClick={() => setPickerTarget('A')}
-                className="w-full mt-2 py-3 border-2 border-dashed border-violet-500/20 hover:border-violet-500/50 hover:bg-violet-500/5 rounded-xl flex items-center justify-center gap-2 text-violet-400/50 hover:text-violet-400 transition-all cursor-pointer group"
-              >
-                <div className="p-1 rounded-full bg-violet-500/10 group-hover:bg-violet-500/20">
-                  <Plus className="h-4 w-4" />
-                </div>
-                <span className="text-xs font-bold uppercase tracking-wider">
-                  {lang === 'ru' ? 'Добавить предмет' : 'Add Item'}
-                </span>
-              </button>
-            </div>
-
-            <div className="mt-4 pt-3 border-t border-white/5 flex justify-between items-center text-xs font-bold font-mono">
-              <span className="text-neutral-400">{t('calc.total', lang)}</span>
-              <span className={`text-base whitespace-nowrap ${hidePrices ? 'text-neutral-500' : 'text-violet-400'}`}>
-                {hidePrices ? '???' : `${Number(totalA.toFixed(2))}★`}
-              </span>
-            </div>
-          </div>
+          <TradeSide
+            side="A"
+            items={sideA}
+            title={t('calc.sideA', lang)}
+            badge={t('calc.sideA.badge', lang)}
+            total={totalA}
+            hidePrices={hidePrices}
+            lang={lang}
+            onRemove={onRemoveFromSideA}
+            onAdd={() => setPickerTarget('A')}
+          />
 
           {/* Side B: They Give */}
-          <div className="rounded-xl bg-neutral-900/40 border border-white/5 p-4 flex flex-col min-h-[280px]">
-            <h3 className="text-sm font-bold text-emerald-400 border-b border-emerald-500/10 pb-2 mb-3 flex justify-between items-center">
-              <span>{t('calc.sideB', lang)}</span>
-              <span className="text-[10px] uppercase bg-emerald-500/10 text-emerald-400 px-2 py-0.5 rounded-full border border-emerald-500/20">
-                {t('calc.sideB.badge', lang)}
-              </span>
-            </h3>
-            
-            <div className="space-y-2 pr-1 flex-1">
-              <AnimatePresence mode="popLayout">
-                {sideB.map((item, idx) => (
-                  <motion.div
-                    layout
-                    key={`sideB-${item.id}-${idx}`}
-                    initial={{ opacity: 0, x: 10 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    exit={{ opacity: 0, x: 10 }}
-                    className="flex items-center justify-between p-2 rounded-lg bg-[#0e1220]/60 border border-white/5 hover:border-emerald-500/20 transition-colors"
-                  >
-                    <div className="flex items-center gap-2.5 min-w-0">
-                      <div className="h-6 w-6 rounded bg-neutral-950/80 border border-white/5 flex items-center justify-center overflow-hidden shrink-0 select-none">
-                        <img
-                          src={item.image}
-                          alt=""
-                          className="h-5.5 w-5.5 object-contain"
-                          onError={(e) => { e.currentTarget.style.display = 'none'; }}
-                        />
-                      </div>
-                      <span className="text-xs font-semibold text-neutral-200 leading-tight break-words">
-                        {lang === 'ru' ? item.name : item.englishName}
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-2 shrink-0">
-                      <div className="flex flex-col items-end leading-none text-right px-1">
-                        <span className={`text-xs font-mono ${hidePrices ? 'text-neutral-500 font-semibold' : 'font-black text-amber-400'}`}>
-                          {hidePrices ? '???' : `${Number(item.value.toFixed(2))}★`}
-                        </span>
-                      </div>
-                      <button
-                        onClick={() => onRemoveFromSideB(idx)}
-                        className="p-1 rounded text-neutral-500 hover:text-red-400 hover:bg-red-500/10 cursor-pointer transition-colors"
-                      >
-                        <X className="h-3.5 w-3.5" />
-                      </button>
-                    </div>
-                  </motion.div>
-                ))}
-              </AnimatePresence>
-
-              {/* Add Button */}
-              <button
-                onClick={() => setPickerTarget('B')}
-                className="w-full mt-2 py-3 border-2 border-dashed border-emerald-500/20 hover:border-emerald-500/50 hover:bg-emerald-500/5 rounded-xl flex items-center justify-center gap-2 text-emerald-400/50 hover:text-emerald-400 transition-all cursor-pointer group"
-              >
-                <div className="p-1 rounded-full bg-emerald-500/10 group-hover:bg-emerald-500/20">
-                  <Plus className="h-4 w-4" />
-                </div>
-                <span className="text-xs font-bold uppercase tracking-wider">
-                  {lang === 'ru' ? 'Добавить предмет' : 'Add Item'}
-                </span>
-              </button>
-            </div>
-
-            <div className="mt-4 pt-3 border-t border-white/5 flex justify-between items-center text-xs font-bold font-mono">
-              <span className="text-neutral-400">{t('calc.total', lang)}</span>
-              <span className={`text-base whitespace-nowrap ${hidePrices ? 'text-neutral-500' : 'text-emerald-400'}`}>
-                {hidePrices ? '???' : `${Number(totalB.toFixed(2))}★`}
-              </span>
-            </div>
-          </div>
+          <TradeSide
+            side="B"
+            items={sideB}
+            title={t('calc.sideB', lang)}
+            badge={t('calc.sideB.badge', lang)}
+            total={totalB}
+            hidePrices={hidePrices}
+            lang={lang}
+            onRemove={onRemoveFromSideB}
+            onAdd={() => setPickerTarget('B')}
+          />
         </div>
 
         {/* Verdict Panel */}

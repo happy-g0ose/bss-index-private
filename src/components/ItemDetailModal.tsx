@@ -91,13 +91,81 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
     });
     if (segment.length) demandSegments.push(segment);
 
-    const pathD = `M ${pricePoints.map(p => `${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' L ')}`;
+    /**
+     * Catmull-Rom spline rendered as cubic Béziers.
+     *
+     * A polyline snaps at every snapshot and reads as a zigzag; this turns the
+     * same exact points into one continuous curve. Nothing is interpolated into
+     * the data itself — the points and their values are untouched, only the
+     * segment between two of them is drawn as a curve. `tension` 1 would be the
+     * original straight line, 0 a very loose curve; ~0.18 stays honest.
+     *
+     * `yClamp` keeps control points inside the plot so a smoothed demand line
+     * cannot bow above 5/5 or below 0/5 between two real readings.
+     */
+    const smoothPath = (
+      pts: { x: number; y: number }[],
+      tension = 0.18,
+      yClamp?: [number, number],
+    ) => {
+      if (!pts.length) return '';
+      if (pts.length < 3) {
+        return 'M ' + pts.map((q) => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join(' L ');
+      }
+      const clampY = (v: number) =>
+        yClamp ? Math.min(yClamp[1], Math.max(yClamp[0], v)) : v;
+      let d = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
+      for (let i = 0; i < pts.length - 1; i++) {
+        const p0 = pts[i - 1] || pts[i];
+        const p1 = pts[i];
+        const p2 = pts[i + 1];
+        const p3 = pts[i + 2] || p2;
+        const c1x = p1.x + (p2.x - p0.x) * tension;
+        const c1y = clampY(p1.y + (p2.y - p0.y) * tension);
+        const c2x = p2.x - (p3.x - p1.x) * tension;
+        const c2y = clampY(p2.y - (p3.y - p1.y) * tension);
+        d += ` C ${c1x.toFixed(1)} ${c1y.toFixed(1)}, ${c2x.toFixed(1)} ${c2y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+      }
+      return d;
+    };
+
+    const pathD = smoothPath(pricePoints);
     const demandPaths = demandSegments
       .filter((s) => s.length > 1)
-      .map((s) => `M ${s.map(p => `${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' L ')}`);
+      .map((s) => smoothPath(s, 0.12, [padT, padT + plotH]));
 
-    const priceTicks = [axisMax, axisMin + axisRange / 2, axisMin];
-    const priceTickLabels = priceTicks.map((v) =>
+    /**
+     * Round axis ticks to human numbers (1, 2, 5 × 10ⁿ) instead of showing the
+     * raw padded bounds. A grid labelled 632 / 328 / 23 is technically correct
+     * and visually unreadable; 600 / 400 / 200 reads at a glance.
+     */
+    const niceTicks = (lo: number, hi: number, target = 3.5) => {
+      const span = hi - lo || 1;
+      const raw = span / target;
+      const mag = Math.pow(10, Math.floor(Math.log10(raw)));
+      let step = 10 * mag;
+      for (const m of [1, 2, 2.5, 5, 10]) {
+        if (m * mag >= raw) { step = m * mag; break; }
+      }
+      const build = (s: number) => {
+        const out: number[] = [];
+        for (let v = Math.ceil(lo / s) * s; v <= hi + 1e-9; v += s) {
+          out.push(Number(v.toFixed(6)));
+        }
+        return out;
+      };
+      let ticks = build(step);
+      if (ticks.length < 2) ticks = build(step / 2);
+      return ticks.length >= 2 ? ticks : [lo, hi];
+    };
+
+    // niceTicks returns axis VALUES; the grid needs PIXELS. These used to be
+    // the same array, so y1 got a price (e.g. 600) and the grid lines landed
+    // outside the 190px plot — the only visible label was a stray number under
+    // the x axis. Map through priceY() and keep the labels in step.
+    const priceTickValues = niceTicks(axisMin, axisMax);
+    const priceTicks = priceTickValues.map((v) => priceY(v));
+    const priceTickLabels = priceTickValues.map((v) =>
       v >= 1000 ? `${(v / 1000).toFixed(1)}k` : Number(v.toFixed(v < 10 ? 1 : 0)).toString()
     );
 
@@ -374,6 +442,24 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                 <h4 className="text-xs uppercase font-bold tracking-widest text-neutral-400 flex items-center gap-1.5 select-none">
                   <Clock className="h-4 w-4 text-blue-400" />
                   {t('item.chart', lang)}
+                  {/* The real span of the data, not an assumed one. The title used
+                      to claim "6 weeks" while the source history can run for a
+                      year and a half. */}
+                  {item.historicalDates && item.historicalDates.length > 1 && (
+                    <span className="ml-1 font-mono text-[9px] font-bold text-neutral-600 normal-case tracking-normal">
+                      {(() => {
+                        const d = item.historicalDates as string[];
+                        const months = lang === 'ru'
+                          ? ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек']
+                          : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+                        const fmt = (s: string) => {
+                          const [y, m] = s.split('-');
+                          return `${months[Number(m) - 1] ?? m} ${(y || '').slice(2)}`;
+                        };
+                        return `${fmt(d[0])} – ${fmt(d[d.length - 1])}`;
+                      })()}
+                    </span>
+                  )}
                 </h4>
                 
                 <div className="relative rounded-xl bg-neutral-950/60 border border-white/5 p-4 overflow-hidden">
@@ -384,7 +470,7 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                       {lang === 'ru' ? 'Цена ★' : 'Price ★'}
                     </span>
                     <span className="flex items-center gap-1.5 text-emerald-400">
-                      <span className="inline-block w-3 border-t-2 border-dashed border-emerald-400" />
+                      <span className="inline-block w-3 border-t-2 border-emerald-400" />
                       {lang === 'ru' ? 'Спрос' : 'Demand'}
                     </span>
                   </div>
@@ -397,6 +483,21 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                     onMouseLeave={handleMouseLeave}
                   >
 
+                    {/* Grid: faint dashed horizontals, whisper-quiet verticals.
+                        The grid is a reference, not a feature — it should sit
+                        under the data, never compete with it. */}
+                    {[0, 1 / 3, 2 / 3, 1].map((f) => (
+                      <line
+                        key={`v-${f}`}
+                        x1={chart.padL + chart.plotW * f}
+                        y1={chart.padT}
+                        x2={chart.padL + chart.plotW * f}
+                        y2={chart.padT + chart.plotH}
+                        stroke="rgba(255,255,255,0.035)"
+                        strokeWidth="1"
+                      />
+                    ))}
+
                     {/* Horizontal grid + left price axis labels */}
                     {chart.priceTicks.map((y, i) => (
                       <g key={`h-${i}`}>
@@ -405,14 +506,15 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                           y1={y}
                           x2={chart.width - chart.padR}
                           y2={y}
-                          stroke="rgba(255,255,255,0.06)"
+                          stroke="rgba(255,255,255,0.055)"
                           strokeWidth="1"
+                          strokeDasharray="2 5"
                         />
                         <text
-                          x={chart.padL - 6}
+                          x={chart.padL - 8}
                           y={y + 3}
                           textAnchor="end"
-                          fill="#71717a"
+                          fill="#8b8b93"
                           fontSize="9"
                           fontFamily="ui-monospace, monospace"
                         >
@@ -446,61 +548,114 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                         y1={chart.padT}
                         x2={chart.pricePoints[hoveredPointIndex].x}
                         y2={chart.padT + chart.plotH}
-                        stroke="rgba(255, 255, 255, 0.14)"
-                        strokeDasharray="4 4"
-                        strokeWidth="1.5"
+                        stroke="rgba(255, 255, 255, 0.16)"
+                        strokeDasharray="3 5"
+                        strokeWidth="1"
                       />
                     )}
 
-                    {/* Price: a single plain line, no fill and no glow */}
+                    {/* Price: one plain curve — still no fill and no glow, just a
+                        smoother line through the exact snapshots. */}
                     <path
                       d={chart.pathD}
                       fill="none"
                       stroke={item.hexColor || '#a855f7'}
-                      strokeWidth="1.75"
+                      strokeWidth="2.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"
                     />
 
-                    {/* Demand: plain dashed line, split where the source has no data */}
+                    {/* Demand: a solid curve like the price line — split where the
+                        source has no data, never bridged across a gap. */}
                     {chart.demandPaths.map((d, i) => (
                       <path
                         key={`demand-${i}`}
                         d={d}
                         fill="none"
                         stroke="#34d399"
-                        strokeWidth="1.5"
-                        strokeDasharray="4 4"
+                        strokeWidth="2"
                         strokeLinecap="round"
                         strokeLinejoin="round"
                       />
                     ))}
 
-                    {/* Price dots */}
-                    {chart.pricePoints.map((p, idx) => (
+                    {/* Dots only when the series is short. With 60 snapshots a dot
+                        per point turns the curve into a bead chain, so a dense
+                        series gets a clean line and one marker on the latest
+                        reading instead. */}
+                    {chart.pricePoints.length <= 20 &&
+                      chart.pricePoints.map((p, idx) => (
+                        <circle
+                          key={idx}
+                          cx={p.x}
+                          cy={p.y}
+                          r="2.2"
+                          fill={item.hexColor || '#a855f7'}
+                          fillOpacity="0.8"
+                          stroke="#050506"
+                          strokeWidth="1.5"
+                        />
+                      ))}
+
+                    {/* The latest reading always gets a marker: that is the number
+                        people came for. */}
+                    {chart.pricePoints.length > 0 && (
                       <circle
-                        key={idx}
-                        cx={p.x}
-                        cy={p.y}
-                        r={hoveredPointIndex === idx ? 5 : 2.5}
-                        className="transition-all duration-200"
+                        cx={chart.pricePoints[chart.pricePoints.length - 1].x}
+                        cy={chart.pricePoints[chart.pricePoints.length - 1].y}
+                        r="3.4"
                         fill={item.hexColor || '#a855f7'}
-                        stroke="#0b0f19"
+                        stroke="#050506"
                         strokeWidth="1.5"
                       />
-                    ))}
+                    )}
+
+                    {/* Hovered point: a solid dot inside a soft ring, so the eye
+                        lands on it instantly. */}
+                    {hoveredPointIndex !== null && (
+                      <>
+                        <circle
+                          cx={chart.pricePoints[hoveredPointIndex].x}
+                          cy={chart.pricePoints[hoveredPointIndex].y}
+                          r="8"
+                          fill="none"
+                          stroke={item.hexColor || '#a855f7'}
+                          strokeWidth="1"
+                          opacity="0.35"
+                        />
+                        <circle
+                          cx={chart.pricePoints[hoveredPointIndex].x}
+                          cy={chart.pricePoints[hoveredPointIndex].y}
+                          r="4.2"
+                          fill={item.hexColor || '#a855f7'}
+                          stroke="#050506"
+                          strokeWidth="1.5"
+                        />
+                      </>
+                    )}
 
                     {/* Demand dot on the hovered snapshot (only when source has it) */}
                     {hoveredPointIndex !== null &&
                       item.historicalDemand?.[hoveredPointIndex] != null && (
-                        <circle
-                          cx={chart.pricePoints[hoveredPointIndex].x}
-                          cy={chart.demandY(item.historicalDemand[hoveredPointIndex] as number)}
-                          r="4"
-                          fill="#34d399"
-                          stroke="#0b0f19"
-                          strokeWidth="1.5"
-                        />
+                        <>
+                          <circle
+                            cx={chart.pricePoints[hoveredPointIndex].x}
+                            cy={chart.demandY(item.historicalDemand[hoveredPointIndex] as number)}
+                            r="8"
+                            fill="none"
+                            stroke="#34d399"
+                            strokeWidth="1"
+                            opacity="0.35"
+                          />
+                          <circle
+                            cx={chart.pricePoints[hoveredPointIndex].x}
+                            cy={chart.demandY(item.historicalDemand[hoveredPointIndex] as number)}
+                            r="3.8"
+                            fill="#34d399"
+                            stroke="#050506"
+                            strokeWidth="1.5"
+                          />
+                        </>
                       )}
                   </svg>
 
@@ -565,9 +720,13 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                           </>
                         );
                       }
+                      // Two-digit year: the history can span more than a year,
+                      // so 14.05 alone would be ambiguous.
                       const formatDateStr = (d: string) => {
                         const parts = d.split('-');
-                        return parts.length === 3 ? `${parts[2]}.${parts[1]}` : d;
+                        return parts.length === 3
+                          ? `${parts[2]}.${parts[1]}.${parts[0].slice(2)}`
+                          : d;
                       };
                       const len = dates.length;
                       if (len < 4) {

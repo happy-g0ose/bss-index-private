@@ -80,10 +80,12 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
   return (
     <div className="space-y-16 animate-in fade-in duration-500">
       {/* Hero Section */}
-      <section className="relative rounded-3xl p-8 md:p-12 overflow-hidden border border-white/5 bg-gradient-to-br from-neutral-900/85 via-[#0c1220]/90 to-[#0b0f19]/90 backdrop-blur-xl min-h-[480px] flex flex-col justify-center">
-        {/* Glow Spheres */}
-        <div className="absolute -top-20 -right-20 w-96 h-96 rounded-full bg-amber-500/5 blur-[100px] pointer-events-none ambient-shape-1" />
-        <div className="absolute -bottom-20 -left-20 w-[450px] h-[450px] rounded-full bg-blue-500/5 blur-[120px] pointer-events-none ambient-shape-2" />
+      <section className="relative rounded-3xl p-8 md:p-12 overflow-hidden border border-white/10 bg-[#0d1220]/70 backdrop-blur-xl min-h-[460px] flex flex-col justify-center">
+        {/* A single hairline of light along the top edge — depth without haze. */}
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-500/45 to-transparent pointer-events-none" />
+        {/* One warm light on the left only. There used to be an indigo field
+            on the right, but on a near-black page it read as a blue stain. */}
+        <div className="pointer-events-none absolute -left-24 -top-32 h-[420px] w-[420px] rounded-full bg-amber-500/[0.06] blur-3xl" />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
           {/* Text Content */}
@@ -106,7 +108,7 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
             <div className="flex flex-wrap gap-4 pt-2">
               <button
                 onClick={() => onNavigate('catalog')}
-                className="group px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-neutral-950 font-extrabold text-xs tracking-wider uppercase transition-all duration-300 flex items-center gap-2 shadow-lg shadow-amber-500/20 hover:scale-[1.02] cursor-pointer"
+                className="group px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-yellow-500 hover:from-amber-300 hover:via-amber-400 hover:to-yellow-400 text-neutral-950 font-extrabold text-xs tracking-wider uppercase transition-all duration-300 flex items-center gap-2 shadow-lg shadow-amber-500/25 hover:shadow-amber-400/35 hover:scale-[1.02] cursor-pointer"
               >
                 <span>{t('home.btn.values', lang)}</span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -120,36 +122,33 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
                 <span>{t('home.btn.calc', lang)}</span>
               </button>
             </div>
+
+            {/* A quiet line of facts instead of more decoration. */}
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-6 text-[11px] font-semibold text-neutral-500">
+              <span><b className="font-mono text-sm text-neutral-200">{items.length}</b> {lang === 'ru' ? 'предметов' : 'items'}</span>
+              <span className="h-3 w-px bg-white/10" />
+              <span><b className="font-mono text-sm text-neutral-200">{new Set(items.map((i) => i.category)).size || 18}</b> {lang === 'ru' ? 'категорий' : 'categories'}</span>
+              <span className="h-3 w-px bg-white/10" />
+              <span className="text-emerald-400/90">{lang === 'ru' ? 'обновляется ежедневно' : 'updated daily'}</span>
+            </div>
           </div>
 
           {/* Animated Float Stickers Side */}
-          <div className="lg:col-span-5 hidden lg:block relative min-h-[350px]">
-            <div className="absolute inset-0 flex items-center justify-center">
+          <div className="lg:col-span-5 hidden lg:grid grid-cols-2 gap-4 content-center">
+            <div className="col-span-2 mb-1 flex items-center gap-3">
+              <span className="text-[10px] font-black uppercase tracking-[0.18em] text-neutral-500">
+                {lang === 'ru' ? 'Сейчас в тренде' : 'Trending now'}
+              </span>
+              <span className="h-px flex-1 bg-white/[0.07]" />
+            </div>
+            <div className="contents">
               {stickers.map((raw, idx) => {
                 const sticker = resolveSticker(raw);
-                // Configure drift animations for floating feel
-                const xOffset = idx % 2 === 0 ? -30 : 30;
-                const yOffset = idx < 2 ? -60 : 60;
-                const duration = 5 + idx * 0.5;
-
                 return (
                   <motion.div
                     key={sticker.keyId}
-                    className="absolute cursor-pointer select-none"
-                    style={{
-                      transform: `translate(${xOffset * 3}px, ${yOffset * 1.5}px)`,
-                      perspective: 1000,
-                    }}
-                    animate={{
-                      y: [yOffset * 1.5 - 6, yOffset * 1.5 + 6, yOffset * 1.5 - 6],
-                      rotate: [idx % 2 === 0 ? -2 : 2, idx % 2 === 0 ? 2 : -2, idx % 2 === 0 ? -2 : 2]
-                    }}
-                    transition={{
-                      repeat: Infinity,
-                      duration: duration,
-                      ease: "easeInOut"
-                    }}
-                    whileHover={{ scale: 1.08, zIndex: 30 }}
+                    className="cursor-pointer select-none"
+                    whileHover={{ y: -3 }}
                   >
                     <AnimatePresence mode="popLayout">
                       <motion.div 
@@ -162,24 +161,21 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
                           stiffness: 260, 
                           damping: 20 
                         }}
-                        className={`p-3 bg-neutral-900/80 backdrop-blur-md rounded-2xl border ${sticker.borderColor} flex items-center gap-3 w-48 shadow-xl hover:border-amber-500/30 transition-colors`}
-                        style={{ 
-                          boxShadow: `0 8px 30px ${sticker.glow}`
-                        }}
-                        onClick={() => handleStickerClick(idx)}
+                        className="p-5 bg-white/[0.025] rounded-2xl border border-white/[0.07] flex flex-col items-center text-center gap-2.5 w-full transition-all duration-300 hover:border-amber-500/30 hover:bg-white/[0.04] hover:-translate-y-1"
+                                                onClick={() => handleStickerClick(idx)}
                       >
                         {sticker.image ? (
                           <img
                             src={sticker.image}
                             alt={sticker.name}
-                            className="w-11 h-11 object-contain drop-shadow-[0_2px_8px_rgba(255,255,255,0.15)]"
+                            className="h-16 w-16 object-contain"
                           />
                         ) : (
-                          <div className="w-11 h-11 rounded-lg bg-white/5" />
+                          <div className="h-16 w-16 rounded-lg bg-white/5" />
                         )}
-                        <div className="text-left leading-tight">
-                          <div className="text-[10px] font-bold text-neutral-400 truncate w-32">{sticker.name}</div>
-                          <div className="text-xs font-black text-white mt-0.5">{sticker.value} <span className="text-[9px] text-amber-500 font-bold">Val</span></div>
+                        <div className="leading-tight">
+                          <div className="font-mono text-base font-black text-amber-400">{sticker.value}<span className="ml-0.5 text-[9px] text-amber-500/70">★</span></div>
+                          <div className="mt-1 text-[10px] font-semibold text-neutral-400 truncate w-28">{sticker.name}</div>
                           <span className={`inline-block text-[8px] font-bold px-1.5 py-0.5 rounded border mt-1 ${sticker.badge}`}>
                             {lang === 'ru' ? sticker.demand : sticker.demandEn}
                           </span>
@@ -207,7 +203,7 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Feature 1: Database */}
-          <div className="p-6 rounded-2xl bg-neutral-900/40 border border-white/5 flex flex-col items-start text-left space-y-4 hover:border-amber-500/10 transition-all duration-300">
+          <div className="p-6 rounded-2xl bg-neutral-900/40 border border-white/5 flex flex-col items-start text-left space-y-4 hover:border-amber-500/25 hover:-translate-y-1 transition-all duration-300">
             <div className="h-10 w-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
               <Layers className="h-5 w-5" />
             </div>
@@ -227,7 +223,7 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
           </div>
 
           {/* Feature 2: Calculator */}
-          <div className="p-6 rounded-2xl bg-neutral-900/40 border border-white/5 flex flex-col items-start text-left space-y-4 hover:border-amber-500/10 transition-all duration-300">
+          <div className="p-6 rounded-2xl bg-neutral-900/40 border border-white/5 flex flex-col items-start text-left space-y-4 hover:border-amber-500/25 hover:-translate-y-1 transition-all duration-300">
             <div className="h-10 w-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400">
               <Calculator className="h-5 w-5" />
             </div>
@@ -247,7 +243,7 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
           </div>
 
           {/* Feature 3: Search */}
-          <div className="p-6 rounded-2xl bg-neutral-900/40 border border-white/5 flex flex-col items-start text-left space-y-4 hover:border-amber-500/10 transition-all duration-300">
+          <div className="p-6 rounded-2xl bg-neutral-900/40 border border-white/5 flex flex-col items-start text-left space-y-4 hover:border-amber-500/25 hover:-translate-y-1 transition-all duration-300">
             <div className="h-10 w-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400">
               <Search className="h-5 w-5" />
             </div>
@@ -291,13 +287,8 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
             <div
               key={`pop-${sticker.name}`}
               onClick={() => onNavigate('catalog')}
-              className={`p-4 rounded-xl bg-neutral-900/30 border border-white/5 hover:border-white/10 hover:bg-neutral-900/60 transition-all duration-300 cursor-pointer flex flex-col items-center text-center space-y-3 relative group`}
+              className="p-4 rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-amber-500/25 hover:bg-white/[0.04] transition-all duration-300 cursor-pointer flex flex-col items-center text-center space-y-3 relative group"
             >
-              {/* Card top glow shadow */}
-              <div 
-                className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" 
-              />
-              
               <div 
                 className="h-16 w-16 rounded-xl flex items-center justify-center transition-transform group-hover:scale-105 duration-300"
                 style={{ background: sticker.glow }}
@@ -313,13 +304,13 @@ export default function Home({ onNavigate, onSearchClick, lang }: HomeProps) {
                 )}
               </div>
 
-              <div>
-                <h4 className="text-xs font-bold text-neutral-200 truncate w-32">
+              <div className="w-full">
+                <p className="font-mono text-base font-black text-amber-400 leading-none">
+                  {sticker.value}<span className="ml-0.5 text-[10px] font-bold text-amber-500/70">★</span>
+                </p>
+                <h4 className="mt-1.5 text-[11px] font-semibold text-neutral-300 truncate w-32 mx-auto">
                   {sticker.name}
                 </h4>
-                <p className="text-[10px] font-black text-amber-400 mt-1">
-                  {sticker.value} <span className="text-[8px] text-neutral-400 font-bold">Val</span>
-                </p>
               </div>
 
               <span className={`text-[8px] font-bold px-2 py-0.5 rounded-full border ${sticker.badge}`}>

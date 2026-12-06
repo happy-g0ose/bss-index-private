@@ -1,0 +1,92 @@
+{
+  "Биквипы": {
+    "file": "beequips.webp",
+    "count": 41,
+    "slug": "beequips"
+  },
+  "Ваучеры": {
+    "file": "vouchers.webp",
+    "count": 6,
+    "slug": "vouchers"
+  },
+  "Грибы": {
+    "file": "mushrooms.webp",
+    "count": 10,
+    "slug": "mushrooms"
+  },
+  "Драгоценности": {
+    "file": "gems.webp",
+    "count": 16,
+    "slug": "gems"
+  },
+  "Звездные знаки": {
+    "file": "star-signs.webp",
+    "count": 12,
+    "slug": "star-signs"
+  },
+  "Иконки нектара": {
+    "file": "nectar-icons.webp",
+    "count": 5,
+    "slug": "nectar-icons"
+  },
+  "Инструменты": {
+    "file": "tools.webp",
+    "count": 19,
+    "slug": "tools"
+  },
+  "Искусство": {
+    "file": "art.webp",
+    "count": 12,
+    "slug": "art"
+  },
+  "Листья": {
+    "file": "leaves.webp",
+    "count": 11,
+    "slug": "leaves"
+  },
+  "Марки": {
+    "file": "stamps.webp",
+    "count": 19,
+    "slug": "stamps"
+  },
+  "Разное": {
+    "file": "misc.webp",
+    "count": 90,
+    "slug": "misc"
+  },
+  "Скины на каба": {
+    "file": "cub-skins.webp",
+    "count": 12,
+    "slug": "cub-skins"
+  },
+  "Скины на улей": {
+    "file": "hive-skins.webp",
+    "count": 12,
+    "slug": "hive-skins"
+  },
+  "Стикеры Пчелождества": {
+    "file": "beesmas-stickers.webp",
+    "count": 11,
+    "slug": "beesmas-stickers"
+  },
+  "Стикеры медведей": {
+    "file": "bear-stickers.webp",
+    "count": 14,
+    "slug": "bear-stickers"
+  },
+  "Стикеры мобов": {
+    "file": "mob-stickers.webp",
+    "count": 18,
+    "slug": "mob-stickers"
+  },
+  "Стикеры пчел": {
+    "file": "bee-stickers.webp",
+    "count": 17,
+    "slug": "bee-stickers"
+  },
+  "Цветы": {
+    "file": "flowers.webp",
+    "count": 5,
+    "slug": "flowers"
+  }
+}

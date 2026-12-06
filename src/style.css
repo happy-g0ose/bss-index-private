@@ -3,6 +3,21 @@
 @theme {
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  /* ============ Corner radii ============
+     The interface is built from `rounded-*` utilities only (no inline
+     border-radius anywhere), so the whole look is rounded by raising the
+     scale here instead of touching every component.
+
+     The steps are deliberately uneven: small things (badges, inputs, chips)
+     gain a little, large surfaces (cards, modals) gain a lot. Scaling
+     everything by the same factor makes the small elements look like pills. */
+  --radius-sm: 0.5rem;    /* 8px  — was 4px  (badges, chips) */
+  --radius-md: 0.625rem;  /* 10px — was 6px  (small buttons) */
+  --radius-lg: 0.875rem;  /* 14px — was 8px  (inputs, list rows) */
+  --radius-xl: 1.25rem;   /* 20px — was 12px (cards) */
+  --radius-2xl: 1.75rem;  /* 28px — was 16px (large panels) */
+  --radius-3xl: 2.25rem;  /* 36px — was 24px (modals) */
 }
 
 /* ============ Dark (default) ============
@@ -10,9 +25,42 @@
    text-neutral-500), so the dark theme stays bright and high-contrast.
    Only component surfaces are themed below. */
 
+/* ============ Sticker wall ============
+   A fixed canvas behind the app. The component keeps its own scrim, so this
+   only handles stacking and the fade-in. The engine paints the wall dark in the
+   dark theme and pale in the light theme, so both get the same texture. */
+.sticker-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.sticker-bg canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  /* Slightly desaturated and softened, so the wall reads as texture instead of
+     competing with the interface for attention. */
+  filter: saturate(0.88) blur(0.4px);
+}
+
+.sticker-bg.is-ready canvas {
+  opacity: 1;
+}
+
+/* The light-theme wall is already washed towards white by the engine; a touch
+   less saturation keeps it from fighting the white cards on top of it. */
+html.light .sticker-bg canvas {
+  filter: saturate(0.72) blur(0.4px);
+}
+
 /* Glass cards */
 .glass-card {
-  background-color: rgba(11, 15, 25, 0.65);
+  background-color: rgba(9, 9, 11, 0.7);
   backdrop-filter: blur(16px) saturate(140%);
   -webkit-backdrop-filter: blur(16px) saturate(140%);
   border: 1px solid rgba(255, 255, 255, 0.04);
@@ -29,57 +77,47 @@
     0 0 50px -15px var(--hover-glow, rgba(139, 92, 246, 0.15));
 }
 
-/* Background presets */
-.bgmode-grid {
-  background-color: #0b0f19;
+/* The single surface the whole site sits on.
+   There used to be five background presets (grid, dots, solid, aurora,
+   halloween). They competed with the content, so the site now uses one calm
+   surface with a soft light falling from the top: depth without noise. */
+/* The surface is nearly black now: the old navy read as blue, and the brief
+   was a blacker page. Depth still comes from a faint warm light top-left and
+   a neutral sheen along the very top — no blue anywhere. */
+.bg-smooth {
+  background-color: #050506;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-  background-size: 44px 44px;
+    radial-gradient(ellipse 70% 55% at 8% -12%, rgba(245, 158, 11, 0.055), transparent 62%),
+    radial-gradient(ellipse 120% 70% at 50% -25%, rgba(255, 255, 255, 0.035), transparent 70%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
-.bgmode-dots {
-  background-color: #0b0f19;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1.5px);
-  background-size: 26px 26px;
-}
+/* Every hardcoded navy surface in the app is remapped here, so the palette
+   could go black without renaming the same class in a dozen components. */
+.bg-\[\#0b0f19\] { background-color: #08080a; }
+.bg-\[\#0b0f19\]\/40 { background-color: rgba(8, 8, 10, 0.42); }
+.bg-\[\#0b0f19\]\/60 { background-color: rgba(8, 8, 10, 0.62); }
+.bg-\[\#0b0f19\]\/80 { background-color: rgba(8, 8, 10, 0.82); }
+.bg-\[\#0b0f19\]\/95 { background-color: rgba(8, 8, 10, 0.96); }
+.bg-\[\#0e1220\] { background-color: #0a0a0c; }
+.bg-\[\#0e1220\]\/60 { background-color: rgba(10, 10, 12, 0.62); }
+.bg-\[\#0d1220\]\/70 { background-color: rgba(10, 10, 12, 0.72); }
+.bg-\[rgba\(11\,15\,25\,0\.65\)\] { background-color: rgba(9, 9, 11, 0.7); }
 
 
 
 
 
-.bgmode-solid {
-  background-color: #0b0f19;
-  background-image: none;
-}
 
 
 
-.bgmode-aurora {
-  background-color: #0b0f19;
-  background-image:
-    radial-gradient(ellipse 70% 45% at 15% 0%, rgba(168, 85, 247, 0.12), transparent 60%),
-    radial-gradient(ellipse 60% 40% at 85% 15%, rgba(56, 189, 248, 0.10), transparent 60%),
-    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(245, 158, 11, 0.08), transparent 62%);
-}
 
-.bgmode-halloween {
-  background-color: #0b0f19;
-  background-image:
-    radial-gradient(circle at 20% 30%, rgba(245, 158, 11, 0.15), transparent 40%),
-    radial-gradient(circle at 80% 70%, rgba(245, 158, 11, 0.1), transparent 40%),
-    repeating-linear-gradient(45deg, rgba(245, 158, 11, 0.06) 0, rgba(245, 158, 11, 0.06) 4px, transparent 4px, transparent 8px),
-    repeating-linear-gradient(-45deg, rgba(245, 158, 11, 0.06) 0, rgba(245, 158, 11, 0.06) 4px, transparent 4px, transparent 8px);
-  background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
-}
 
-html.light .bgmode-halloween {
-  background-color: #f4f5f7;
-  background-image:
-    repeating-linear-gradient(45deg, rgba(15, 23, 42, 0.05) 0, rgba(15, 23, 42, 0.05) 4px, transparent 4px, transparent 8px),
-    repeating-linear-gradient(-45deg, rgba(15, 23, 42, 0.05) 0, rgba(15, 23, 42, 0.05) 4px, transparent 4px, transparent 8px);
-  background-size: 24px 24px, 24px 24px;
-}
+
+
+
+
 
 
 
@@ -179,41 +217,12 @@ html.light footer {
   color: #71717a !important;
 }
 
-html.light .bgmode-grid {
+html.light .bg-smooth {
   background-color: #f4f5f7 !important;
   background-image:
-    linear-gradient(rgba(15, 23, 42, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
-}
-
-html.light .bgmode-dots {
-  background-color: #f4f5f7 !important;
-  background-image: radial-gradient(rgba(15, 23, 42, 0.15) 1.5px, transparent 2px);
-}
-
-
-
-
-
-html.light .bgmode-solid {
-  background-color: #f4f5f7 !important;
-  background-image: none !important;
-}
-
-
-
-html.light .bgmode-aurora {
-  background-color: #f4f5f7 !important;
-  background-image:
-    radial-gradient(ellipse 70% 45% at 15% 0%, rgba(168, 85, 247, 0.12), transparent 60%),
-    radial-gradient(ellipse 60% 40% at 85% 15%, rgba(56, 189, 248, 0.10), transparent 60%),
-    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(245, 158, 11, 0.08), transparent 62%);
-}
-
-
-
-html.light .bgmode-custom {
-  background-color: #f4f5f7 !important;
+    radial-gradient(ellipse 70% 55% at 8% -12%, rgba(245, 158, 11, 0.10), transparent 62%),
+    radial-gradient(ellipse 65% 55% at 92% -10%, rgba(99, 102, 241, 0.10), transparent 64%),
+    radial-gradient(ellipse 120% 70% at 50% -25%, #ffffff, transparent 70%);
 }
 
 html.light ::-webkit-scrollbar-track {
@@ -285,6 +294,9 @@ html.light .bg-neutral-900 {
   background-color: #f4f5f7 !important;
 }
 
+html.light .bg-neutral-950\/55 {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+}
 html.light .bg-neutral-950\/40 {
   background-color: rgba(228, 228, 231, 0.4) !important;
 }
@@ -339,6 +351,28 @@ html.light .text-neutral-500 {
 
 html.light .text-white {
   color: #18181b !important;
+}
+
+/* Light theme: the home hero and its tiles carry their own arbitrary values,
+   which the generic overrides above do not cover. Without these the hero stays
+   a dark panel while its text turns dark too, making it unreadable. */
+html.light .bg-\[\#0d1220\]\/70 {
+  background-color: rgba(255, 255, 255, 0.78) !important;
+}
+html.light .bg-\[\#0d1220\] {
+  background-color: #ffffff !important;
+}
+html.light .bg-white\/\[0\.025\] {
+  background-color: rgba(15, 23, 42, 0.03) !important;
+}
+html.light .bg-white\/\[0\.02\] {
+  background-color: rgba(15, 23, 42, 0.025) !important;
+}
+html.light .border-white\/\[0\.07\] {
+  border-color: rgba(15, 23, 42, 0.09) !important;
+}
+html.light .border-white\/\[0\.06\] {
+  border-color: rgba(15, 23, 42, 0.08) !important;
 }
 
 /* Light theme: gradient text visibility */

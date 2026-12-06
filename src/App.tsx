@@ -1,23 +1,26 @@
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
-import { Filter, SlidersHorizontal, AlertCircle, Search } from 'lucide-react';
+import { Filter, SlidersHorizontal, AlertCircle, Search, GitCompare } from 'lucide-react';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
 import ItemCard from './components/ItemCard';
 import TradeCalculator from './components/TradeCalculator';
 import ItemDetailModal from './components/ItemDetailModal';
+import CompareModal from './components/CompareModal';
 import CommandMenu from './components/CommandMenu';
 import AuthorsModal from './components/AuthorsModal';
 import BeequipsPage from './components/BeequipsPage';
 import ErrorBoundary from './components/ErrorBoundary';
 import SettingsModal from './components/SettingsModal';
-import type { BgMode, Theme } from './components/SettingsModal';
+import StickerBackground from './components/StickerBackground';
+import type { Theme } from './components/SettingsModal';
 import type { BSSItem } from './data/items';
 import { useItems } from './data/itemsStore';
 import type { Language } from './locales';
 import { t, translateCategory } from './locales';
 import { transliterate } from './components/BeequipsPage';
 import { slugFromPath } from './itemSlug';
+import { categoryIcon } from './data/categoryIcons';
 
 type CategoryType = string;
 type SortType = 'value-desc' | 'value-asc' | 'demand-desc' | 'name-asc';
@@ -48,6 +51,8 @@ function BssApp({ items }: { items: BSSItem[] }) {
   const [sideA, setSideA] = useState<BSSItem[]>([]);
   const [sideB, setSideB] = useState<BSSItem[]>([]);
   const [selectedItem, setSelectedItem] = useState<BSSItem | null>(null);
+  // Item comparison window (up to three items on one chart).
+  const [compareOpen, setCompareOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<CategoryType>('Все');
   const [sortingOption, setSortingOption] = useState<SortType>('value-desc');
@@ -75,18 +80,23 @@ function BssApp({ items }: { items: BSSItem[] }) {
     return localStorage.getItem('bss_theme') === 'light' ? 'light' : 'dark';
   });
 
-  const [bg, setBgState] = useState<BgMode>(() => {
-    const saved = localStorage.getItem('bss_bg') as BgMode;
-    const valid: BgMode[] = ['dots', 'grid', 'solid', 'aurora', 'halloween'];
-    return valid.includes(saved) ? saved : 'grid';
-  });
-
   const [reduceMotion, setReduceMotionState] = useState<boolean>(() => {
     return localStorage.getItem('bss_motion') === 'reduced';
   });
 
   const [showWeekBadges, setShowWeekBadgesState] = useState<boolean>(() => {
     return localStorage.getItem('bss_badges') !== 'hidden';
+  });
+
+  // Tiny trend lines on item cards. Opt-out only: existing visitors keep them.
+  const [showSparklines, setShowSparklinesState] = useState<boolean>(() => {
+    return localStorage.getItem('bss_sparklines') !== 'hidden';
+  });
+
+  // The animated sticker wall behind the page. On by default; the only stored
+  // value is the opt-out, so existing visitors keep seeing it.
+  const [stickerBg, setStickerBgState] = useState<boolean>(() => {
+    return localStorage.getItem('bss_sticker_bg') !== 'off';
   });
 
   // These two used to be the raw state setters, so the choices were lost on
@@ -101,26 +111,28 @@ function BssApp({ items }: { items: BSSItem[] }) {
     setShowWeekBadgesState(value);
   };
 
+  const setShowSparklines = (value: boolean) => {
+    localStorage.setItem('bss_sparklines', value ? 'shown' : 'hidden');
+    setShowSparklinesState(value);
+  };
+
+  const setStickerBg = (value: boolean) => {
+    localStorage.setItem('bss_sticker_bg', value ? 'on' : 'off');
+    setStickerBgState(value);
+  };
+
   const setTheme = (t: Theme) => {
     localStorage.setItem('bss_theme', t);
     setThemeState(t);
   };
 
-  const setBg = (newBg: BgMode) => {
-    localStorage.setItem('bss_bg', newBg);
-    setBgState(newBg);
-  };
-
   useEffect(() => {
     const root = document.documentElement;
     root.classList.toggle('light', theme === 'light');
-    // The prerendered block on /item/<slug> pages sits outside #app, so it reads
-    // this attribute instead of the app's own bgmode-* class.
-    root.setAttribute('data-bsbg', bg);
     // The "Reduce motion" setting: framer-motion is handled by <MotionConfig>,
     // this attribute covers the plain CSS animations.
     root.setAttribute('data-motion', reduceMotion ? 'reduced' : 'full');
-  }, [theme, bg, reduceMotion]);
+  }, [theme, reduceMotion]);
 
   // /item/<slug> pages are standalone: the prerendered block above the app is the
   // page. We deliberately do NOT auto-open the item modal here — it would cover
@@ -279,16 +291,24 @@ function BssApp({ items }: { items: BSSItem[] }) {
   return (
     <ErrorBoundary>
     <MotionConfig reducedMotion={reduceMotion ? 'always' : 'user'}>
-    <div className={`min-h-screen bg-[#0b0f19] text-neutral-100 font-sans relative antialiased bgmode-${bg}`}>
+    <div className="min-h-screen bg-smooth text-neutral-100 font-sans relative antialiased">
 
-      {/* Release banner */}
-      <div className="bg-gradient-to-r from-amber-500/80 to-yellow-600/80 text-neutral-950 text-[10px] font-extrabold py-1.5 px-4 text-center tracking-wider uppercase select-none flex items-center justify-center gap-2 shadow-md border-b border-amber-500/10 flex-wrap">
-        <span className="bg-neutral-950 text-amber-500 px-1.5 py-0.5 rounded text-[8px] font-black border border-amber-500/20 tracking-normal inline-block">
+      {/* The animated sticker wall sits behind everything. It keeps its own
+          dark scrim, so nothing on the page loses contrast over it. */}
+      <StickerBackground theme={theme} enabled={stickerBg} />
+
+      {/* Release banner.
+          It used to be a full-width amber bar, which shouted louder than the
+          page underneath. Now it is a quiet glass strip with the version as
+          the only coloured element — the same information, none of the noise. */}
+      <div className="relative z-10 bg-neutral-950/55 backdrop-blur-md text-neutral-400 text-[10px] font-bold py-1.5 px-4 text-center tracking-wider uppercase select-none flex items-center justify-center gap-2 border-b border-white/[0.06] flex-wrap">
+        <span className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-500/35 to-transparent" />
+        <span className="bg-amber-500/12 text-amber-300 px-1.5 py-0.5 rounded-md text-[8px] font-black border border-amber-500/25 tracking-normal inline-block">
           v{__APP_VERSION__}
         </span>
-        <span className="opacity-95">
+        <span className="opacity-90">
           {lang === 'ru' ? 'Открыть поиск:' : 'Open search:'}{' '}
-          <kbd className="bg-neutral-950/20 px-1 py-0.5 rounded font-mono border border-neutral-950/10">Ctrl + K</kbd>
+          <kbd className="bg-white/[0.06] text-neutral-300 px-1 py-0.5 rounded font-mono border border-white/10">Ctrl + K</kbd>
         </span>
       </div>
 
@@ -302,7 +322,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
       />
 
       <ErrorBoundary fallback={null}>
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-12">
+      <main className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-12">
         {/* Tabs Navigation */}
         <div className="flex items-center justify-center gap-2 md:gap-4 border-b border-white/5 pb-6 select-none">
           <button
@@ -410,6 +430,13 @@ function BssApp({ items }: { items: BSSItem[] }) {
 
                 {/* Sorting options select */}
                 <div className="flex items-center gap-2 select-none self-end md:self-auto">
+                  <button
+                    onClick={() => setCompareOpen(true)}
+                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-white/5 bg-neutral-900/50 text-xs font-bold text-neutral-300 hover:text-amber-400 hover:border-amber-500/30 transition-colors cursor-pointer"
+                  >
+                    <GitCompare className="h-3.5 w-3.5" />
+                    {t('compare.button', lang)}
+                  </button>
                   <SlidersHorizontal className="h-4 w-4 text-neutral-500" />
                   <span className="text-xs text-neutral-400 font-bold">{t('catalog.sort.label', lang)}</span>
                   <select
@@ -430,19 +457,33 @@ function BssApp({ items }: { items: BSSItem[] }) {
                 <span className="text-[10px] font-bold text-neutral-500 uppercase tracking-widest mr-2 flex items-center gap-1">
                   <Filter className="h-3.5 w-3.5 text-neutral-500" /> {t('catalog.filter.label', lang)}
                 </span>
-                {categories.map(cat => (
+                {categories.map(cat => {
+                  // Same artwork as the category cards in the trade picker, so
+                  // "Vouchers" is recognisable at a glance instead of a word.
+                  const icon = cat === 'Все' ? '/stickers/cat/all-categories.webp' : categoryIcon(cat)?.src;
+                  return (
                   <button
                     key={cat}
                     onClick={() => setSelectedCategory(cat)}
-                    className={`px-3.5 py-1.5 text-xs font-bold rounded-lg border transition-all duration-200 cursor-pointer ${
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg border transition-all duration-200 cursor-pointer ${
                       selectedCategory === cat
                         ? 'bg-amber-500 border-amber-500 text-neutral-950 font-black shadow-md'
                         : 'bg-neutral-900/40 border-white/5 text-neutral-400 hover:text-neutral-200 hover:border-white/10'
                     }`}
                   >
+                    {icon && (
+                      <img
+                        src={icon}
+                        alt=""
+                        loading="lazy"
+                        className="h-4 w-4 object-contain shrink-0"
+                        onError={(e) => { e.currentTarget.style.display = 'none'; }}
+                      />
+                    )}
                     {translateCategory(cat, lang)}
                   </button>
-                ))}
+                  );
+                })}
               </div>
 
             </div>
@@ -464,6 +505,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
                       onAddToSideB={handleAddToSideB}
                       lang={lang}
                       searchQuery={searchQuery}
+                      showSparkline={showSparklines}
                     />
                   ))
                 ) : (
@@ -547,6 +589,12 @@ function BssApp({ items }: { items: BSSItem[] }) {
       </footer>
 
       {/* Deep-Dive Detailed Item Modal Drawer */}
+      <CompareModal
+        isOpen={compareOpen}
+        onClose={() => setCompareOpen(false)}
+        lang={lang}
+      />
+
       <ItemDetailModal
         item={selectedItem}
         onClose={() => setSelectedItem(null)}
@@ -577,12 +625,14 @@ function BssApp({ items }: { items: BSSItem[] }) {
         lang={lang}
         theme={theme}
         setTheme={setTheme}
-        bg={bg}
-        setBg={setBg}
         reduceMotion={reduceMotion}
         setReduceMotion={setReduceMotion}
         showWeekBadges={showWeekBadges}
         setShowWeekBadges={setShowWeekBadges}
+        showSparklines={showSparklines}
+        setShowSparklines={setShowSparklines}
+        stickerBg={stickerBg}
+        setStickerBg={setStickerBg}
       />
 
       {/* Toast Notification */}

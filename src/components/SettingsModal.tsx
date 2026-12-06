@@ -1,21 +1,10 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Settings, Image, Zap, Eye, TrendingUp } from 'lucide-react';
+import { X, Settings, Image, Zap, Eye, TrendingUp, Layers, Activity } from 'lucide-react';
 import type { Language } from '../locales';
 import { t } from '../locales';
 
 export type Theme = 'dark' | 'light';
-export type BgMode = 'dots' | 'grid' | 'solid' | 'aurora' | 'halloween';
-
-/** Background presets offered in the settings UI, with their i18n key. */
-const BG_PRESETS: { id: BgMode; key: string }[] = [
-  { id: 'dots', key: 'settings.bg.dots' },
-  { id: 'grid', key: 'settings.bg.grid' },
-  { id: 'solid', key: 'settings.bg.solid' },
-  { id: 'aurora', key: 'settings.bg.aurora' },
-  { id: 'halloween', key: 'settings.bg.halloween' },
-];
-
 
 interface SettingsModalProps {
   isOpen: boolean;
@@ -23,12 +12,14 @@ interface SettingsModalProps {
   lang: Language;
   theme: 'dark' | 'light';
   setTheme: (theme: 'dark' | 'light') => void;
-  bg: BgMode;
-  setBg: (bg: BgMode) => void;
   reduceMotion: boolean;
   setReduceMotion: (v: boolean) => void;
   showWeekBadges: boolean;
   setShowWeekBadges: (v: boolean) => void;
+  showSparklines: boolean;
+  setShowSparklines: (v: boolean) => void;
+  stickerBg: boolean;
+  setStickerBg: (v: boolean) => void;
 }
 
 export default function SettingsModal({
@@ -37,12 +28,14 @@ export default function SettingsModal({
   lang,
   theme,
   setTheme,
-  bg,
-  setBg,
   reduceMotion,
   setReduceMotion,
   showWeekBadges,
   setShowWeekBadges,
+  showSparklines,
+  setShowSparklines,
+  stickerBg,
+  setStickerBg,
 }: SettingsModalProps) {
   useEffect(() => {
     if (isOpen) {
@@ -131,39 +124,6 @@ export default function SettingsModal({
                 </div>
               </div>
 
-              {/* Background picker */}
-              <div className="space-y-2.5">
-                <div className="flex items-center gap-1.5">
-                  <Image className="h-3.5 w-3.5 text-neutral-500" />
-                  <span className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest">
-                    {t('settings.bg', lang)}
-                  </span>
-                </div>
-                <div className="grid grid-cols-2 gap-2">
-                  {BG_PRESETS.map((preset) => {
-                    const active = bg === preset.id;
-                    return (
-                      <button
-                        key={preset.id}
-                        onClick={() => setBg(preset.id)}
-                        title={t(preset.key, lang)}
-                        className={`flex flex-col items-center gap-1.5 px-2 py-2.5 rounded-xl border transition-all cursor-pointer ${
-                          active
-                            ? 'border-amber-500 bg-amber-500/10 text-amber-400'
-                            : 'bg-neutral-900/40 border-white/5 text-neutral-400 hover:border-white/15 hover:text-neutral-200'
-                        }`}
-                      >
-                        {/* live swatch: the real background preset, rendered small */}
-                        <span className={`h-7 w-full rounded-md border border-white/10 bgmode-${preset.id} shrink-0`} />
-                        <span className="text-[10px] font-bold leading-tight text-center">
-                          {t(preset.key, lang)}
-                        </span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
               {/* Behavior toggles */}
               <div className="space-y-2.5">
                 <div className="flex items-center gap-1.5">
@@ -172,6 +132,37 @@ export default function SettingsModal({
                     {t('settings.behavior', lang)}
                   </span>
                 </div>
+
+                {/* Sticker wall */}
+                <button
+                  onClick={() => setStickerBg(!stickerBg)}
+                  role="switch"
+                  aria-checked={stickerBg}
+                  className="w-full flex items-center justify-between gap-3 p-3.5 rounded-xl border border-white/5 bg-neutral-900/30 hover:bg-neutral-900/50 transition-all cursor-pointer"
+                >
+                  <div className="flex items-center gap-2.5 text-left">
+                    <Layers className="h-4 w-4 text-neutral-400 shrink-0" />
+                    <div>
+                      <div className="text-xs font-bold text-neutral-200">
+                        {t('settings.stickerBg', lang)}
+                      </div>
+                      <div className="text-[10px] text-neutral-500 mt-0.5">
+                        {t('settings.stickerBgDesc', lang)}
+                      </div>
+                    </div>
+                  </div>
+                  <span
+                    className={`relative h-6 w-11 shrink-0 rounded-full transition-colors duration-300 ${
+                      stickerBg ? 'bg-amber-500' : 'bg-neutral-700'
+                    }`}
+                  >
+                    <span
+                      className={`absolute top-0.5 left-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-300 ${
+                        stickerBg ? 'translate-x-5' : 'translate-x-0'
+                      }`}
+                    />
+                  </span>
+                </button>
 
                 {/* Reduce motion */}
                 <button
@@ -230,6 +221,37 @@ export default function SettingsModal({
                     <span
                       className={`absolute top-0.5 left-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-300 ${
                         showWeekBadges ? 'translate-x-5' : 'translate-x-0'
+                      }`}
+                    />
+                  </span>
+                </button>
+
+                {/* Card sparklines */}
+                <button
+                  onClick={() => setShowSparklines(!showSparklines)}
+                  role="switch"
+                  aria-checked={showSparklines}
+                  className="w-full flex items-center justify-between gap-3 p-3.5 rounded-xl border border-white/5 bg-neutral-900/30 hover:bg-neutral-900/50 transition-all cursor-pointer"
+                >
+                  <div className="flex items-center gap-2.5 text-left">
+                    <Activity className="h-4 w-4 text-neutral-400 shrink-0" />
+                    <div>
+                      <div className="text-xs font-bold text-neutral-200">
+                        {t('settings.sparklines', lang)}
+                      </div>
+                      <div className="text-[10px] text-neutral-500 mt-0.5">
+                        {t('settings.sparklinesDesc', lang)}
+                      </div>
+                    </div>
+                  </div>
+                  <span
+                    className={`relative h-6 w-11 shrink-0 rounded-full transition-colors duration-300 ${
+                      showSparklines ? 'bg-amber-500' : 'bg-neutral-700'
+                    }`}
+                  >
+                    <span
+                      className={`absolute top-0.5 left-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-300 ${
+                        showSparklines ? 'translate-x-5' : 'translate-x-0'
                       }`}
                     />
                   </span>
