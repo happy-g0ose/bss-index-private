@@ -14435,17 +14435,19 @@
     "name": "Шапка в виде ёлки",
     "englishName": "Beesmas Tree Hat",
     "category": "Биквипы",
-    "value": 35.0,
+    "value": 25.0,
     "valueLow": 0.0,
-    "valueHigh": 70.0,
+    "valueHigh": 50.0,
     "demand": "Низкий",
-    "stability": "Стабильно",
+    "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
     "historicalPrices": [
-      0.415
+      0.415,
+      0.325
     ],
     "historicalDates": [
-      "2026-07-07"
+      "2026-07-07",
+      "2026-12-06"
     ],
     "image": "https://bssmvalues.com/images/Beesmas_Tree_Hat.png",
     "beequipData": [
@@ -14454,118 +14456,116 @@
         "rolls": [
           {
             "rollName": "{HB} 4.5-5 Crah",
-            "valueLow": 0.33,
-            "valueHigh": 0.5,
-            "value": 0.415,
+            "valueLow": 0.25,
+            "valueHigh": 0.4,
+            "value": 0.325,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 5.1-5.5 Crah",
-            "valueLow": 1.0,
-            "valueHigh": 2.0,
-            "value": 1.5,
+            "valueLow": 0.5,
+            "valueHigh": 1.0,
+            "value": 0.75,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 5.6-6 Crah",
-            "valueLow": 4.0,
-            "valueHigh": 8.0,
-            "value": 6.0,
+            "valueLow": 2.0,
+            "valueHigh": 4.0,
+            "value": 3.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 6.1-6.5 Crah",
+            "valueLow": 6.0,
+            "valueHigh": 8.0,
+            "value": 7.0,
+            "demand": "Низкий"
+          },
+          {
+            "rollName": "{HB} 6.6-6.9 Crah",
             "valueLow": 9.0,
             "valueHigh": 13.0,
             "value": 11.0,
             "demand": "Низкий"
           },
           {
-            "rollName": "{HB} 6.6-6.9 Crah",
+            "rollName": "{HB} 7 Crah",
             "valueLow": 14.0,
-            "valueHigh": 18.0,
-            "value": 16.0,
+            "valueHigh": 16.0,
+            "value": 15.0,
             "demand": "Низкий"
           },
           {
-            "rollName": "{HB} 7 Crah",
-            "valueLow": 22.0,
-            "valueHigh": 24.0,
-            "value": 23.0,
-            "demand": "Средний"
-          },
-          {
             "rollName": "{HB} 7.1 Crah",
-            "valueLow": 25.0,
-            "valueHigh": 27.0,
-            "value": 26.0,
-            "demand": "Средний"
+            "valueLow": 17.0,
+            "valueHigh": 19.0,
+            "value": 18.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.2 Crah",
-            "valueLow": 28.0,
-            "valueHigh": 30.0,
-            "value": 29.0,
-            "demand": "Средний"
+            "valueLow": 20.0,
+            "valueHigh": 22.0,
+            "value": 21.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.3 Crah",
-            "valueLow": 31.0,
-            "valueHigh": 33.0,
-            "value": 32.0,
-            "demand": "Средний"
+            "valueLow": 23.0,
+            "valueHigh": 25.0,
+            "value": 24.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.4 Crah",
-            "valueLow": 35.0,
-            "valueHigh": 38.0,
-            "value": 36.5,
-            "demand": "Средний"
+            "valueLow": 26.0,
+            "valueHigh": 28.0,
+            "value": 27.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.5 Crah",
-            "valueLow": 40.0,
-            "valueHigh": 43.0,
-            "value": 41.5,
-            "demand": "Высокий"
+            "valueLow": 30.0,
+            "valueHigh": 32.0,
+            "value": 31.0,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 7.6 Crah",
-            "valueLow": 45.0,
-            "valueHigh": 48.0,
-            "value": 46.5,
-            "demand": "Высокий"
+            "valueLow": 34.0,
+            "valueHigh": 36.0,
+            "value": 35.0,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 7.7 Crah",
-            "valueLow": 50.0,
-            "valueHigh": 54.0,
-            "value": 52.0,
-            "demand": "Высокий"
+            "valueLow": 38.0,
+            "valueHigh": 40.0,
+            "value": 39.0,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 7.8 Crah",
-            "valueLow": 55.0,
-            "valueHigh": 58.0,
-            "value": 56.5,
-            "demand": "Хайп"
+            "valueLow": 42.0,
+            "valueHigh": 44.0,
+            "value": 43.0,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 7.9 Crah",
-            "valueLow": 60.0,
-            "valueHigh": 60.0,
-            "value": 60.0,
-            "demand": "Хайп",
-            "valueText": ">=60",
-            "isFloor": true
+            "valueLow": 47.0,
+            "valueHigh": 49.0,
+            "value": 48.0,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} ≥ 8 Crah",
-            "valueLow": 70.0,
-            "valueHigh": 70.0,
-            "value": 70.0,
-            "demand": "Хайп",
-            "valueText": ">=70",
+            "valueLow": 50.0,
+            "valueHigh": 50.0,
+            "value": 50.0,
+            "demand": "Средний",
+            "valueText": ">=50",
             "isFloor": true
           }
         ]
@@ -14626,7 +14626,8 @@
       }
     ],
     "historicalDemand": [
-      1
+      1,
+      0
     ]
   },
   {
@@ -15936,19 +15937,21 @@
     "name": "Талисман демона",
     "englishName": "Demon Talisman",
     "category": "Биквипы",
-    "value": 60.0,
+    "value": 80.0,
     "valueLow": 0.0,
-    "valueHigh": 120.0,
+    "valueHigh": 160.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
     "historicalPrices": [
       0.0,
+      0.0,
       0.0
     ],
     "historicalDates": [
       "2026-06-22",
-      "2026-07-04"
+      "2026-07-04",
+      "2026-12-06"
     ],
     "image": "https://bssmvalues.com/images/demon_talisman_1782076177517_45407b06.webp",
     "beequipData": [
@@ -15957,12 +15960,12 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Inferno",
-            "valueLow": 120.0,
-            "valueHigh": 120.0,
-            "value": 120.0,
+            "valueLow": 160.0,
+            "valueHigh": 160.0,
+            "value": 160.0,
             "demand": "Низкий",
-            "valueText": "{Snow Cub}",
-            "isFloor": false
+            "valueText": ">={Snow Cub}+{Noob Cub}",
+            "isFloor": true
           }
         ]
       },
@@ -16004,7 +16007,8 @@
     ],
     "historicalDemand": [
       1,
-      1
+      1,
+      2
     ]
   },
   {
@@ -17519,10 +17523,10 @@
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
     "historicalPrices": [
-      2.0
+      1.75
     ],
     "historicalDates": [
-      "2026-04-15"
+      "2026-12-06"
     ],
     "image": "https://bssmvalues.com/images/Pinecone.png",
     "beequipData": [
@@ -17531,16 +17535,16 @@
         "rolls": [
           {
             "rollName": "13 Ptc + 10 Pp 4★ Pot",
-            "valueLow": 0.75,
-            "valueHigh": 1.0,
-            "value": 0.875,
-            "demand": "Средний"
+            "valueLow": 1.5,
+            "valueHigh": 2.0,
+            "value": 1.75,
+            "demand": "Высокий"
           },
           {
             "rollName": "13 Ptc + 10 Pp 5★ Pot",
-            "valueLow": 2.75,
-            "valueHigh": 3.25,
-            "value": 3.0,
+            "valueLow": 2.5,
+            "valueHigh": 3.0,
+            "value": 2.75,
             "demand": "Высокий"
           },
           {
@@ -17552,9 +17556,9 @@
           },
           {
             "rollName": "14 Ptc + 10 Pp 5★ Pot",
-            "valueLow": 20.0,
-            "valueHigh": 23.0,
-            "value": 21.5,
+            "valueLow": 17.0,
+            "valueHigh": 19.0,
+            "value": 18.0,
             "demand": "Средний"
           },
           {
@@ -17573,17 +17577,17 @@
           },
           {
             "rollName": "14 Ptc + ≤ 9 Pp 5★ Pot",
-            "valueLow": 10.0,
-            "valueHigh": 12.0,
-            "value": 11.0,
+            "valueLow": 9.0,
+            "valueHigh": 11.0,
+            "value": 10.0,
             "demand": "Средний"
           },
           {
             "rollName": "14 Ptc + ≤ 9 Ptp ≤3★ Pot",
             "valueLow": 1.5,
-            "valueHigh": 2.5,
-            "value": 2.0,
-            "demand": "Низкий"
+            "valueHigh": 2.0,
+            "value": 1.75,
+            "demand": "Высокий"
           },
           {
             "rollName": "15 Ptc + 10 Pp 4★ Pot",
@@ -17594,10 +17598,10 @@
           },
           {
             "rollName": "15 Ptc + 10 Pp 5★ Pot",
-            "valueLow": 43.0,
-            "valueHigh": 48.0,
-            "value": 45.5,
-            "demand": "Хайп"
+            "valueLow": 35.0,
+            "valueHigh": 38.0,
+            "value": 36.5,
+            "demand": "Низкий"
           },
           {
             "rollName": "15 Ptc + 10 Pp ≤3★ Pot",
@@ -17615,10 +17619,10 @@
           },
           {
             "rollName": "15 Ptc + ≤ 9 Pp 5★ Pot",
-            "valueLow": 25.0,
-            "valueHigh": 30.0,
-            "value": 27.5,
-            "demand": "Высокий"
+            "valueLow": 22.0,
+            "valueHigh": 24.0,
+            "value": 23.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "15 Ptc + ≤ 9 Ptp ≤3★ Pot",
@@ -17629,16 +17633,23 @@
           },
           {
             "rollName": "≤13 Ptc + ≤9 Pp 4★ Pot",
-            "valueLow": 0.75,
-            "valueHigh": 1.0,
-            "value": 0.875,
-            "demand": "Средний"
+            "valueLow": 1.5,
+            "valueHigh": 2.0,
+            "value": 1.75,
+            "demand": "Высокий"
           },
           {
             "rollName": "≤13 Ptc + ≤9 Pp 5★ Pot",
-            "valueLow": 2.75,
-            "valueHigh": 3.25,
-            "value": 3.0,
+            "valueLow": 2.5,
+            "valueHigh": 3.0,
+            "value": 2.75,
+            "demand": "Высокий"
+          },
+          {
+            "rollName": "13 Ptc + 10 Pp 3★ Pot",
+            "valueLow": 1.5,
+            "valueHigh": 2.0,
+            "value": 1.75,
             "demand": "Высокий"
           }
         ]
@@ -17648,30 +17659,30 @@
         "rolls": [
           {
             "rollName": "13 Ptc + 10 Pp + 1 Ar 4★ Pot",
-            "valueLow": 1.0,
-            "valueHigh": 1.25,
-            "value": 1.125,
+            "valueLow": 1.5,
+            "valueHigh": 2.0,
+            "value": 1.75,
             "demand": "Высокий"
           },
           {
             "rollName": "13 Ptc + 10 Pp + 1 Ar 5★ Pot",
-            "valueLow": 2.75,
-            "valueHigh": 3.25,
-            "value": 3.0,
+            "valueLow": 2.5,
+            "valueHigh": 3.0,
+            "value": 2.75,
             "demand": "Высокий"
           },
           {
             "rollName": "13 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot",
-            "valueLow": 0.75,
-            "valueHigh": 1.0,
-            "value": 0.875,
+            "valueLow": 1.5,
+            "valueHigh": 2.0,
+            "value": 1.75,
             "demand": "Высокий"
           },
           {
             "rollName": "13 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot",
-            "valueLow": 2.75,
-            "valueHigh": 3.25,
-            "value": 3.0,
+            "valueLow": 2.5,
+            "valueHigh": 3.0,
+            "value": 2.75,
             "demand": "Высокий"
           },
           {
@@ -17690,10 +17701,10 @@
           },
           {
             "rollName": "14 Ptc + 10 Pp + 1 Ar 5★ Pot",
-            "valueLow": 35.0,
-            "valueHigh": 40.0,
-            "value": 37.5,
-            "demand": "Хайп"
+            "valueLow": 30.0,
+            "valueHigh": 33.0,
+            "value": 31.5,
+            "demand": "Средний"
           },
           {
             "rollName": "14 Ptc + ≤ 9 Pp + 1 Ar 3★ Pot",
@@ -17711,9 +17722,9 @@
           },
           {
             "rollName": "14 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot (Unwaxed)",
-            "valueLow": 23.0,
-            "valueHigh": 26.0,
-            "value": 24.5,
+            "valueLow": 20.0,
+            "valueHigh": 22.0,
+            "value": 21.0,
             "demand": "Средний"
           },
           {
@@ -17732,10 +17743,10 @@
           },
           {
             "rollName": "15 Ptc + 10 Pp + 1 Ar 5★ Pot",
-            "valueLow": 67.0,
-            "valueHigh": 75.0,
-            "value": 71.0,
-            "demand": "Хайп"
+            "valueLow": 53.0,
+            "valueHigh": 58.0,
+            "value": 55.5,
+            "demand": "Низкий"
           },
           {
             "rollName": "15 Ptc + ≤ 9 Pp + 1 Ar 3★ Pot (Unwaxed)",
@@ -17753,10 +17764,24 @@
           },
           {
             "rollName": "15 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot",
-            "valueLow": 50.0,
-            "valueHigh": 55.0,
-            "value": 52.5,
-            "demand": "Хайп"
+            "valueLow": 40.0,
+            "valueHigh": 44.0,
+            "value": 42.0,
+            "demand": "Низкий"
+          },
+          {
+            "rollName": "13 Ptc + 10 Pp + 1 Ar 3★ Pot",
+            "valueLow": 1.5,
+            "valueHigh": 2.0,
+            "value": 1.75,
+            "demand": "Высокий"
+          },
+          {
+            "rollName": "13 Ptc + 9 Pp + 1 Ar 3★ Pot",
+            "valueLow": 1.5,
+            "valueHigh": 2.0,
+            "value": 1.75,
+            "demand": "Высокий"
           }
         ]
       },
@@ -19644,9 +19669,9 @@
         "rolls": [
           {
             "rollName": "{HB} 1 Bond from Treats",
-            "valueLow": 90.0,
-            "valueHigh": 100.0,
-            "value": 95.0,
+            "valueLow": 85.0,
+            "valueHigh": 95.0,
+            "value": 90.0,
             "demand": "Средний"
           }
         ]
@@ -21245,9 +21270,9 @@
     "name": "Игрушечный рожок",
     "englishName": "Toy Horn",
     "category": "Биквипы",
-    "value": 170.125,
+    "value": 138.125,
     "valueLow": 0.25,
-    "valueHigh": 340.0,
+    "valueHigh": 276.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -21287,11 +21312,11 @@
           },
           {
             "rollName": "{HB} 4 Bap",
-            "valueLow": 340.0,
-            "valueHigh": 340.0,
-            "value": 340.0,
+            "valueLow": 276.0,
+            "valueHigh": 276.0,
+            "value": 276.0,
             "demand": "Хайп",
-            "valueText": ">=4*{Bee Cub}+{Snow Cub}",
+            "valueText": ">=5*{Bee Cub}+{Gloomy Cub}",
             "isFloor": true
           }
         ]
