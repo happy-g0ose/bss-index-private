@@ -15023,9 +15023,9 @@
     "name": "Камфорный бальзам",
     "englishName": "Camphor Lip Balm",
     "category": "Биквипы",
-    "value": 500.05,
+    "value": 425.05,
     "valueLow": 0.1,
-    "valueHigh": 1000.0,
+    "valueHigh": 850.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -15098,30 +15098,30 @@
           },
           {
             "rollName": "{HB} 13 Bp + 3 Gbp",
-            "valueLow": 4.0,
-            "valueHigh": 5.0,
-            "value": 4.5,
+            "valueLow": 3.0,
+            "valueHigh": 4.0,
+            "value": 3.5,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 13 Bp + 4 Gbp",
-            "valueLow": 10.0,
-            "valueHigh": 12.0,
-            "value": 11.0,
+            "valueLow": 8.0,
+            "valueHigh": 10.0,
+            "value": 9.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 13 Bp + 5 Gbp",
-            "valueLow": 25.0,
-            "valueHigh": 28.0,
-            "value": 26.5,
+            "valueLow": 20.0,
+            "valueHigh": 23.0,
+            "value": 21.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 13 Bp + 6 Gbp",
-            "valueLow": 50.0,
-            "valueHigh": 55.0,
-            "value": 52.5,
+            "valueLow": 43.0,
+            "valueHigh": 48.0,
+            "value": 45.5,
             "demand": "Высокий"
           },
           {
@@ -15133,211 +15133,211 @@
           },
           {
             "rollName": "{HB} 14 Bp + 3 Gbp",
-            "valueLow": 7.0,
-            "valueHigh": 9.0,
-            "value": 8.0,
+            "valueLow": 6.0,
+            "valueHigh": 8.0,
+            "value": 7.0,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 14 Bp + 4 Gbp",
-            "valueLow": 17.0,
-            "valueHigh": 18.0,
-            "value": 17.5,
+            "valueLow": 15.0,
+            "valueHigh": 16.0,
+            "value": 15.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 14 Bp + 5 Gbp",
-            "valueLow": 34.0,
-            "valueHigh": 36.0,
-            "value": 35.0,
+            "valueLow": 30.0,
+            "valueHigh": 32.0,
+            "value": 31.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 14 Bp + 6 Gbp",
-            "valueLow": 70.0,
-            "valueHigh": 75.0,
-            "value": 72.5,
+            "valueLow": 62.0,
+            "valueHigh": 68.0,
+            "value": 65.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 15 Bp + 2 Gbp",
-            "valueLow": 4.0,
-            "valueHigh": 5.0,
-            "value": 4.5,
+            "valueLow": 3.0,
+            "valueHigh": 4.0,
+            "value": 3.5,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 15 Bp + 3 Gbp",
-            "valueLow": 12.0,
-            "valueHigh": 14.0,
-            "value": 13.0,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 15 Bp + 4 Gbp",
-            "valueLow": 30.0,
-            "valueHigh": 33.0,
-            "value": 31.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 15 Bp + 5 Gbp",
-            "valueLow": 60.0,
-            "valueHigh": 63.0,
-            "value": 61.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 15 Bp + 6 Gbp",
-            "valueLow": 130.0,
-            "valueHigh": 140.0,
-            "value": 135.0,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 16 Bp + 2 Gbp",
             "valueLow": 10.0,
             "valueHigh": 12.0,
             "value": 11.0,
             "demand": "Средний"
           },
           {
+            "rollName": "{HB} 15 Bp + 4 Gbp",
+            "valueLow": 26.0,
+            "valueHigh": 30.0,
+            "value": 28.0,
+            "demand": "Высокий"
+          },
+          {
+            "rollName": "{HB} 15 Bp + 5 Gbp",
+            "valueLow": 51.0,
+            "valueHigh": 55.0,
+            "value": 53.0,
+            "demand": "Хайп"
+          },
+          {
+            "rollName": "{HB} 15 Bp + 6 Gbp",
+            "valueLow": 110.0,
+            "valueHigh": 120.0,
+            "value": 115.0,
+            "demand": "Хайп"
+          },
+          {
+            "rollName": "{HB} 16 Bp + 2 Gbp",
+            "valueLow": 8.0,
+            "valueHigh": 10.0,
+            "value": 9.0,
+            "demand": "Средний"
+          },
+          {
             "rollName": "{HB} 16 Bp + 3 Gbp",
-            "valueLow": 24.0,
-            "valueHigh": 26.0,
-            "value": 25.0,
+            "valueLow": 20.0,
+            "valueHigh": 23.0,
+            "value": 21.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 16 Bp + 4 Gbp",
-            "valueLow": 58.0,
-            "valueHigh": 64.0,
-            "value": 61.0,
+            "valueLow": 48.0,
+            "valueHigh": 54.0,
+            "value": 51.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 16 Bp + 5 Gbp",
-            "valueLow": 120.0,
-            "valueHigh": 135.0,
-            "value": 127.5,
+            "valueLow": 100.0,
+            "valueHigh": 115.0,
+            "value": 107.5,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 16 Bp + 6 Gbp",
-            "valueLow": 240.0,
-            "valueHigh": 250.0,
-            "value": 245.0,
+            "valueLow": 205.0,
+            "valueHigh": 215.0,
+            "value": 210.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 17 Bp + 2 Gbp",
-            "valueLow": 23.0,
-            "valueHigh": 25.0,
-            "value": 24.0,
+            "valueLow": 20.0,
+            "valueHigh": 23.0,
+            "value": 21.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 17 Bp + 3 Gbp",
-            "valueLow": 46.0,
-            "valueHigh": 48.0,
-            "value": 47.0,
+            "valueLow": 38.0,
+            "valueHigh": 40.0,
+            "value": 39.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 17 Bp + 4 Gbp",
-            "valueLow": 100.0,
-            "valueHigh": 105.0,
-            "value": 102.5,
+            "valueLow": 85.0,
+            "valueHigh": 90.0,
+            "value": 87.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 17 Bp + 5 Gbp",
-            "valueLow": 200.0,
-            "valueHigh": 210.0,
-            "value": 205.0,
+            "valueLow": 170.0,
+            "valueHigh": 180.0,
+            "value": 175.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 17 Bp + 6 Gbp",
-            "valueLow": 400.0,
-            "valueHigh": 400.0,
-            "value": 400.0,
+            "valueLow": 325.0,
+            "valueHigh": 325.0,
+            "value": 325.0,
             "demand": "Хайп",
-            "valueText": ">=400",
+            "valueText": ">=325",
             "isFloor": true
           },
           {
             "rollName": "{HB} 18 Bp + 2 Gbp",
-            "valueLow": 39.0,
-            "valueHigh": 43.0,
-            "value": 41.0,
+            "valueLow": 32.0,
+            "valueHigh": 36.0,
+            "value": 34.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 18 Bp + 3 Gbp",
-            "valueLow": 85.0,
-            "valueHigh": 95.0,
-            "value": 90.0,
+            "valueLow": 70.0,
+            "valueHigh": 80.0,
+            "value": 75.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 18 Bp + 4 Gbp",
-            "valueLow": 195.0,
-            "valueHigh": 205.0,
-            "value": 200.0,
+            "valueLow": 160.0,
+            "valueHigh": 170.0,
+            "value": 165.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 18 Bp + 5 Gbp",
-            "valueLow": 300.0,
-            "valueHigh": 320.0,
-            "value": 310.0,
+            "valueLow": 250.0,
+            "valueHigh": 275.0,
+            "value": 262.5,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 18 Bp + 6 Gbp",
-            "valueLow": 600.0,
-            "valueHigh": 600.0,
-            "value": 600.0,
+            "valueLow": 500.0,
+            "valueHigh": 500.0,
+            "value": 500.0,
             "demand": "Хайп",
-            "valueText": ">=600",
+            "valueText": ">=500",
             "isFloor": true
           },
           {
             "rollName": "{HB} 19 Bp + 2 Gbp",
-            "valueLow": 60.0,
-            "valueHigh": 64.0,
-            "value": 62.0,
+            "valueLow": 49.0,
+            "valueHigh": 52.0,
+            "value": 50.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 19 Bp + 3 Gbp",
-            "valueLow": 140.0,
-            "valueHigh": 150.0,
-            "value": 145.0,
+            "valueLow": 115.0,
+            "valueHigh": 125.0,
+            "value": 120.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 19 Bp + 4 Gbp",
-            "valueLow": 260.0,
-            "valueHigh": 280.0,
-            "value": 270.0,
+            "valueLow": 220.0,
+            "valueHigh": 240.0,
+            "value": 230.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 19 Bp + 5 Gbp",
-            "valueLow": 550.0,
-            "valueHigh": 600.0,
-            "value": 575.0,
+            "valueLow": 450.0,
+            "valueHigh": 500.0,
+            "value": 475.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 19 Bp + 6 Gbp",
-            "valueLow": 1000.0,
-            "valueHigh": 1000.0,
-            "value": 1000.0,
+            "valueLow": 850.0,
+            "valueHigh": 850.0,
+            "value": 850.0,
             "demand": "Хайп",
-            "valueText": ">=1000",
+            "valueText": ">=850",
             "isFloor": true
           }
         ]
@@ -16521,13 +16521,15 @@
     "valueLow": 0.5,
     "valueHigh": 1500.0,
     "demand": "Низкий",
-    "stability": "Стабильно",
+    "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
     "historicalPrices": [
-      5.5
+      5.5,
+      4.5
     ],
     "historicalDates": [
-      "2026-06-11"
+      "2026-06-11",
+      "2026-12-08"
     ],
     "image": "https://bssmvalues.com/images/Kazoo.png",
     "beequipData": [
@@ -16536,60 +16538,60 @@
         "rolls": [
           {
             "rollName": "{HB} 2 Ctp 4★ Pot",
-            "valueLow": 5.0,
-            "valueHigh": 6.0,
-            "value": 5.5,
-            "demand": "Высокий"
+            "valueLow": 4.0,
+            "valueHigh": 5.0,
+            "value": 4.5,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 2 Ctp 5★ Pot",
-            "valueLow": 10.0,
-            "valueHigh": 13.0,
-            "value": 11.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 3 Ctp 4★ Pot",
             "valueLow": 8.0,
             "valueHigh": 10.0,
             "value": 9.0,
+            "demand": "Средний"
+          },
+          {
+            "rollName": "{HB} 3 Ctp 4★ Pot",
+            "valueLow": 6.0,
+            "valueHigh": 8.0,
+            "value": 7.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 3 Ctp 5★ Pot",
+            "valueLow": 12.0,
+            "valueHigh": 15.0,
+            "value": 13.5,
+            "demand": "Высокий"
+          },
+          {
+            "rollName": "{HB} 4 Ctp 4★ Pot",
             "valueLow": 15.0,
             "valueHigh": 18.0,
             "value": 16.5,
             "demand": "Высокий"
           },
           {
-            "rollName": "{HB} 4 Ctp 4★ Pot",
-            "valueLow": 22.0,
-            "valueHigh": 25.0,
-            "value": 23.5,
-            "demand": "Высокий"
-          },
-          {
             "rollName": "{HB} 4 Ctp 5★ Pot",
             "valueLow": 30.0,
-            "valueHigh": 35.0,
-            "value": 32.5,
+            "valueHigh": 34.0,
+            "value": 32.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 5 Ctp 4★ Pot",
-            "valueLow": 40.0,
-            "valueHigh": 45.0,
-            "value": 42.5,
+            "valueLow": 24.0,
+            "valueHigh": 28.0,
+            "value": 26.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 5 Ctp 5★ Pot",
-            "valueLow": 60.0,
-            "valueHigh": 60.0,
-            "value": 60.0,
+            "valueLow": 40.0,
+            "valueHigh": 40.0,
+            "value": 40.0,
             "demand": "Хайп",
-            "valueText": ">=60",
+            "valueText": ">=40",
             "isFloor": true
           }
         ]
@@ -16646,9 +16648,9 @@
           },
           {
             "rollName": "No base Ctp 5★ Pot",
-            "valueLow": 6.0,
-            "valueHigh": 7.0,
-            "value": 6.5,
+            "valueLow": 5.0,
+            "valueHigh": 6.0,
+            "value": 5.5,
             "demand": "Хайп"
           },
           {
@@ -16824,7 +16826,8 @@
       }
     ],
     "historicalDemand": [
-      4
+      4,
+      3
     ]
   },
   {
@@ -18471,10 +18474,10 @@
           },
           {
             "rollName": "Focus + {HB} 1 Scc",
-            "valueLow": 13.0,
-            "valueHigh": 14.0,
-            "value": 13.5,
-            "demand": "Высокий"
+            "valueLow": 15.0,
+            "valueHigh": 16.0,
+            "value": 15.5,
+            "demand": "Хайп"
           },
           {
             "rollName": "{HB} 1 Scc",
@@ -18497,23 +18500,23 @@
           },
           {
             "rollName": "3★ Pot",
-            "valueLow": 6.5,
-            "valueHigh": 7.0,
-            "value": 6.75,
+            "valueLow": 6.0,
+            "valueHigh": 6.5,
+            "value": 6.25,
             "demand": "Высокий"
           },
           {
             "rollName": "4★ Pot",
-            "valueLow": 13.0,
-            "valueHigh": 14.0,
-            "value": 13.5,
+            "valueLow": 12.0,
+            "valueHigh": 13.0,
+            "value": 12.5,
             "demand": "Высокий"
           },
           {
             "rollName": "5★ Pot",
-            "valueLow": 26.0,
-            "valueHigh": 29.0,
-            "value": 27.5,
+            "valueLow": 24.0,
+            "valueHigh": 27.0,
+            "value": 25.5,
             "demand": "Хайп"
           },
           {
@@ -19670,8 +19673,8 @@
           {
             "rollName": "{HB} 1 Bond from Treats",
             "valueLow": 85.0,
-            "valueHigh": 95.0,
-            "value": 90.0,
+            "valueHigh": 90.0,
+            "value": 87.5,
             "demand": "Средний"
           }
         ]

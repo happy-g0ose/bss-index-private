@@ -20808,7 +20808,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-11-30T03:49:40.909Z",
+      "last_updated": "2026-12-08T04:16:59.931Z",
       "stat_groups": {
         "Bubble Pollen (Full Waxed)": {
           "{HB} 15 Bp": {
@@ -20917,27 +20917,55 @@
           },
           "{HB} 13 Bp + 3 Gbp": {
             "demand": 2,
-            "value_min": "4",
-            "value_max": "5",
-            "history": []
+            "value_min": "3",
+            "value_max": "4",
+            "history": [
+              {
+                "date": "2026-12-08",
+                "demand": 2,
+                "value_min": "3",
+                "value_max": "4"
+              }
+            ]
           },
           "{HB} 13 Bp + 4 Gbp": {
             "demand": 2,
-            "value_min": "10",
-            "value_max": "12",
-            "history": []
+            "value_min": "8",
+            "value_max": "10",
+            "history": [
+              {
+                "date": "2026-12-08",
+                "demand": 2,
+                "value_min": "8",
+                "value_max": "10"
+              }
+            ]
           },
           "{HB} 13 Bp + 5 Gbp": {
             "demand": 3,
-            "value_min": "25",
-            "value_max": "28",
-            "history": []
+            "value_min": "20",
+            "value_max": "23",
+            "history": [
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "20",
+                "value_max": "23"
+              }
+            ]
           },
           "{HB} 13 Bp + 6 Gbp": {
             "demand": 4,
-            "value_min": "50",
-            "value_max": "55",
-            "history": []
+            "value_min": "43",
+            "value_max": "48",
+            "history": [
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "43",
+                "value_max": "48"
+              }
+            ]
           },
           "{HB} 14 Bp + 2 Gbp": {
             "demand": 1,
@@ -20966,8 +20994,8 @@
           },
           "{HB} 14 Bp + 3 Gbp": {
             "demand": 3,
-            "value_min": "7",
-            "value_max": "9",
+            "value_min": "6",
+            "value_max": "8",
             "history": [
               {
                 "date": "2026-04-04",
@@ -20992,13 +21020,19 @@
                 "demand": 3,
                 "value_min": "7",
                 "value_max": "9"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "6",
+                "value_max": "8"
               }
             ]
           },
           "{HB} 14 Bp + 4 Gbp": {
             "demand": 3,
-            "value_min": "17",
-            "value_max": "18",
+            "value_min": "15",
+            "value_max": "16",
             "history": [
               {
                 "date": "2026-04-04",
@@ -21023,13 +21057,19 @@
                 "demand": 3,
                 "value_min": "17",
                 "value_max": "18"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "15",
+                "value_max": "16"
               }
             ]
           },
           "{HB} 14 Bp + 5 Gbp": {
             "demand": 4,
-            "value_min": "34",
-            "value_max": "36",
+            "value_min": "30",
+            "value_max": "32",
             "history": [
               {
                 "date": "2026-04-04",
@@ -21054,13 +21094,19 @@
                 "demand": 4,
                 "value_min": "34",
                 "value_max": "36"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "30",
+                "value_max": "32"
               }
             ]
           },
           "{HB} 14 Bp + 6 Gbp": {
             "demand": 5,
-            "value_min": "70",
-            "value_max": "75",
+            "value_min": "62",
+            "value_max": "68",
             "history": [
               {
                 "date": "2026-06-13",
@@ -21079,13 +21125,19 @@
                 "demand": 5,
                 "value_min": "70",
                 "value_max": "75"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "62",
+                "value_max": "68"
               }
             ]
           },
           "{HB} 15 Bp + 2 Gbp": {
             "demand": 2,
-            "value_min": "4",
-            "value_max": "5",
+            "value_min": "3",
+            "value_max": "4",
             "history": [
               {
                 "date": "2026-04-04",
@@ -21110,13 +21162,19 @@
                 "demand": 2,
                 "value_min": "4",
                 "value_max": "5"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 2,
+                "value_min": "3",
+                "value_max": "4"
               }
             ]
           },
           "{HB} 15 Bp + 3 Gbp": {
             "demand": 3,
-            "value_min": "12",
-            "value_max": "14",
+            "value_min": "10",
+            "value_max": "12",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21153,13 +21211,19 @@
                 "demand": 3,
                 "value_min": "12",
                 "value_max": "14"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "10",
+                "value_max": "12"
               }
             ]
           },
           "{HB} 15 Bp + 4 Gbp": {
             "demand": 4,
-            "value_min": "30",
-            "value_max": "33",
+            "value_min": "26",
+            "value_max": "30",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21190,13 +21254,19 @@
                 "demand": 4,
                 "value_min": "30",
                 "value_max": "33"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "26",
+                "value_max": "30"
               }
             ]
           },
           "{HB} 15 Bp + 5 Gbp": {
             "demand": 5,
-            "value_min": "60",
-            "value_max": "63",
+            "value_min": "51",
+            "value_max": "55",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21227,13 +21297,19 @@
                 "demand": 5,
                 "value_min": "60",
                 "value_max": "63"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "51",
+                "value_max": "55"
               }
             ]
           },
           "{HB} 15 Bp + 6 Gbp": {
             "demand": 5,
-            "value_min": "130",
-            "value_max": "140",
+            "value_min": "110",
+            "value_max": "120",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21258,13 +21334,19 @@
                 "demand": 5,
                 "value_min": "130",
                 "value_max": "140"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "110",
+                "value_max": "120"
               }
             ]
           },
           "{HB} 16 Bp + 2 Gbp": {
             "demand": 3,
-            "value_min": "10",
-            "value_max": "12",
+            "value_min": "8",
+            "value_max": "10",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21295,13 +21377,19 @@
                 "demand": 3,
                 "value_min": "10",
                 "value_max": "12"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "8",
+                "value_max": "10"
               }
             ]
           },
           "{HB} 16 Bp + 3 Gbp": {
             "demand": 4,
-            "value_min": "24",
-            "value_max": "26",
+            "value_min": "20",
+            "value_max": "23",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21332,13 +21420,19 @@
                 "demand": 4,
                 "value_min": "24",
                 "value_max": "26"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "20",
+                "value_max": "23"
               }
             ]
           },
           "{HB} 16 Bp + 4 Gbp": {
             "demand": 4,
-            "value_min": "58",
-            "value_max": "64",
+            "value_min": "48",
+            "value_max": "54",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21369,13 +21463,19 @@
                 "demand": 4,
                 "value_min": "58",
                 "value_max": "64"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "48",
+                "value_max": "54"
               }
             ]
           },
           "{HB} 16 Bp + 5 Gbp": {
             "demand": 5,
-            "value_min": "120",
-            "value_max": "135",
+            "value_min": "100",
+            "value_max": "115",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21400,13 +21500,19 @@
                 "demand": 5,
                 "value_min": "120",
                 "value_max": "135"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "100",
+                "value_max": "115"
               }
             ]
           },
           "{HB} 16 Bp + 6 Gbp": {
             "demand": 5,
-            "value_min": "240",
-            "value_max": "250",
+            "value_min": "205",
+            "value_max": "215",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21437,13 +21543,19 @@
                 "demand": 5,
                 "value_min": "240",
                 "value_max": "250"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "205",
+                "value_max": "215"
               }
             ]
           },
           "{HB} 17 Bp + 2 Gbp": {
             "demand": 3,
-            "value_min": "23",
-            "value_max": "25",
+            "value_min": "20",
+            "value_max": "23",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21474,13 +21586,19 @@
                 "demand": 3,
                 "value_min": "23",
                 "value_max": "25"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "20",
+                "value_max": "23"
               }
             ]
           },
           "{HB} 17 Bp + 3 Gbp": {
             "demand": 4,
-            "value_min": "46",
-            "value_max": "48",
+            "value_min": "38",
+            "value_max": "40",
             "history": [
               {
                 "date": "2026-04-04",
@@ -21505,13 +21623,19 @@
                 "demand": 4,
                 "value_min": "46",
                 "value_max": "48"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "38",
+                "value_max": "40"
               }
             ]
           },
           "{HB} 17 Bp + 4 Gbp": {
             "demand": 4,
-            "value_min": "100",
-            "value_max": "105",
+            "value_min": "85",
+            "value_max": "90",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21536,13 +21660,19 @@
                 "demand": 4,
                 "value_min": "100",
                 "value_max": "105"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "85",
+                "value_max": "90"
               }
             ]
           },
           "{HB} 17 Bp + 5 Gbp": {
             "demand": 5,
-            "value_min": "200",
-            "value_max": "210",
+            "value_min": "170",
+            "value_max": "180",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21573,12 +21703,18 @@
                 "demand": 5,
                 "value_min": "200",
                 "value_max": "210"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "170",
+                "value_max": "180"
               }
             ]
           },
           "{HB} 17 Bp + 6 Gbp": {
             "demand": 5,
-            "value_min": ">=400",
+            "value_min": ">=325",
             "value_max": null,
             "history": [
               {
@@ -21610,13 +21746,19 @@
                 "demand": 5,
                 "value_min": ">=400",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": ">=325",
+                "value_max": null
               }
             ]
           },
           "{HB} 18 Bp + 2 Gbp": {
             "demand": 4,
-            "value_min": "39",
-            "value_max": "43",
+            "value_min": "32",
+            "value_max": "36",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21641,13 +21783,19 @@
                 "demand": 4,
                 "value_min": "39",
                 "value_max": "43"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "32",
+                "value_max": "36"
               }
             ]
           },
           "{HB} 18 Bp + 3 Gbp": {
             "demand": 5,
-            "value_min": "85",
-            "value_max": "95",
+            "value_min": "70",
+            "value_max": "80",
             "history": [
               {
                 "date": "2026-06-13",
@@ -21666,13 +21814,19 @@
                 "demand": 5,
                 "value_min": "85",
                 "value_max": "95"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "70",
+                "value_max": "80"
               }
             ]
           },
           "{HB} 18 Bp + 4 Gbp": {
             "demand": 5,
-            "value_min": "195",
-            "value_max": "205",
+            "value_min": "160",
+            "value_max": "170",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21703,13 +21857,19 @@
                 "demand": 5,
                 "value_min": "195",
                 "value_max": "205"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "160",
+                "value_max": "170"
               }
             ]
           },
           "{HB} 18 Bp + 5 Gbp": {
             "demand": 5,
-            "value_min": "300",
-            "value_max": "320",
+            "value_min": "250",
+            "value_max": "275",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21740,12 +21900,18 @@
                 "demand": 5,
                 "value_min": "300",
                 "value_max": "320"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "250",
+                "value_max": "275"
               }
             ]
           },
           "{HB} 18 Bp + 6 Gbp": {
             "demand": 5,
-            "value_min": ">=600",
+            "value_min": ">=500",
             "value_max": null,
             "history": [
               {
@@ -21777,13 +21943,19 @@
                 "demand": 5,
                 "value_min": ">=600",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": ">=500",
+                "value_max": null
               }
             ]
           },
           "{HB} 19 Bp + 2 Gbp": {
             "demand": 4,
-            "value_min": "60",
-            "value_max": "64",
+            "value_min": "49",
+            "value_max": "52",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21808,13 +21980,19 @@
                 "demand": 4,
                 "value_min": "60",
                 "value_max": "64"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "49",
+                "value_max": "52"
               }
             ]
           },
           "{HB} 19 Bp + 3 Gbp": {
             "demand": 5,
-            "value_min": "140",
-            "value_max": "150",
+            "value_min": "115",
+            "value_max": "125",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21845,13 +22023,19 @@
                 "demand": 5,
                 "value_min": "140",
                 "value_max": "150"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "115",
+                "value_max": "125"
               }
             ]
           },
           "{HB} 19 Bp + 4 Gbp": {
             "demand": 5,
-            "value_min": "260",
-            "value_max": "280",
+            "value_min": "220",
+            "value_max": "240",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21888,13 +22072,19 @@
                 "demand": 5,
                 "value_min": "260",
                 "value_max": "280"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "220",
+                "value_max": "240"
               }
             ]
           },
           "{HB} 19 Bp + 5 Gbp": {
             "demand": 5,
-            "value_min": "550",
-            "value_max": "600",
+            "value_min": "450",
+            "value_max": "500",
             "history": [
               {
                 "date": "2026-03-09",
@@ -21925,12 +22115,18 @@
                 "demand": 5,
                 "value_min": "550",
                 "value_max": "600"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "450",
+                "value_max": "500"
               }
             ]
           },
           "{HB} 19 Bp + 6 Gbp": {
             "demand": 5,
-            "value_min": ">=1000",
+            "value_min": ">=850",
             "value_max": null,
             "history": [
               {
@@ -21961,6 +22157,12 @@
                 "date": "2026-11-27",
                 "demand": 5,
                 "value_min": ">=1000",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": ">=850",
                 "value_max": null
               }
             ]
@@ -25538,39 +25740,51 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-09-21T04:59:41.885Z",
+      "last_updated": "2026-12-08T04:00:03.252Z",
       "stat_groups": {
         "Base Critical Power (Unwaxed)": {
           "{HB} 2 Ctp 4★ Pot": {
-            "demand": 4,
-            "value_min": "5",
-            "value_max": "6",
+            "demand": 3,
+            "value_min": "4",
+            "value_max": "5",
             "history": [
               {
                 "date": "2026-06-11",
                 "demand": 4,
                 "value_min": "5",
                 "value_max": "6"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "4",
+                "value_max": "5"
               }
             ]
           },
           "{HB} 2 Ctp 5★ Pot": {
-            "demand": 4,
-            "value_min": "10",
-            "value_max": "13",
+            "demand": 3,
+            "value_min": "8",
+            "value_max": "10",
             "history": [
               {
                 "date": "2026-06-11",
                 "demand": 4,
                 "value_min": "10",
                 "value_max": "13"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "8",
+                "value_max": "10"
               }
             ]
           },
           "{HB} 3 Ctp 4★ Pot": {
             "demand": 4,
-            "value_min": "8",
-            "value_max": "10",
+            "value_min": "6",
+            "value_max": "8",
             "history": [
               {
                 "date": "2026-04-04",
@@ -25595,13 +25809,19 @@
                 "demand": 4,
                 "value_min": "8",
                 "value_max": "10"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "6",
+                "value_max": "8"
               }
             ]
           },
           "{HB} 3 Ctp 5★ Pot": {
             "demand": 4,
-            "value_min": "15",
-            "value_max": "18",
+            "value_min": "12",
+            "value_max": "15",
             "history": [
               {
                 "date": "2026-04-04",
@@ -25614,13 +25834,19 @@
                 "demand": 4,
                 "value_min": "15",
                 "value_max": "18"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "12",
+                "value_max": "15"
               }
             ]
           },
           "{HB} 4 Ctp 4★ Pot": {
             "demand": 4,
-            "value_min": "22",
-            "value_max": "25",
+            "value_min": "15",
+            "value_max": "18",
             "history": [
               {
                 "date": "2026-04-04",
@@ -25645,13 +25871,19 @@
                 "demand": 4,
                 "value_min": "22",
                 "value_max": "25"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "15",
+                "value_max": "18"
               }
             ]
           },
           "{HB} 4 Ctp 5★ Pot": {
             "demand": 4,
             "value_min": "30",
-            "value_max": "35",
+            "value_max": "34",
             "history": [
               {
                 "date": "2026-04-04",
@@ -25664,13 +25896,19 @@
                 "demand": 4,
                 "value_min": "30",
                 "value_max": "35"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "30",
+                "value_max": "34"
               }
             ]
           },
           "{HB} 5 Ctp 4★ Pot": {
             "demand": 5,
-            "value_min": "40",
-            "value_max": "45",
+            "value_min": "24",
+            "value_max": "28",
             "history": [
               {
                 "date": "2026-04-04",
@@ -25683,12 +25921,18 @@
                 "demand": 5,
                 "value_min": "40",
                 "value_max": "45"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "24",
+                "value_max": "28"
               }
             ]
           },
           "{HB} 5 Ctp 5★ Pot": {
             "demand": 5,
-            "value_min": ">=60",
+            "value_min": ">=40",
             "value_max": null,
             "history": [
               {
@@ -25707,6 +25951,12 @@
                 "date": "2026-06-11",
                 "demand": 5,
                 "value_min": ">=60",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": ">=40",
                 "value_max": null
               }
             ]
@@ -25927,8 +26177,8 @@
           },
           "No base Ctp 5★ Pot": {
             "demand": 5,
-            "value_min": "6",
-            "value_max": "7",
+            "value_min": "5",
+            "value_max": "6",
             "history": [
               {
                 "date": "2026-04-04",
@@ -25947,6 +26197,12 @@
                 "demand": 5,
                 "value_min": "6",
                 "value_max": "7"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "5",
+                "value_max": "6"
               }
             ]
           },
@@ -31929,7 +32185,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": "Shades above 1/6, 1/6/F, and their SCP equivalents may receive significant overpays due to Beemas approaching soon.",
-      "last_updated": "2026-12-02T23:56:45.900Z",
+      "last_updated": "2026-12-08T04:22:11.967Z",
       "stat_groups": {
         "Focus + Super Crit Chance (Full Waxed)": {
           "Focus": {
@@ -31946,9 +32202,9 @@
             ]
           },
           "Focus + {HB} 1 Scc": {
-            "demand": 4,
-            "value_min": "13",
-            "value_max": "14",
+            "demand": 5,
+            "value_min": "15",
+            "value_max": "16",
             "history": [
               {
                 "date": "2026-04-02",
@@ -31961,6 +32217,12 @@
                 "demand": 4,
                 "value_min": "13",
                 "value_max": "14"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "15",
+                "value_max": "16"
               }
             ]
           },
@@ -32000,8 +32262,8 @@
           },
           "3★ Pot": {
             "demand": 4,
-            "value_min": "6.5",
-            "value_max": "7",
+            "value_min": "6",
+            "value_max": "6.5",
             "history": [
               {
                 "date": "2026-04-04",
@@ -32044,13 +32306,19 @@
                 "demand": 4,
                 "value_min": "6.5",
                 "value_max": "7"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "6",
+                "value_max": "6.5"
               }
             ]
           },
           "4★ Pot": {
             "demand": 4,
-            "value_min": "13",
-            "value_max": "14",
+            "value_min": "12",
+            "value_max": "13",
             "history": [
               {
                 "date": "2026-03-10",
@@ -32135,13 +32403,19 @@
                 "demand": 4,
                 "value_min": "13",
                 "value_max": "14"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 4,
+                "value_min": "12",
+                "value_max": "13"
               }
             ]
           },
           "5★ Pot": {
             "demand": 5,
-            "value_min": "26",
-            "value_max": "29",
+            "value_min": "24",
+            "value_max": "27",
             "history": [
               {
                 "date": "2026-03-10",
@@ -32232,6 +32506,12 @@
                 "demand": 5,
                 "value_min": "26",
                 "value_max": "29"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 5,
+                "value_min": "24",
+                "value_max": "27"
               }
             ]
           },
@@ -36154,7 +36434,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-06T20:52:56.395Z",
+      "last_updated": "2026-12-08T04:21:12.637Z",
       "stat_groups": {
         "Baby Love (Full Waxed)": {
           "{+Ability from wax} Baby Love": {
@@ -36241,7 +36521,7 @@
           "{HB} 1 Bond from Treats": {
             "demand": 3,
             "value_min": "85",
-            "value_max": "95",
+            "value_max": "90",
             "history": [
               {
                 "date": "2026-03-09",
@@ -36296,6 +36576,12 @@
                 "demand": 3,
                 "value_min": "85",
                 "value_max": "95"
+              },
+              {
+                "date": "2026-12-08",
+                "demand": 3,
+                "value_min": "85",
+                "value_max": "90"
               }
             ]
           }
