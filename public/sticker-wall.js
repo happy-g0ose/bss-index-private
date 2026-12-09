@@ -269,7 +269,19 @@
     var slots = [];
     var files = [];
     var started = false;
-    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var dpr = Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.5 : 2);
+
+    /**
+     * Phones get fewer stickers on the canvas: the wall looks the same, but it
+     * downloads and composites a fraction of the images, which is the
+     * difference between a fast first paint and a janky one on mobile data.
+     */
+    function tileBudget() {
+      var w = window.innerWidth;
+      if (w < 640) return 80;
+      if (w < 1024) return 140;
+      return files.length;
+    }
 
     function size() {
       return {
@@ -422,7 +434,7 @@
         if (cancelled || !Array.isArray(list) || list.length === 0) return;
         files = list;
         var dim = size();
-        slots = layoutSlots(files.length, dim.w, dim.h);
+        slots = layoutSlots(Math.min(files.length, tileBudget()), dim.w, dim.h);
 
         var staticOnly = reducedMotion();
         cancelLoading = loadImages(files, slots, function (loaded, settled) {
@@ -447,7 +459,7 @@
         if (cancelled || slots.length === 0) return;
         window.cancelAnimationFrame(raf);
         var dim = size();
-        slots = layoutSlots(files.length, dim.w, dim.h);
+        slots = layoutSlots(Math.min(files.length, tileBudget()), dim.w, dim.h);
         var built = prepare(slots, dim.w, dim.h);
         if (built) drawCompleted(built.slots, built.committed, built.w, built.h);
       }, 220);

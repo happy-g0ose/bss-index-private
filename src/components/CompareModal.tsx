@@ -364,7 +364,7 @@ export default function CompareModal({ isOpen, onClose, lang, initialIds }: Comp
                 {chart.ticks.map((tick) => (
                   <g key={'tick-' + tick.v}>
                     <line x1={PAD_L} x2={CHART_W - PAD_R} y1={tick.y} y2={tick.y} stroke="rgba(255,255,255,0.06)" strokeWidth="1" />
-                    <text x={PAD_L - 8} y={tick.y + 3.5} textAnchor="end" fontSize="9" fill="#71717a" fontFamily="ui-monospace, monospace">
+                    <text x={PAD_L - 8} y={tick.y + 3.5} textAnchor="end" className="chart-label-lg" fontSize="9" fill="#71717a" fontFamily="ui-monospace, monospace">
                       {mode === 'price' ? fmtPrice(tick.v) + '★' : (tick.v > 0 ? '+' : '') + tick.v.toFixed(0) + '%'}
                     </text>
                   </g>
@@ -377,7 +377,7 @@ export default function CompareModal({ isOpen, onClose, lang, initialIds }: Comp
 
                 {/* X labels */}
                 {chart.xTicks.map((tick) => (
-                  <text key={'x-' + tick.x} x={tick.x} y={CHART_H - 8} textAnchor="middle" fontSize="9" fill="#71717a" fontFamily="ui-monospace, monospace">
+                  <text key={'x-' + tick.x} x={tick.x} y={CHART_H - 8} textAnchor="middle" className="chart-label-lg" fontSize="9" fill="#71717a" fontFamily="ui-monospace, monospace">
                     {tick.label}
                   </text>
                 ))}

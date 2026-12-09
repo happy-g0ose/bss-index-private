@@ -3,6 +3,7 @@ import type { MouseEvent } from 'react';
 import { motion, type Variants } from 'framer-motion';
 import { TrendingUp, TrendingDown, Minus, Plus } from 'lucide-react';
 import { transliterate, resolveQuery, getStatBadgesForGroup, RU_ABBR_MAP, STAT_ABBR_LABELS } from './BeequipsPage';
+import RollText from './RollText';
 import type { BSSItem } from '../data/items';
 import { formatRollValue } from '../data/rollValue';
 import type { Language } from '../locales';
@@ -342,7 +343,7 @@ export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, in
                   return (
                     <div key={rIdx} className="flex items-center justify-between gap-2 text-xs p-1.5 rounded-lg bg-neutral-900/40 border border-white/5">
                       <span className="font-medium text-neutral-200 flex-1 break-words pr-1 leading-snug">
-                        {roll.rollName}
+                        <RollText text={roll.rollName} />
                       </span>
                       <div className="flex items-center gap-1.5 shrink-0">
                         <span className="font-mono font-bold text-amber-400 bg-amber-400/5 px-1.5 py-0.5 rounded border border-amber-400/10 whitespace-nowrap text-[10px]">

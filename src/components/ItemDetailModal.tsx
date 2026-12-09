@@ -6,6 +6,7 @@ import type { BSSItem } from '../data/items';
 import { formatRollValue } from '../data/rollValue';
 import type { Language } from '../locales';
 import { t, translateDemand, translateStability, translateCategory } from '../locales';
+import RollText from './RollText';
 
 interface ItemDetailModalProps {
   item: BSSItem | null;
@@ -354,7 +355,7 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                   {item.beequipData.map((group, gIdx) => (
                     <div key={gIdx} className="rounded-xl border border-white/5 bg-neutral-950/60 p-4 space-y-2.5">
                       <h5 className="text-[10px] uppercase font-mono font-black text-neutral-400 tracking-wider select-none border-b border-white/5 pb-1">
-                        {group.groupName}
+                        <RollText text={group.groupName} />
                       </h5>
                       <div className="grid grid-cols-1 gap-2">
                         {group.rolls.map((roll, rIdx) => {
@@ -375,7 +376,7 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                           return (
                             <div key={rIdx} className="flex items-center justify-between gap-3 text-xs p-2 rounded-lg bg-neutral-900/40 hover:bg-neutral-900/80 transition-colors border border-white/5">
                               <span className="font-medium text-neutral-200 flex-1 break-words pr-2 leading-snug">
-                                {roll.rollName}
+                                <RollText text={roll.rollName} />
                               </span>
                               <div className="flex items-center gap-2 shrink-0">
                                 {/* Value */}
@@ -515,6 +516,7 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                           y={y + 3}
                           textAnchor="end"
                           fill="#8b8b93"
+                          className="chart-label-md"
                           fontSize="9"
                           fontFamily="ui-monospace, monospace"
                         >
@@ -533,6 +535,7 @@ export default function ItemDetailModal({ item, onClose, onAddToSideA, onAddToSi
                           y={y + 3}
                           textAnchor="start"
                           fill="#34d399"
+                          className="chart-label-md"
                           fontSize="9"
                           fontFamily="ui-monospace, monospace"
                         >

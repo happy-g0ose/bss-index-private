@@ -8,6 +8,7 @@ import { useItems } from '../data/itemsStore';
 import type { Language } from '../locales';
 import { t, translateCategory } from '../locales';
 import { CATEGORY_ICON_ORDER, categoryIcon } from '../data/categoryIcons';
+import RollText from './RollText';
 
 interface ItemPickerModalProps {
   isOpen: boolean;
@@ -140,7 +141,7 @@ export default function ItemPickerModal({ isOpen, onClose, onSelect, lang, initi
                 {selectedBeequip.beequipData?.map((group, gIdx) => (
                   <div key={gIdx} className="rounded-xl border border-white/5 bg-neutral-950/60 p-3 space-y-2">
                     <h5 className="text-[10px] uppercase font-mono font-black text-neutral-500 tracking-wider select-none border-b border-white/5 pb-1">
-                      {group.groupName}
+                      <RollText text={group.groupName} />
                     </h5>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
                       {group.rolls.map((roll, rIdx) => {
@@ -171,7 +172,7 @@ export default function ItemPickerModal({ isOpen, onClose, onSelect, lang, initi
                             className="flex flex-col text-left p-2.5 rounded-lg bg-neutral-900/40 hover:bg-neutral-900/80 hover:border-amber-500/30 transition-all border border-white/5 cursor-pointer group"
                           >
                             <span className="text-xs font-bold text-neutral-200 group-hover:text-amber-400 truncate mb-1 w-full" title={roll.rollName}>
-                              {roll.rollName}
+                              <RollText text={roll.rollName} />
                             </span>
                             <div className="flex items-center gap-1.5">
                               <span className="font-mono font-bold text-amber-400 bg-amber-400/5 px-1.5 py-0.5 rounded border border-amber-400/10 text-[10px]">

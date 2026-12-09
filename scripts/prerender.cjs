@@ -81,6 +81,14 @@ function esc(str) {
     .replace(/'/g, '&#39;');
 }
 
+/**
+ * Escapes roll / group text and turns the "{HB}" placeholder (Hive Bonus) into
+ * a small yellow mark, matching the React RollText component.
+ */
+function hb(str) {
+  return esc(str).replace(/\{HB\}/g, '<span class="hb">HB</span>');
+}
+
 function escJson(obj) {
   return JSON.stringify(obj).replace(/</g, '\\u003c');
 }
@@ -395,7 +403,7 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
               const rollUrl = `${en ? '/' : '/ru/'}item/${slugify(item.englishName || item.id || item.name)}/${rollSlug}/`;
               const isSelected = selectedRoll && selectedRoll.rollName === r.rollName;
               const copyBtn = `<button class="copy-link" data-url="${esc(rollUrl)}" data-text="${en ? 'Copy' : 'Копировать'}" data-copied="${en ? 'Copied!' : 'Скопировано!'}" title="${en ? 'Copy link' : 'Скопировать ссылку'}">${en ? 'Copy' : 'Копировать'}</button>`;
-              return `<tr${isSelected ? ' style="background: rgba(245, 158, 11, .15)"' : ''}><td><a href="${esc(rollUrl)}">${esc(r.rollName)}</a> ${copyBtn}</td><td>${esc(fmtValue(r.value))}${r.isFloor ? '+' : ''}★</td><td>${
+              return `<tr${isSelected ? ' style="background: rgba(245, 158, 11, .15)"' : ''}><td><a href="${esc(rollUrl)}">${hb(r.rollName)}</a> ${copyBtn}</td><td>${esc(fmtValue(r.value))}${r.isFloor ? '+' : ''}★</td><td>${
                 r.valueLow !== r.valueHigh
                   ? `${esc(fmtValue(r.valueLow))}–${esc(fmtValue(r.valueHigh))}★`
                   : ''
@@ -405,7 +413,7 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
           .join('');
         return `
           <section class="card">
-            <h2>${esc(g.groupName)}</h2>
+            <h2>${hb(g.groupName)}</h2>
             <table><thead><tr><th>${en ? 'Roll' : 'Ролл'}</th><th>${en ? 'Price' : 'Цена'}</th><th>${en ? 'Range' : 'Диапазон'}</th><th>${en ? 'Demand' : 'Спрос'}</th></tr></thead><tbody>${rolls}</tbody></table>
           </section>`;
       })
@@ -426,8 +434,8 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
         <div class="stats">
           <div class="stat">
             <div class="stat-k">${en ? 'Roll' : 'Ролл'}</div>
-            <div class="stat-v">${esc(selectedRoll.rollName)}</div>
-            <div class="stat-n">${esc(selectedRoll.groupName || '')}</div>
+            <div class="stat-v">${hb(selectedRoll.rollName)}</div>
+            <div class="stat-n">${hb(selectedRoll.groupName || '')}</div>
           </div>
           <div class="stat">
             <div class="stat-k">${en ? 'Price' : 'Цена'}</div>
@@ -521,7 +529,7 @@ function renderBody(item, seo, url, altUrl, related, selectedRoll) {
         }
         <div class="hero-id">
           <p class="tag">${esc(selectedRoll ? (en ? 'Beequip roll' : 'Ролл биквипа') : seo.category)}</p>
-          <h1>${esc(selectedRoll ? selectedRoll.rollName : (en ? item.englishName : item.name))}</h1>
+          <h1>${selectedRoll ? hb(selectedRoll.rollName) : esc(en ? item.englishName : item.name)}</h1>
           ${selectedRoll
             ? (en ? `<p class="alt">${esc(item.englishName || item.name)} — beequip</p>` : `<p class="alt">${esc(item.name || item.englishName)} — биквип</p>`)
             : (en
@@ -920,6 +928,15 @@ const ITEM_PAGE_CSS = `
     .stat-v { font-size: 20px; font-weight: 800; line-height: 1.1; }
     .stat-v.price { color: var(--accent); font-family: ui-monospace, monospace; }
     .stat-n { font-size: 11px; color: var(--faint); margin-top: 6px; font-family: ui-monospace, monospace; }
+    /* "{HB}" placeholder in beequip rolls (HB = Hive Bonus) */
+    .hb {
+      display: inline-block; font-weight: 900; font-size: .92em; line-height: 1.15;
+      letter-spacing: .06em; padding: .05em .34em; margin: 0 .12em; border-radius: .38em;
+      color: #fde68a; background: linear-gradient(180deg, rgba(251,191,36,.24), rgba(245,158,11,.1));
+      border: 1px solid rgba(251,191,36,.38);
+      box-shadow: 0 0 10px rgba(251,191,36,.2), inset 0 0 6px rgba(251,191,36,.12);
+      text-shadow: 0 0 8px rgba(251,191,36,.55); white-space: nowrap;
+    }
     .chip { display: inline-block; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 6px; border: 1px solid; }
     .c-red { background: rgba(248,113,113,.12); color: #f87171; border-color: rgba(248,113,113,.25); }
     .c-amber { background: rgba(251,191,36,.12); color: #fbbf24; border-color: rgba(251,191,36,.25); }

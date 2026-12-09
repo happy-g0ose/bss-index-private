@@ -56,6 +56,10 @@ function BssApp({ items }: { items: BSSItem[] }) {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<CategoryType>('Все');
   const [sortingOption, setSortingOption] = useState<SortType>('value-desc');
+  // The catalog has ~290 items. Rendering all of them at once made the page
+  // 95 000 px tall on a phone, so cards render in batches: 24 first, the rest
+  // on "Show more". The counter resets whenever the filter set changes.
+  const [visibleCount, setVisibleCount] = useState(24);
   const [isCommandMenuOpen, setIsCommandMenuOpen] = useState(false);
   const [isAuthorsModalOpen, setIsAuthorsModalOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -210,6 +214,11 @@ function BssApp({ items }: { items: BSSItem[] }) {
     }
   }, [toast.show]);
 
+  // Any change to the visible set of items starts the batch again.
+  useEffect(() => {
+    setVisibleCount(24);
+  }, [searchQuery, selectedCategory, sortingOption, activeTab]);
+
   const handleAddToSideA = (item: BSSItem) => {
     const updated = [...sideA, item];
     setSideA(updated);
@@ -306,7 +315,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
         <span className="bg-amber-500/12 text-amber-300 px-1.5 py-0.5 rounded-md text-[8px] font-black border border-amber-500/25 tracking-normal inline-block">
           v{__APP_VERSION__}
         </span>
-        <span className="opacity-90">
+        <span className="opacity-90 hidden sm:inline">
           {lang === 'ru' ? 'Открыть поиск:' : 'Open search:'}{' '}
           <kbd className="bg-white/[0.06] text-neutral-300 px-1 py-0.5 rounded font-mono border border-white/10">Ctrl + K</kbd>
         </span>
@@ -324,10 +333,10 @@ function BssApp({ items }: { items: BSSItem[] }) {
       <ErrorBoundary fallback={null}>
       <main className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-12">
         {/* Tabs Navigation */}
-        <div className="flex items-center justify-center gap-2 md:gap-4 border-b border-white/5 pb-6 select-none">
+        <div className="flex items-center justify-start sm:justify-center gap-2 md:gap-4 border-b border-white/5 pb-6 select-none overflow-x-auto no-scrollbar">
           <button
             onClick={() => setActiveTab('home')}
-            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer ${
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer shrink-0 whitespace-nowrap ${
               activeTab === 'home' 
                 ? 'bg-amber-500 text-neutral-950 shadow-md' 
                 : 'bg-neutral-900/40 text-neutral-400 hover:text-neutral-200 hover:bg-neutral-900/60 border border-white/5'
@@ -337,7 +346,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
           </button>
           <button
             onClick={() => setActiveTab('catalog')}
-            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer ${
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer shrink-0 whitespace-nowrap ${
               activeTab === 'catalog' 
                 ? 'bg-amber-500 text-neutral-950 shadow-md' 
                 : 'bg-neutral-900/40 text-neutral-400 hover:text-neutral-200 hover:bg-neutral-900/60 border border-white/5'
@@ -347,7 +356,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
           </button>
           <button
             onClick={() => setActiveTab('calculator')}
-            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer flex items-center gap-2 ${
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer shrink-0 whitespace-nowrap flex items-center gap-2 ${
               activeTab === 'calculator' 
                 ? 'bg-amber-500 text-neutral-950 shadow-md' 
                 : 'bg-neutral-900/40 text-neutral-400 hover:text-neutral-200 hover:bg-neutral-900/60 border border-white/5'
@@ -364,7 +373,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
           </button>
           <button
             onClick={() => setActiveTab('beequips')}
-            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+            className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer shrink-0 whitespace-nowrap flex items-center gap-1.5 ${
               activeTab === 'beequips' 
                 ? 'bg-amber-500 text-neutral-950 shadow-md' 
                 : 'bg-neutral-900/40 text-neutral-400 hover:text-neutral-200 hover:bg-neutral-900/60 border border-white/5'
@@ -495,7 +504,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
             >
               <AnimatePresence mode="popLayout">
                 {processedItems.length > 0 ? (
-                  processedItems.map((item, idx) => (
+                  processedItems.slice(0, visibleCount).map((item, idx) => (
                     <ItemCard
                       key={item.id}
                       item={item}
@@ -521,6 +530,18 @@ function BssApp({ items }: { items: BSSItem[] }) {
                 )}
               </AnimatePresence>
             </motion.div>
+
+            {processedItems.length > visibleCount && (
+              <div className="flex justify-center pt-2">
+                <button
+                  onClick={() => setVisibleCount(v => v + 24)}
+                  className="px-5 py-2.5 rounded-xl border border-white/5 bg-neutral-900/50 text-xs font-bold text-neutral-300 hover:text-amber-400 hover:border-amber-500/30 transition-colors cursor-pointer"
+                >
+                  {t('catalog.showMore', lang)}
+                  <span className="ml-2 font-mono text-[10px] text-neutral-500">{visibleCount} / {processedItems.length}</span>
+                </button>
+              </div>
+            )}
 
           </section>
         )}
