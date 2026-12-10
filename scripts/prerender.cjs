@@ -1300,23 +1300,13 @@ function buildLanding(template, items, isEn) {
 
   <style>${ITEM_PAGE_CSS}</style>`;
 
-  // The English home page is the app and nothing else — no static block in
-  // the body at all. Everything a crawler needs (title, description,
-  // canonical, hreflang, Open Graph and the JSON-LD) lives in the head.
-  // The Russian landing page has always been a landing page, so its block
-  // stays on top of the app.
-  if (!isEn) {
-    return template
-      .replace(/<html lang="[a-z]{2}">/i, '<html lang="ru">')
-      .replace(/<head>[\s\S]*?<\/head>/i, `<head>${head}  </head>`)
-      .replace(
-        '<div id="app"></div>',
-        `${STATIC_START}\n${body}\n${STATIC_END}\n<div id="app"></div>`
-      );
-  }
-
+  // Both home pages are the app and nothing else — no static block in the
+  // body at all. Everything a crawler needs (title, description, canonical,
+  // hreflang, Open Graph and the JSON-LD) lives in the head. The Russian
+  // mirror used to keep a separate landing page stacked above the app; it now
+  // opens exactly like the English home, only in Russian.
   return template
-    .replace(/<html lang="[a-z]{2}">/i, '<html lang="en">')
+    .replace(/<html lang="[a-z]{2}">/i, `<html lang="${isEn ? 'en' : 'ru'}">`)
     .replace(/<head>[\s\S]*?<\/head>/i, `<head>${head}  </head>`);
 }
 
