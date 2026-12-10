@@ -36434,12 +36434,12 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-08T04:21:12.637Z",
+      "last_updated": "2026-12-10T22:06:56.581Z",
       "stat_groups": {
         "Baby Love (Full Waxed)": {
           "{+Ability from wax} Baby Love": {
             "demand": 5,
-            "value_min": ">=6*{Bee Cub}",
+            "value_min": ">=5*{Bee Cub}",
             "value_max": null,
             "history": [
               {
@@ -36512,6 +36512,12 @@
                 "date": "2026-10-18",
                 "demand": 5,
                 "value_min": ">=6*{Bee Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-10",
+                "demand": 5,
+                "value_min": ">=5*{Bee Cub}",
                 "value_max": null
               }
             ]

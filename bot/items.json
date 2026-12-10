@@ -19635,6 +19635,7 @@
       0.0,
       0.0,
       0.0,
+      0.0,
       0.0
     ],
     "historicalDates": [
@@ -19649,7 +19650,8 @@
       "2026-06-25",
       "2026-08-21",
       "2026-09-02",
-      "2026-10-18"
+      "2026-10-18",
+      "2026-12-10"
     ],
     "image": "https://bssmvalues.com/images/Reindeer_Antlers.png",
     "beequipData": [
@@ -19662,7 +19664,7 @@
             "valueHigh": 220.0,
             "value": 220.0,
             "demand": "Хайп",
-            "valueText": ">=6*{Bee Cub}",
+            "valueText": ">=5*{Bee Cub}",
             "isFloor": true
           }
         ]
@@ -19783,6 +19785,7 @@
       4,
       4,
       4,
+      5,
       5
     ]
   },
