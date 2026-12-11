@@ -5933,8 +5933,8 @@
             "image": "/images/Hivesticker_4_Pronged_Vector_Bee.png",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-06-20T21:40:41.806Z",
-            "demand": 2,
+            "last_updated": "2026-12-11T22:03:21.465Z",
+            "demand": 3,
             "value_min": "0.25",
             "value_max": "0.33",
             "history": [
@@ -5959,6 +5959,12 @@
               {
                 "date": "2026-06-20",
                 "demand": 2,
+                "value_min": "0.25",
+                "value_max": "0.33"
+              },
+              {
+                "date": "2026-12-11",
+                "demand": 3,
                 "value_min": "0.25",
                 "value_max": "0.33"
               }
@@ -8079,10 +8085,10 @@
             "image": "/images/Hivesticker_walking_stick_nymph.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-05-22T22:30:08.452Z",
-            "demand": 1,
-            "value_min": "0.15",
-            "value_max": "0.2",
+            "last_updated": "2026-12-11T22:03:04.718Z",
+            "demand": 3,
+            "value_min": "0.25",
+            "value_max": "0.33",
             "history": [
               {
                 "date": "2025-06-19",
@@ -8149,6 +8155,12 @@
                 "demand": 1,
                 "value_min": "0.15",
                 "value_max": "0.2"
+              },
+              {
+                "date": "2026-12-11",
+                "demand": 3,
+                "value_min": "0.25",
+                "value_max": "0.33"
               }
             ]
           }
@@ -9923,10 +9935,10 @@
             "image": "/images/Hivesticker_royal_bear.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-09T02:53:08.818Z",
-            "demand": 2,
-            "value_min": "0.15",
-            "value_max": "0.2",
+            "last_updated": "2026-12-11T22:02:28.219Z",
+            "demand": 3,
+            "value_min": "0.25",
+            "value_max": "0.33",
             "history": [
               {
                 "date": "2026-02-21",
@@ -9963,6 +9975,12 @@
                 "demand": 2,
                 "value_min": "0.15",
                 "value_max": "0.2"
+              },
+              {
+                "date": "2026-12-11",
+                "demand": 3,
+                "value_min": "0.25",
+                "value_max": "0.33"
               }
             ]
           },
@@ -25005,13 +25023,13 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-11-16T04:45:36.203Z",
+      "last_updated": "2026-12-11T00:14:59.965Z",
       "stat_groups": {
         "Honey At Hive (Full Waxed)": {
           "{HB} 1 HaH": {
-            "demand": 2,
+            "demand": 3,
             "value_min": "9",
-            "value_max": "10",
+            "value_max": "9.5",
             "history": [
               {
                 "date": "2026-06-16",
@@ -25030,13 +25048,19 @@
                 "demand": 2,
                 "value_min": "9",
                 "value_max": "10"
+              },
+              {
+                "date": "2026-12-11",
+                "demand": 3,
+                "value_min": "9",
+                "value_max": "9.5"
               }
             ]
           },
           "{HB} 2 HaH": {
-            "demand": 2,
-            "value_min": "30",
-            "value_max": "35",
+            "demand": 3,
+            "value_min": "28",
+            "value_max": "32",
             "history": [
               {
                 "date": "2026-03-09",
@@ -25061,13 +25085,19 @@
                 "demand": 2,
                 "value_min": "30",
                 "value_max": "35"
+              },
+              {
+                "date": "2026-12-11",
+                "demand": 3,
+                "value_min": "28",
+                "value_max": "32"
               }
             ]
           },
           "{HB} 3 HaH": {
             "demand": 2,
-            "value_min": "150",
-            "value_max": "160",
+            "value_min": "115",
+            "value_max": "125",
             "history": [
               {
                 "date": "2026-03-09",
@@ -25092,6 +25122,12 @@
                 "demand": 2,
                 "value_min": "150",
                 "value_max": "160"
+              },
+              {
+                "date": "2026-12-11",
+                "demand": 2,
+                "value_min": "115",
+                "value_max": "125"
               }
             ]
           },

@@ -3847,17 +3847,18 @@
     "value": 0.29,
     "valueLow": 0.25,
     "valueHigh": 0.33,
-    "demand": "Низкий",
-    "stability": "Растет",
+    "demand": "Средний",
+    "stability": "Стабильно",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продаётся медленно, часто предлагают меньше. Медленные продажи, в основном заниженные цены, мало реальных покупателей.",
+    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
     "historicalPrices": [
       0.29,
       0.29,
       0.175,
+      0.29,
       0.29
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_4_Pronged_Vector_Bee.png",
@@ -3865,13 +3866,15 @@
       "2025-06-19",
       "2026-02-21",
       "2026-04-14",
-      "2026-06-20"
+      "2026-06-20",
+      "2026-12-11"
     ],
     "historicalDemand": [
       null,
       1,
       1,
-      2
+      2,
+      3
     ]
   },
   {
@@ -5269,16 +5272,16 @@
     "name": "Walking Stick Nymph",
     "englishName": "Walking Stick Nymph",
     "category": "Стикеры мобов",
-    "value": 0.175,
-    "valueLow": 0.15,
-    "valueHigh": 0.2,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.29,
+    "valueLow": 0.25,
+    "valueHigh": 0.33,
+    "demand": "Средний",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продать сложно, цену сильно занижают. Мало покупателей, частые заниженные предложения, продаётся долго.",
+    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
     "historicalPrices": [
       0.225,
       2.0,
@@ -5290,7 +5293,8 @@
       0.75,
       0.415,
       0.175,
-      0.175
+      0.175,
+      0.29
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_walking_stick_nymph.webp",
     "historicalDates": [
@@ -5304,7 +5308,8 @@
       "2026-01-14",
       "2026-02-21",
       "2026-04-12",
-      "2026-05-12"
+      "2026-05-12",
+      "2026-12-11"
     ],
     "historicalDemand": [
       null,
@@ -5317,7 +5322,8 @@
       2,
       2,
       1,
-      1
+      1,
+      3
     ]
   },
   {
@@ -6505,23 +6511,24 @@
     "name": "Royal Bear",
     "englishName": "Royal Bear",
     "category": "Драгоценности",
-    "value": 0.175,
-    "valueLow": 0.15,
-    "valueHigh": 0.2,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.29,
+    "valueLow": 0.25,
+    "valueHigh": 0.33,
+    "demand": "Средний",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продаётся медленно, часто предлагают меньше. Медленные продажи, в основном заниженные цены, мало реальных покупателей.",
+    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
     "historicalPrices": [
       0.225,
       0.29,
       0.175,
       0.29,
       0.29,
-      0.175
+      0.175,
+      0.29
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_royal_bear.webp",
     "historicalDates": [
@@ -6530,7 +6537,8 @@
       "2026-04-14",
       "2026-05-20",
       "2026-06-14",
-      "2026-10-09"
+      "2026-10-09",
+      "2026-12-11"
     ],
     "historicalDemand": [
       1,
@@ -6538,7 +6546,8 @@
       1,
       3,
       2,
-      2
+      2,
+      3
     ]
   },
   {
@@ -16172,21 +16181,23 @@
     "name": "Праздничный венок",
     "englishName": "Festive Wreath",
     "category": "Биквипы",
-    "value": 80.0,
+    "value": 62.5,
     "valueLow": 0.0,
-    "valueHigh": 160.0,
+    "valueHigh": 125.0,
     "demand": "Низкий",
     "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
     "historicalPrices": [
       11.0,
       10.0,
-      9.5
+      9.5,
+      9.25
     ],
     "historicalDates": [
       "2026-06-16",
       "2026-10-10",
-      "2026-11-16"
+      "2026-11-16",
+      "2026-12-11"
     ],
     "image": "https://bssmvalues.com/images/Festive_Wreath.png",
     "beequipData": [
@@ -16196,22 +16207,22 @@
           {
             "rollName": "{HB} 1 HaH",
             "valueLow": 9.0,
-            "valueHigh": 10.0,
-            "value": 9.5,
-            "demand": "Низкий"
+            "valueHigh": 9.5,
+            "value": 9.25,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 2 HaH",
-            "valueLow": 30.0,
-            "valueHigh": 35.0,
-            "value": 32.5,
-            "demand": "Низкий"
+            "valueLow": 28.0,
+            "valueHigh": 32.0,
+            "value": 30.0,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 3 HaH",
-            "valueLow": 150.0,
-            "valueHigh": 160.0,
-            "value": 155.0,
+            "valueLow": 115.0,
+            "valueHigh": 125.0,
+            "value": 120.0,
             "demand": "Низкий"
           },
           {
@@ -16410,7 +16421,8 @@
     "historicalDemand": [
       2,
       2,
-      2
+      2,
+      3
     ]
   },
   {
