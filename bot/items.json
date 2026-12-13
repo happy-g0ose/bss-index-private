@@ -19121,501 +19121,6 @@
             "demand": "Средний"
           }
         ]
-      },
-      {
-        "groupName": "Red Pollen + Bee Gather Pollen (Full Waxed)",
-        "rolls": [
-          {
-            "rollName": "{HB} 10 RP + {HB} 1 BGP",
-            "valueLow": 65.0,
-            "valueHigh": 68.0,
-            "value": 66.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 10 BGP",
-            "valueLow": 135.0,
-            "valueHigh": 140.0,
-            "value": 137.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 2 BGP",
-            "valueLow": 67.0,
-            "valueHigh": 69.0,
-            "value": 68.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 3 BGP",
-            "valueLow": 68.0,
-            "valueHigh": 70.0,
-            "value": 69.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 4 BGP",
-            "valueLow": 73.0,
-            "valueHigh": 76.0,
-            "value": 74.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 5 BGP",
-            "valueLow": 75.0,
-            "valueHigh": 80.0,
-            "value": 77.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 6 BGP",
-            "valueLow": 85.0,
-            "valueHigh": 90.0,
-            "value": 87.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 7 BGP",
-            "valueLow": 95.0,
-            "valueHigh": 100.0,
-            "value": 97.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 8 BGP",
-            "valueLow": 110.0,
-            "valueHigh": 115.0,
-            "value": 112.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 10 RP + {HB} 9 BGP",
-            "valueLow": 120.0,
-            "valueHigh": 125.0,
-            "value": 122.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 1 BGP",
-            "valueLow": 1.0,
-            "valueHigh": 1.5,
-            "value": 1.25,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 10 BGP",
-            "valueLow": 4.0,
-            "valueHigh": 5.0,
-            "value": 4.5,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 2 BGP",
-            "valueLow": 1.5,
-            "valueHigh": 1.75,
-            "value": 1.625,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 3 BGP",
-            "valueLow": 1.75,
-            "valueHigh": 2.0,
-            "value": 1.875,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 4 BGP",
-            "valueLow": 2.0,
-            "valueHigh": 2.25,
-            "value": 2.125,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 5 BGP",
-            "valueLow": 2.0,
-            "valueHigh": 2.5,
-            "value": 2.25,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 6 BGP",
-            "valueLow": 2.25,
-            "valueHigh": 2.5,
-            "value": 2.375,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 7 BGP",
-            "valueLow": 2.5,
-            "valueHigh": 3.0,
-            "value": 2.75,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 8 BGP",
-            "valueLow": 3.0,
-            "valueHigh": 3.5,
-            "value": 3.25,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 4 RP + {HB} 9 BGP",
-            "valueLow": 3.5,
-            "valueHigh": 4.0,
-            "value": 3.75,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 1 BGP",
-            "valueLow": 2.75,
-            "valueHigh": 3.0,
-            "value": 2.875,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 10 BGP",
-            "valueLow": 7.5,
-            "valueHigh": 8.0,
-            "value": 7.75,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 2 BGP",
-            "valueLow": 3.0,
-            "valueHigh": 3.5,
-            "value": 3.25,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 3 BGP",
-            "valueLow": 3.5,
-            "valueHigh": 4.0,
-            "value": 3.75,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 4 BGP",
-            "valueLow": 4.0,
-            "valueHigh": 4.25,
-            "value": 4.125,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 5 BGP",
-            "valueLow": 4.0,
-            "valueHigh": 4.5,
-            "value": 4.25,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 6 BGP",
-            "valueLow": 4.5,
-            "valueHigh": 5.0,
-            "value": 4.75,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 7 BGP",
-            "valueLow": 5.0,
-            "valueHigh": 5.5,
-            "value": 5.25,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 8 BGP",
-            "valueLow": 6.0,
-            "valueHigh": 6.5,
-            "value": 6.25,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 5 RP + {HB} 9 BGP",
-            "valueLow": 6.0,
-            "valueHigh": 7.0,
-            "value": 6.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 1 BGP",
-            "valueLow": 6.0,
-            "valueHigh": 6.5,
-            "value": 6.25,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 10 BGP",
-            "valueLow": 12.0,
-            "valueHigh": 13.0,
-            "value": 12.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 2 BGP",
-            "valueLow": 6.5,
-            "valueHigh": 6.75,
-            "value": 6.625,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 3 BGP",
-            "valueLow": 6.5,
-            "valueHigh": 7.0,
-            "value": 6.75,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 4 BGP",
-            "valueLow": 6.75,
-            "valueHigh": 7.0,
-            "value": 6.875,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 5 BGP",
-            "valueLow": 7.0,
-            "valueHigh": 7.5,
-            "value": 7.25,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 6 BGP",
-            "valueLow": 7.5,
-            "valueHigh": 8.0,
-            "value": 7.75,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 7 BGP",
-            "valueLow": 8.5,
-            "valueHigh": 9.0,
-            "value": 8.75,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 8 BGP",
-            "valueLow": 9.0,
-            "valueHigh": 10.0,
-            "value": 9.5,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 6 RP + {HB} 9 BGP",
-            "valueLow": 11.0,
-            "valueHigh": 12.0,
-            "value": 11.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 1 BGP",
-            "valueLow": 11.5,
-            "valueHigh": 12.5,
-            "value": 12.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 10 BGP",
-            "valueLow": 24.0,
-            "valueHigh": 26.0,
-            "value": 25.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 2 BGP",
-            "valueLow": 12.0,
-            "valueHigh": 13.0,
-            "value": 12.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 3 BGP",
-            "valueLow": 12.5,
-            "valueHigh": 13.5,
-            "value": 13.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 4 BGP",
-            "valueLow": 13.0,
-            "valueHigh": 14.0,
-            "value": 13.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 5 BGP",
-            "valueLow": 14.0,
-            "valueHigh": 15.0,
-            "value": 14.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 6 BGP",
-            "valueLow": 15.0,
-            "valueHigh": 16.0,
-            "value": 15.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 7 BGP",
-            "valueLow": 16.0,
-            "valueHigh": 18.0,
-            "value": 17.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 8 BGP",
-            "valueLow": 18.0,
-            "valueHigh": 20.0,
-            "value": 19.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 7 RP + {HB} 9 BGP",
-            "valueLow": 21.0,
-            "valueHigh": 23.0,
-            "value": 22.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 1 BGP",
-            "valueLow": 22.0,
-            "valueHigh": 23.0,
-            "value": 22.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 10 BGP",
-            "valueLow": 45.0,
-            "valueHigh": 50.0,
-            "value": 47.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 2 BGP",
-            "valueLow": 23.0,
-            "valueHigh": 24.0,
-            "value": 23.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 3 BGP",
-            "valueLow": 24.0,
-            "valueHigh": 25.0,
-            "value": 24.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 4 BGP",
-            "valueLow": 26.0,
-            "valueHigh": 28.0,
-            "value": 27.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 5 BGP",
-            "valueLow": 27.0,
-            "valueHigh": 29.0,
-            "value": 28.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 6 BGP",
-            "valueLow": 29.0,
-            "valueHigh": 32.0,
-            "value": 30.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 7 BGP",
-            "valueLow": 32.0,
-            "valueHigh": 34.0,
-            "value": 33.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 8 BGP",
-            "valueLow": 35.0,
-            "valueHigh": 38.0,
-            "value": 36.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 8 RP + {HB} 9 BGP",
-            "valueLow": 40.0,
-            "valueHigh": 43.0,
-            "value": 41.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 1 BGP",
-            "valueLow": 44.0,
-            "valueHigh": 47.0,
-            "value": 45.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 10 BGP",
-            "valueLow": 93.0,
-            "valueHigh": 95.0,
-            "value": 94.0,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 2 BGP",
-            "valueLow": 45.0,
-            "valueHigh": 48.0,
-            "value": 46.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 3 BGP",
-            "valueLow": 47.0,
-            "valueHigh": 50.0,
-            "value": 48.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 4 BGP",
-            "valueLow": 51.0,
-            "valueHigh": 53.0,
-            "value": 52.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 5 BGP",
-            "valueLow": 55.0,
-            "valueHigh": 57.0,
-            "value": 56.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 6 BGP",
-            "valueLow": 60.0,
-            "valueHigh": 65.0,
-            "value": 62.5,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 7 BGP",
-            "valueLow": 65.0,
-            "valueHigh": 70.0,
-            "value": 67.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 8 BGP",
-            "valueLow": 75.0,
-            "valueHigh": 80.0,
-            "value": 77.5,
-            "demand": "Хайп"
-          },
-          {
-            "rollName": "{HB} 9 RP + {HB} 9 BGP",
-            "valueLow": 85.0,
-            "valueHigh": 90.0,
-            "value": 87.5,
-            "demand": "Хайп"
-          }
-        ]
       }
     ],
     "historicalDemand": [
@@ -20324,9 +19829,9 @@
     "name": "Снежная тиара",
     "englishName": "Snow Tiara",
     "category": "Биквипы",
-    "value": 150.25,
+    "value": 135.25,
     "valueLow": 0.5,
-    "valueHigh": 300.0,
+    "valueHigh": 270.0,
     "demand": "Низкий",
     "stability": "Растет",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -20367,9 +19872,9 @@
           },
           {
             "rollName": "{HB} 6.1 Bfc",
-            "valueLow": 32.0,
-            "valueHigh": 36.0,
-            "value": 34.0,
+            "valueLow": 30.0,
+            "valueHigh": 35.0,
+            "value": 32.5,
             "demand": "Высокий"
           },
           {
@@ -20381,95 +19886,95 @@
           },
           {
             "rollName": "{HB} 6.3 Bfc",
-            "valueLow": 55.0,
-            "valueHigh": 60.0,
-            "value": 57.5,
+            "valueLow": 50.0,
+            "valueHigh": 55.0,
+            "value": 52.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 6.4 Bfc",
-            "valueLow": 65.0,
-            "valueHigh": 70.0,
-            "value": 67.5,
+            "valueLow": 60.0,
+            "valueHigh": 65.0,
+            "value": 62.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 6.5 Bfc",
-            "valueLow": 75.0,
-            "valueHigh": 80.0,
-            "value": 77.5,
+            "valueLow": 70.0,
+            "valueHigh": 75.0,
+            "value": 72.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 6.6 Bfc",
+            "valueLow": 80.0,
+            "valueHigh": 85.0,
+            "value": 82.5,
+            "demand": "Средний"
+          },
+          {
+            "rollName": "{HB} 6.7 Bfc",
             "valueLow": 90.0,
             "valueHigh": 95.0,
             "value": 92.5,
             "demand": "Средний"
           },
           {
-            "rollName": "{HB} 6.7 Bfc",
-            "valueLow": 105.0,
-            "valueHigh": 110.0,
-            "value": 107.5,
-            "demand": "Средний"
-          },
-          {
             "rollName": "{HB} 6.8 Bfc",
-            "valueLow": 120.0,
-            "valueHigh": 125.0,
-            "value": 122.5,
+            "valueLow": 100.0,
+            "valueHigh": 105.0,
+            "value": 102.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 6.9 Bfc",
-            "valueLow": 135.0,
-            "valueHigh": 145.0,
-            "value": 140.0,
+            "valueLow": 110.0,
+            "valueHigh": 115.0,
+            "value": 112.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 7 Bfc",
-            "valueLow": 150.0,
-            "valueHigh": 160.0,
-            "value": 155.0,
+            "valueLow": 125.0,
+            "valueHigh": 135.0,
+            "value": 130.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.1 Bfc",
-            "valueLow": 170.0,
-            "valueHigh": 180.0,
-            "value": 175.0,
+            "valueLow": 145.0,
+            "valueHigh": 155.0,
+            "value": 150.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.2 Bfc",
-            "valueLow": 190.0,
-            "valueHigh": 200.0,
-            "value": 195.0,
+            "valueLow": 165.0,
+            "valueHigh": 175.0,
+            "value": 170.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.3 Bfc",
-            "valueLow": 215.0,
-            "valueHigh": 225.0,
-            "value": 220.0,
+            "valueLow": 185.0,
+            "valueHigh": 195.0,
+            "value": 190.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.4 Bfc",
-            "valueLow": 240.0,
-            "valueHigh": 250.0,
-            "value": 245.0,
+            "valueLow": 210.0,
+            "valueHigh": 220.0,
+            "value": 215.0,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 7.5 Bfc",
-            "valueLow": 300.0,
-            "valueHigh": 300.0,
-            "value": 300.0,
+            "valueLow": 270.0,
+            "valueHigh": 270.0,
+            "value": 270.0,
             "demand": "Низкий",
-            "valueText": ">=300",
+            "valueText": ">=270",
             "isFloor": true
           }
         ]
