@@ -14322,16 +14322,22 @@
             "image": "/images/glitched_drives_1782327890063_b34cc9db.webp",
             "acronyms": null,
             "note": "Values can vary significantly depending on trust. However, prices that are substantially below this range may be a sign that the drives were obtained through exploits.",
-            "last_updated": "2026-11-29T22:41:59.337Z",
+            "last_updated": "2026-12-14T02:22:30.096Z",
             "demand": 3,
-            "value_min": "2.5",
-            "value_max": "3",
+            "value_min": "2",
+            "value_max": "2.5",
             "history": [
               {
                 "date": "2026-07-01",
                 "demand": 3,
                 "value_min": "2.5",
                 "value_max": "3"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 3,
+                "value_min": "2",
+                "value_max": "2.5"
               }
             ]
           },
@@ -14375,18 +14381,24 @@
               }
             ]
           },
-          "Sprouts (50-55x)": {
+          "Sprouts (45-55x)": {
             "image": "/images/sprouts_1782327303837_3127b017.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-06-24T23:42:31.816Z",
-            "demand": 3,
+            "last_updated": "2026-12-14T02:21:50.665Z",
+            "demand": 4,
             "value_min": "1",
             "value_max": null,
             "history": [
               {
                 "date": "2026-06-24",
                 "demand": 3,
+                "value_min": "1",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
                 "value_min": "1",
                 "value_max": null
               }
@@ -32221,7 +32233,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": "Shades above 1/6, 1/6/F, and their SCP equivalents may receive significant overpays due to Beemas approaching soon.",
-      "last_updated": "2026-12-08T04:22:11.967Z",
+      "last_updated": "2026-12-14T16:55:56.979Z",
       "stat_groups": {
         "Focus + Super Crit Chance (Full Waxed)": {
           "Focus": {
@@ -32568,8 +32580,8 @@
         "Super Crit-Power (Full Waxed)": {
           "{HB} 10 Scp": {
             "demand": 4,
-            "value_min": "125",
-            "value_max": "130",
+            "value_min": "85",
+            "value_max": "95",
             "history": [
               {
                 "date": "2026-03-21",
@@ -32612,13 +32624,19 @@
                 "demand": 4,
                 "value_min": "125",
                 "value_max": "130"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "85",
+                "value_max": "95"
               }
             ]
           },
           "{HB} 11 Scp": {
             "demand": 4,
-            "value_min": "210",
-            "value_max": "220",
+            "value_min": "180",
+            "value_max": "195",
             "history": [
               {
                 "date": "2026-04-15",
@@ -32649,13 +32667,19 @@
                 "demand": 4,
                 "value_min": "210",
                 "value_max": "220"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "180",
+                "value_max": "195"
               }
             ]
           },
           "{HB} 12 Scp": {
             "demand": 5,
-            "value_min": "325",
-            "value_max": "340",
+            "value_min": "220",
+            "value_max": "240",
             "history": [
               {
                 "date": "2026-05-29",
@@ -32680,13 +32704,19 @@
                 "demand": 5,
                 "value_min": "325",
                 "value_max": "340"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": "220",
+                "value_max": "240"
               }
             ]
           },
           "{HB} 13 Scp": {
             "demand": 5,
-            "value_min": "440",
-            "value_max": "460",
+            "value_min": "340",
+            "value_max": "360",
             "history": [
               {
                 "date": "2026-03-21",
@@ -32729,13 +32759,19 @@
                 "demand": 5,
                 "value_min": "440",
                 "value_max": "460"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": "340",
+                "value_max": "360"
               }
             ]
           },
           "{HB} 14 Scp": {
             "demand": 5,
-            "value_min": "590",
-            "value_max": "620",
+            "value_min": "420",
+            "value_max": "440",
             "history": [
               {
                 "date": "2026-03-21",
@@ -32784,12 +32820,18 @@
                 "demand": 5,
                 "value_min": "590",
                 "value_max": "620"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": "420",
+                "value_max": "440"
               }
             ]
           },
           "{HB} 15 Scp": {
             "demand": 5,
-            "value_min": ">=825",
+            "value_min": ">=600",
             "value_max": null,
             "history": [
               {
@@ -32838,6 +32880,12 @@
                 "date": "2026-10-10",
                 "demand": 5,
                 "value_min": ">=825",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": ">=600",
                 "value_max": null
               }
             ]
@@ -32906,8 +32954,8 @@
           },
           "{HB} 7 Scp": {
             "demand": 3,
-            "value_min": "27",
-            "value_max": "29",
+            "value_min": "22",
+            "value_max": "25",
             "history": [
               {
                 "date": "2026-03-21",
@@ -32938,13 +32986,19 @@
                 "demand": 3,
                 "value_min": "27",
                 "value_max": "29"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 3,
+                "value_min": "22",
+                "value_max": "25"
               }
             ]
           },
           "{HB} 8 Scp": {
             "demand": 4,
-            "value_min": "49",
-            "value_max": "53",
+            "value_min": "38",
+            "value_max": "43",
             "history": [
               {
                 "date": "2026-03-21",
@@ -32981,13 +33035,19 @@
                 "demand": 4,
                 "value_min": "49",
                 "value_max": "53"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "38",
+                "value_max": "43"
               }
             ]
           },
           "{HB} 9 Scp": {
             "demand": 4,
-            "value_min": "83",
-            "value_max": "88",
+            "value_min": "55",
+            "value_max": "60",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33030,6 +33090,12 @@
                 "demand": 4,
                 "value_min": "83",
                 "value_max": "88"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "55",
+                "value_max": "60"
               }
             ]
           }
@@ -33037,8 +33103,8 @@
         "Super Crit-Power + Focus (Full Waxed)": {
           "Focus + {HB} 10 Scp": {
             "demand": 4,
-            "value_min": "140",
-            "value_max": "145",
+            "value_min": "100",
+            "value_max": "105",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33075,13 +33141,19 @@
                 "demand": 4,
                 "value_min": "140",
                 "value_max": "145"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "100",
+                "value_max": "105"
               }
             ]
           },
           "Focus + {HB} 11 Scp": {
             "demand": 4,
-            "value_min": "220",
-            "value_max": "235",
+            "value_min": "200",
+            "value_max": "215",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33118,13 +33190,19 @@
                 "demand": 4,
                 "value_min": "220",
                 "value_max": "235"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "200",
+                "value_max": "215"
               }
             ]
           },
           "Focus + {HB} 12 Scp": {
             "demand": 5,
-            "value_min": "360",
-            "value_max": "380",
+            "value_min": "280",
+            "value_max": "300",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33161,13 +33239,19 @@
                 "demand": 5,
                 "value_min": "360",
                 "value_max": "380"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": "280",
+                "value_max": "300"
               }
             ]
           },
           "Focus + {HB} 13 Scp": {
             "demand": 5,
-            "value_min": "480",
-            "value_max": "500",
+            "value_min": "360",
+            "value_max": "380",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33210,13 +33294,19 @@
                 "demand": 5,
                 "value_min": "480",
                 "value_max": "500"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": "360",
+                "value_max": "380"
               }
             ]
           },
           "Focus + {HB} 14 Scp": {
             "demand": 5,
-            "value_min": "630",
-            "value_max": "660",
+            "value_min": "480",
+            "value_max": "500",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33259,12 +33349,18 @@
                 "demand": 5,
                 "value_min": "630",
                 "value_max": "660"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": "480",
+                "value_max": "500"
               }
             ]
           },
           "Focus + {HB} 15 Scp": {
             "demand": 5,
-            "value_min": ">=875",
+            "value_min": ">=650",
             "value_max": null,
             "history": [
               {
@@ -33307,6 +33403,12 @@
                 "date": "2026-10-09",
                 "demand": 5,
                 "value_min": ">=875",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 5,
+                "value_min": ">=650",
                 "value_max": null
               }
             ]
@@ -33375,8 +33477,8 @@
           },
           "Focus + {HB} 7 Scp": {
             "demand": 3,
-            "value_min": "30",
-            "value_max": "32",
+            "value_min": "26",
+            "value_max": "28",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33401,13 +33503,19 @@
                 "demand": 3,
                 "value_min": "30",
                 "value_max": "32"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 3,
+                "value_min": "26",
+                "value_max": "28"
               }
             ]
           },
           "Focus + {HB} 8 Scp": {
             "demand": 4,
-            "value_min": "58",
-            "value_max": "62",
+            "value_min": "45",
+            "value_max": "50",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33444,13 +33552,19 @@
                 "demand": 4,
                 "value_min": "58",
                 "value_max": "62"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "45",
+                "value_max": "50"
               }
             ]
           },
           "Focus + {HB} 9 Scp": {
             "demand": 4,
-            "value_min": "93",
-            "value_max": "98",
+            "value_min": "65",
+            "value_max": "70",
             "history": [
               {
                 "date": "2026-03-21",
@@ -33487,6 +33601,12 @@
                 "demand": 4,
                 "value_min": "93",
                 "value_max": "98"
+              },
+              {
+                "date": "2026-12-14",
+                "demand": 4,
+                "value_min": "65",
+                "value_max": "70"
               }
             ]
           }
