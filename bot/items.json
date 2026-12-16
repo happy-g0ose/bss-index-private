@@ -15473,10 +15473,10 @@
           },
           {
             "rollName": "{HB} 15 Bubble Pollen 4★ Pot",
-            "valueLow": 7.0,
-            "valueHigh": 8.0,
-            "value": 7.5,
-            "demand": "Высокий"
+            "valueLow": 5.0,
+            "valueHigh": 6.0,
+            "value": 5.5,
+            "demand": "Средний"
           },
           {
             "rollName": "{HB} 15 Bubble Pollen 5★ Pot",

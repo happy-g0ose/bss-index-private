@@ -20838,7 +20838,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-08T04:16:59.931Z",
+      "last_updated": "2026-12-15T06:33:39.810Z",
       "stat_groups": {
         "Bubble Pollen (Full Waxed)": {
           "{HB} 15 Bp": {
@@ -22625,9 +22625,9 @@
             ]
           },
           "{HB} 15 Bubble Pollen 4★ Pot": {
-            "demand": 4,
-            "value_min": "7",
-            "value_max": "8",
+            "demand": 3,
+            "value_min": "5",
+            "value_max": "6",
             "history": [
               {
                 "date": "2026-04-02",
@@ -22640,6 +22640,12 @@
                 "demand": 4,
                 "value_min": "7",
                 "value_max": "8"
+              },
+              {
+                "date": "2026-12-15",
+                "demand": 3,
+                "value_min": "5",
+                "value_max": "6"
               }
             ]
           },
