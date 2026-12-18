@@ -27449,7 +27449,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-11-30T02:19:12.740Z",
+      "last_updated": "2026-12-17T19:50:19.521Z",
       "stat_groups": {
         "Ability Token Lifespan (Full Waxed)": {
           "{HB} 2 Atl": {
@@ -27998,7 +27998,7 @@
           },
           "{HB} 3 Bap + 2 Atl": {
             "demand": 5,
-            "value_min": ">=3*{Bee Cub}+{Snow Cub}",
+            "value_min": ">=4*{Bee Cub}",
             "value_max": null,
             "history": [
               {
@@ -28065,6 +28065,12 @@
                 "date": "2026-09-27",
                 "demand": 5,
                 "value_min": ">=3*{Bee Cub}+{Snow Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-17",
+                "demand": 5,
+                "value_min": ">=4*{Bee Cub}",
                 "value_max": null
               }
             ]
