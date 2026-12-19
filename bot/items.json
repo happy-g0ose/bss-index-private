@@ -236,9 +236,9 @@
     "name": "Stick Cub",
     "englishName": "Stick Cub",
     "category": "Скины на каба",
-    "value": 11.5,
-    "valueLow": 11.0,
-    "valueHigh": 12.0,
+    "value": 10.5,
+    "valueLow": 10.0,
+    "valueHigh": 11.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -292,7 +292,8 @@
       16.5,
       15.5,
       13.5,
-      11.5
+      11.5,
+      10.5
     ],
     "image": "https://bssmvalues.com/images/Stick_Cub.webp",
     "historicalDates": [
@@ -341,7 +342,8 @@
       "2026-09-24",
       "2026-10-10",
       "2026-10-24",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -389,6 +391,7 @@
       2,
       2,
       2,
+      2,
       2
     ]
   },
@@ -397,9 +400,9 @@
     "name": "Brown Cub",
     "englishName": "Brown Cub",
     "category": "Скины на каба",
-    "value": 17.0,
-    "valueLow": 16.0,
-    "valueHigh": 18.0,
+    "value": 15.0,
+    "valueLow": 14.0,
+    "valueHigh": 16.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -450,7 +453,8 @@
       23.5,
       21.5,
       19.5,
-      17.0
+      17.0,
+      15.0
     ],
     "image": "https://bssmvalues.com/images/Brown_Cub.webp",
     "historicalDates": [
@@ -496,7 +500,8 @@
       "2026-09-24",
       "2026-10-24",
       "2026-11-18",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -541,6 +546,7 @@
       2,
       2,
       2,
+      2,
       2
     ]
   },
@@ -549,9 +555,9 @@
     "name": "Doodle Cub (DDC)",
     "englishName": "Doodle Cub",
     "category": "Скины на каба",
-    "value": 18.0,
-    "valueLow": 17.0,
-    "valueHigh": 19.0,
+    "value": 17.0,
+    "valueLow": 16.0,
+    "valueHigh": 18.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(245, 158, 11, 0.25)",
@@ -607,7 +613,8 @@
       28.0,
       25.0,
       24.0,
-      18.0
+      18.0,
+      17.0
     ],
     "image": "https://bssmvalues.com/images/Doodle_Cub.webp",
     "historicalDates": [
@@ -658,7 +665,8 @@
       "2026-10-24",
       "2026-10-30",
       "2026-11-18",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -708,6 +716,7 @@
       2,
       2,
       2,
+      2,
       2
     ]
   },
@@ -716,9 +725,9 @@
     "name": "Petal Cub",
     "englishName": "Petal Cub",
     "category": "Скины на каба",
-    "value": 28.0,
-    "valueLow": 27.0,
-    "valueHigh": 29.0,
+    "value": 25.0,
+    "valueLow": 24.0,
+    "valueHigh": 26.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(245, 158, 11, 0.25)",
@@ -756,7 +765,8 @@
       38.0,
       35.0,
       33.0,
-      28.0
+      28.0,
+      25.0
     ],
     "image": "https://bssmvalues.com/images/Petal_Cub.webp",
     "historicalDates": [
@@ -789,7 +799,8 @@
       "2026-10-25",
       "2026-10-30",
       "2026-11-18",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       2,
@@ -821,6 +832,7 @@
       3,
       3,
       3,
+      3,
       3
     ]
   },
@@ -829,9 +841,9 @@
     "name": "Gingerbread Cub (GGB)",
     "englishName": "Gingerbread Cub",
     "category": "Скины на каба",
-    "value": 32.0,
-    "valueLow": 31.0,
-    "valueHigh": 33.0,
+    "value": 28.0,
+    "valueLow": 27.0,
+    "valueHigh": 29.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(245, 158, 11, 0.25)",
@@ -887,7 +899,8 @@
       46.5,
       41.5,
       40.0,
-      32.0
+      32.0,
+      28.0
     ],
     "image": "https://bssmvalues.com/images/Gingerbread_Cub.webp",
     "historicalDates": [
@@ -938,7 +951,8 @@
       "2026-10-02",
       "2026-10-25",
       "2026-11-18",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -988,6 +1002,7 @@
       3,
       3,
       3,
+      3,
       3
     ]
   },
@@ -996,9 +1011,9 @@
     "name": "Gloomy Cub",
     "englishName": "Gloomy Cub",
     "category": "Скины на каба",
-    "value": 56.0,
-    "valueLow": 54.0,
-    "valueHigh": 58.0,
+    "value": 50.0,
+    "valueLow": 48.0,
+    "valueHigh": 52.0,
     "demand": "Высокий",
     "stability": "Падает",
     "glowColor": "rgba(245, 158, 11, 0.25)",
@@ -1056,7 +1071,8 @@
       73.5,
       68.0,
       66.0,
-      56.0
+      56.0,
+      50.0
     ],
     "image": "https://bssmvalues.com/images/Gloomy_Cub.webp",
     "historicalDates": [
@@ -1109,7 +1125,8 @@
       "2026-10-02",
       "2026-10-28",
       "2026-11-27",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -1161,6 +1178,7 @@
       4,
       4,
       4,
+      4,
       4
     ]
   },
@@ -1169,11 +1187,11 @@
     "name": "Noob Cub",
     "englishName": "Noob Cub",
     "category": "Скины на каба",
-    "value": 40.0,
-    "valueLow": 38.0,
-    "valueHigh": 42.0,
+    "value": 38.0,
+    "valueLow": 36.0,
+    "valueHigh": 40.0,
     "demand": "Средний",
-    "stability": "Растет",
+    "stability": "Падает",
     "glowColor": "rgba(245, 158, 11, 0.25)",
     "borderColor": "border-amber-500/30 group-hover:border-amber-500/60",
     "badgeColor": "bg-amber-500/10 text-amber-400 border-amber-500/25",
@@ -1243,7 +1261,8 @@
       48.5,
       46.5,
       38.0,
-      40.0
+      40.0,
+      38.0
     ],
     "image": "https://bssmvalues.com/images/Noob_Cub.webp",
     "historicalDates": [
@@ -1310,7 +1329,8 @@
       "2026-10-28",
       "2026-11-27",
       "2026-11-29",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -1376,6 +1396,7 @@
       3,
       3,
       3,
+      3,
       3
     ]
   },
@@ -1384,9 +1405,9 @@
     "name": "Peppermint Cub (PPM)",
     "englishName": "Peppermint Cub",
     "category": "Скины на каба",
-    "value": 110.0,
-    "valueLow": 105.0,
-    "valueHigh": 115.0,
+    "value": 95.0,
+    "valueLow": 90.0,
+    "valueHigh": 100.0,
     "demand": "Высокий",
     "stability": "Падает",
     "glowColor": "rgba(244, 63, 94, 0.25)",
@@ -1442,7 +1463,8 @@
       155.0,
       165.0,
       145.0,
-      110.0
+      110.0,
+      95.0
     ],
     "image": "https://bssmvalues.com/images/Peppermint_Robo_Cub.webp",
     "historicalDates": [
@@ -1493,7 +1515,8 @@
       "2026-08-24",
       "2026-08-28",
       "2026-10-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -1543,6 +1566,7 @@
       4,
       4,
       4,
+      4,
       4
     ]
   },
@@ -1551,9 +1575,9 @@
     "name": "Snow Cub",
     "englishName": "Snow Cub",
     "category": "Скины на каба",
-    "value": 120.0,
-    "valueLow": 115.0,
-    "valueHigh": 125.0,
+    "value": 105.0,
+    "valueLow": 100.0,
+    "valueHigh": 110.0,
     "demand": "Высокий",
     "stability": "Падает",
     "glowColor": "rgba(244, 63, 94, 0.25)",
@@ -1613,7 +1637,8 @@
       165.0,
       175.0,
       155.0,
-      120.0
+      120.0,
+      105.0
     ],
     "image": "https://bssmvalues.com/images/Snow_Cub.webp",
     "historicalDates": [
@@ -1668,7 +1693,8 @@
       "2026-08-24",
       "2026-08-28",
       "2026-10-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -1722,6 +1748,7 @@
       4,
       4,
       4,
+      4,
       4
     ]
   },
@@ -1730,16 +1757,16 @@
     "name": "Bee Cub",
     "englishName": "Bee Cub",
     "category": "Скины на каба",
-    "value": 220.0,
-    "valueLow": 215.0,
-    "valueHigh": 225.0,
-    "demand": "Высокий",
+    "value": 192.5,
+    "valueLow": 185.0,
+    "valueHigh": 200.0,
+    "demand": "Хайп",
     "stability": "Падает",
     "glowColor": "rgba(244, 63, 94, 0.25)",
     "borderColor": "border-rose-500/30 group-hover:border-rose-500/60",
     "badgeColor": "bg-rose-500/10 text-rose-400 border-rose-500/25",
     "textColor": "text-rose-400",
-    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       65.0,
       72.5,
@@ -1802,7 +1829,8 @@
       290.0,
       255.0,
       260.0,
-      220.0
+      220.0,
+      192.5
     ],
     "image": "https://bssmvalues.com/images/Bee_Cub.webp",
     "historicalDates": [
@@ -1867,7 +1895,8 @@
       "2026-08-27",
       "2026-10-28",
       "2026-10-30",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -1931,7 +1960,8 @@
       4,
       4,
       4,
-      4
+      4,
+      5
     ]
   },
   {
@@ -2221,9 +2251,9 @@
     "name": "Doodle Hive Skin (DDH)",
     "englishName": "Doodle Hive Skin",
     "category": "Скины на улей",
-    "value": 8.5,
-    "valueLow": 8.0,
-    "valueHigh": 9.0,
+    "value": 7.5,
+    "valueLow": 7.0,
+    "valueHigh": 8.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -2273,7 +2303,8 @@
       13.5,
       12.5,
       10.5,
-      8.5
+      8.5,
+      7.5
     ],
     "image": "https://bssmvalues.com/images/Hive_model_wavy_doodle.webp",
     "historicalDates": [
@@ -2318,7 +2349,8 @@
       "2026-07-05",
       "2026-08-17",
       "2026-09-23",
-      "2026-10-30"
+      "2026-10-30",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -2362,6 +2394,7 @@
       3,
       3,
       2,
+      2,
       2
     ]
   },
@@ -2370,9 +2403,9 @@
     "name": "Wavy Purple Hive Skin",
     "englishName": "Wavy Purple Hive Skin",
     "category": "Скины на улей",
-    "value": 21.0,
-    "valueLow": 20.0,
-    "valueHigh": 22.0,
+    "value": 19.0,
+    "valueLow": 18.0,
+    "valueHigh": 20.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -2416,7 +2449,8 @@
       27.0,
       22.0,
       23.0,
-      21.0
+      21.0,
+      19.0
     ],
     "image": "https://bssmvalues.com/images/Hive_model_wavy_purple.webp",
     "historicalDates": [
@@ -2455,7 +2489,8 @@
       "2026-08-21",
       "2026-11-04",
       "2026-11-14",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -2493,6 +2528,7 @@
       3,
       3,
       3,
+      3,
       3
     ]
   },
@@ -2501,9 +2537,9 @@
     "name": "Icy Crowned Hive Skin",
     "englishName": "Icy Crowned Hive Skin",
     "category": "Скины на улей",
-    "value": 36.5,
-    "valueLow": 35.0,
-    "valueHigh": 38.0,
+    "value": 33.5,
+    "valueLow": 32.0,
+    "valueHigh": 35.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(245, 158, 11, 0.25)",
@@ -2565,7 +2601,8 @@
       50.5,
       49.5,
       47.5,
-      36.5
+      36.5,
+      33.5
     ],
     "image": "https://bssmvalues.com/images/Hive_model_icy_crowned.webp",
     "historicalDates": [
@@ -2622,7 +2659,8 @@
       "2026-10-02",
       "2026-10-10",
       "2026-10-24",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -2678,6 +2716,7 @@
       4,
       4,
       3,
+      3,
       3
     ]
   },
@@ -2686,16 +2725,16 @@
     "name": "Ticket Voucher (TV)",
     "englishName": "Ticket Voucher",
     "category": "Ваучеры",
-    "value": 0.95,
-    "valueLow": 0.9,
-    "valueHigh": 1.0,
-    "demand": "Высокий",
+    "value": 0.85,
+    "valueLow": 0.8,
+    "valueHigh": 0.9,
+    "demand": "Хайп",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.415,
       0.225,
@@ -2724,7 +2763,8 @@
       1.0,
       1.0,
       1.0,
-      0.95
+      0.95,
+      0.85
     ],
     "image": "https://bssmvalues.com/images/Ticket_Voucher.webp",
     "historicalDates": [
@@ -2755,7 +2795,8 @@
       "2026-09-20",
       "2026-09-23",
       "2026-09-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       5,
@@ -2785,7 +2826,8 @@
       5,
       4,
       5,
-      4
+      4,
+      5
     ]
   },
   {
@@ -2793,9 +2835,9 @@
     "name": "Convert Speed Voucher (CSV)",
     "englishName": "Convert Speed Voucher",
     "category": "Ваучеры",
-    "value": 3.875,
-    "valueLow": 3.75,
-    "valueHigh": 4.0,
+    "value": 3.375,
+    "valueLow": 3.25,
+    "valueHigh": 3.5,
     "demand": "Высокий",
     "stability": "Падает",
     "glowColor": "rgba(59, 130, 246, 0.25)",
@@ -2829,7 +2871,8 @@
       4.625,
       4.415,
       4.125,
-      3.875
+      3.875,
+      3.375
     ],
     "image": "https://bssmvalues.com/images/X2_Convert_Speed_Voucher.webp",
     "historicalDates": [
@@ -2858,7 +2901,8 @@
       "2026-07-19",
       "2026-08-16",
       "2026-09-27",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -2886,6 +2930,7 @@
       4,
       4,
       4,
+      4,
       4
     ]
   },
@@ -2897,13 +2942,13 @@
     "value": 7.125,
     "valueLow": 7.0,
     "valueHigh": 7.25,
-    "demand": "Хайп",
-    "stability": "Падает",
+    "demand": "Высокий",
+    "stability": "Стабильно",
     "glowColor": "rgba(59, 130, 246, 0.25)",
     "borderColor": "border-blue-500/30 group-hover:border-blue-500/60",
     "badgeColor": "bg-blue-500/10 text-blue-400 border-blue-500/25",
     "textColor": "text-blue-400",
-    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       1.625,
       2.25,
@@ -2936,6 +2981,7 @@
       6.125,
       6.875,
       7.375,
+      7.125,
       7.125
     ],
     "image": "https://bssmvalues.com/images/Cub_Buddy_Voucher.webp",
@@ -2971,7 +3017,8 @@
       "2026-08-23",
       "2026-08-24",
       "2026-10-02",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -3005,7 +3052,8 @@
       5,
       5,
       5,
-      5
+      5,
+      4
     ]
   },
   {
@@ -3013,16 +3061,16 @@
     "name": "Bee Gather Voucher (BGV)",
     "englishName": "Bee Gather Voucher",
     "category": "Ваучеры",
-    "value": 6.125,
-    "valueLow": 6.0,
-    "valueHigh": 6.25,
-    "demand": "Хайп",
+    "value": 5.125,
+    "valueLow": 5.0,
+    "valueHigh": 5.25,
+    "demand": "Высокий",
     "stability": "Падает",
     "glowColor": "rgba(59, 130, 246, 0.25)",
     "borderColor": "border-blue-500/30 group-hover:border-blue-500/60",
     "badgeColor": "bg-blue-500/10 text-blue-400 border-blue-500/25",
     "textColor": "text-blue-400",
-    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       2.125,
       2.125,
@@ -3049,7 +3097,8 @@
       6.75,
       6.625,
       6.625,
-      6.125
+      6.125,
+      5.125
     ],
     "image": "https://bssmvalues.com/images/X2_Bee_Gather_Voucher.webp",
     "historicalDates": [
@@ -3078,7 +3127,8 @@
       "2026-07-21",
       "2026-08-15",
       "2026-10-02",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -3106,7 +3156,8 @@
       4,
       4,
       5,
-      5
+      5,
+      4
     ]
   },
   {
@@ -3114,9 +3165,9 @@
     "name": "Bear Bee Voucher (BBV)",
     "englishName": "Bear Bee Voucher",
     "category": "Ваучеры",
-    "value": 9.25,
-    "valueLow": 9.0,
-    "valueHigh": 9.5,
+    "value": 8.25,
+    "valueLow": 8.0,
+    "valueHigh": 8.5,
     "demand": "Хайп",
     "stability": "Падает",
     "glowColor": "rgba(59, 130, 246, 0.25)",
@@ -3171,7 +3222,8 @@
       10.0,
       9.75,
       10.0,
-      9.25
+      9.25,
+      8.25
     ],
     "image": "https://bssmvalues.com/images/Bear_Bee_Voucher.webp",
     "historicalDates": [
@@ -3221,7 +3273,8 @@
       "2026-06-20",
       "2026-07-19",
       "2026-09-10",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -3270,6 +3323,7 @@
       5,
       5,
       5,
+      5,
       5
     ]
   },
@@ -3278,16 +3332,16 @@
     "name": "Offline Voucher (OFV)",
     "englishName": "Offline Voucher",
     "category": "Ваучеры",
-    "value": 25.5,
-    "valueLow": 24.0,
-    "valueHigh": 27.0,
-    "demand": "Средний",
+    "value": 23.5,
+    "valueLow": 22.0,
+    "valueHigh": 25.0,
+    "demand": "Высокий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
     "borderColor": "border-purple-500/30 group-hover:border-purple-500/60",
     "badgeColor": "bg-purple-500/10 text-purple-400 border-purple-500/25",
     "textColor": "text-purple-400",
-    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       6.0,
       7.0,
@@ -3349,7 +3403,8 @@
       31.0,
       30.0,
       27.0,
-      25.5
+      25.5,
+      23.5
     ],
     "image": "https://bssmvalues.com/images/Offline_Voucher.webp",
     "historicalDates": [
@@ -3413,7 +3468,8 @@
       "2026-10-05",
       "2026-10-06",
       "2026-10-09",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       5,
@@ -3476,7 +3532,8 @@
       3,
       3,
       3,
-      3
+      3,
+      4
     ]
   },
   {
@@ -4678,9 +4735,9 @@
     "name": "Stranded Sun Bear",
     "englishName": "Stranded Sun Bear",
     "category": "Стикеры медведей",
-    "value": 14.5,
-    "valueLow": 14.0,
-    "valueHigh": 15.0,
+    "value": 13.5,
+    "valueLow": 13.0,
+    "valueHigh": 14.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -4718,7 +4775,8 @@
       22.0,
       18.5,
       16.5,
-      14.5
+      14.5,
+      13.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_stranded_sun_bear.webp",
     "historicalDates": [
@@ -4751,7 +4809,8 @@
       "2026-09-02",
       "2026-09-22",
       "2026-10-02",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -4775,6 +4834,7 @@
       5,
       3,
       3,
+      2,
       2,
       2,
       2,
@@ -5454,9 +5514,9 @@
     "name": "Nessie",
     "englishName": "Nessie",
     "category": "Искусство",
-    "value": 37.5,
-    "valueLow": 35.0,
-    "valueHigh": 40.0,
+    "value": 34.5,
+    "valueLow": 32.0,
+    "valueHigh": 37.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -5489,7 +5549,8 @@
       0.0,
       57.5,
       47.5,
-      37.5
+      37.5,
+      34.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_nessie.webp",
     "historicalDates": [
@@ -5517,7 +5578,8 @@
       "2026-06-17",
       "2026-08-23",
       "2026-10-18",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -5540,6 +5602,7 @@
       5,
       4,
       3,
+      2,
       2,
       2,
       2,
@@ -6555,9 +6618,9 @@
     "name": "Left Mythic Gem Fleuron",
     "englishName": "Left Mythic Gem Fleuron",
     "category": "Драгоценности",
-    "value": 1.75,
-    "valueLow": 1.5,
-    "valueHigh": 2.0,
+    "value": 1.125,
+    "valueLow": 1.0,
+    "valueHigh": 1.25,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -6575,7 +6638,8 @@
       1.75,
       2.25,
       2.25,
-      1.75
+      1.75,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_left_mythic_gem_fleuron.webp",
     "historicalDates": [
@@ -6588,7 +6652,8 @@
       "2026-05-11",
       "2026-06-05",
       "2026-06-14",
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -6600,6 +6665,7 @@
       4,
       4,
       3,
+      3,
       3
     ]
   },
@@ -6608,9 +6674,9 @@
     "name": "Right Mythic Gem Fleuron",
     "englishName": "Right Mythic Gem Fleuron",
     "category": "Драгоценности",
-    "value": 1.75,
-    "valueLow": 1.5,
-    "valueHigh": 2.0,
+    "value": 1.125,
+    "valueLow": 1.0,
+    "valueHigh": 1.25,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -6628,7 +6694,8 @@
       1.75,
       2.25,
       2.25,
-      1.75
+      1.75,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_right_mythic_gem_fleuron.webp",
     "historicalDates": [
@@ -6641,7 +6708,8 @@
       "2026-05-11",
       "2026-06-05",
       "2026-06-14",
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -6653,6 +6721,7 @@
       4,
       4,
       3,
+      3,
       3
     ]
   },
@@ -6661,9 +6730,9 @@
     "name": "Left Gold Swirl Fleuron",
     "englishName": "Left Gold Swirl Fleuron",
     "category": "Драгоценности",
-    "value": 1.75,
-    "valueLow": 1.5,
-    "valueHigh": 2.0,
+    "value": 1.125,
+    "valueLow": 1.0,
+    "valueHigh": 1.25,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -6680,7 +6749,8 @@
       2.5,
       2.5,
       2.25,
-      1.75
+      1.75,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_left_gold_swirl_fleuron.webp",
     "historicalDates": [
@@ -6692,7 +6762,8 @@
       "2026-05-11",
       "2026-06-14",
       "2026-06-26",
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -6703,6 +6774,7 @@
       4,
       3,
       3,
+      3,
       3
     ]
   },
@@ -6711,9 +6783,9 @@
     "name": "Right Gold Swirl Fleuron",
     "englishName": "Right Gold Swirl Fleuron",
     "category": "Драгоценности",
-    "value": 1.75,
-    "valueLow": 1.5,
-    "valueHigh": 2.0,
+    "value": 1.125,
+    "valueLow": 1.0,
+    "valueHigh": 1.25,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -6730,7 +6802,8 @@
       2.5,
       2.5,
       2.25,
-      1.75
+      1.75,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_right_gold_swirl_fleuron.webp",
     "historicalDates": [
@@ -6742,7 +6815,8 @@
       "2026-05-11",
       "2026-06-14",
       "2026-06-26",
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -6753,6 +6827,7 @@
       4,
       3,
       3,
+      3,
       3
     ]
   },
@@ -6761,9 +6836,9 @@
     "name": "Left Shining Diamond Fleuron",
     "englishName": "Left Shining Diamond Fleuron",
     "category": "Драгоценности",
-    "value": 1.75,
-    "valueLow": 1.5,
-    "valueHigh": 2.0,
+    "value": 1.125,
+    "valueLow": 1.0,
+    "valueHigh": 1.25,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -6780,7 +6855,8 @@
       2.75,
       2.75,
       2.25,
-      1.75
+      1.75,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_left_shining_diamond_fleuron.webp",
     "historicalDates": [
@@ -6792,7 +6868,8 @@
       "2026-06-07",
       "2026-06-14",
       "2026-07-22",
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       2,
@@ -6803,6 +6880,7 @@
       4,
       3,
       3,
+      3,
       3
     ]
   },
@@ -6811,9 +6889,9 @@
     "name": "Right Shining Diamond Fleuron",
     "englishName": "Right Shining Diamond Fleuron",
     "category": "Драгоценности",
-    "value": 1.75,
-    "valueLow": 1.5,
-    "valueHigh": 2.0,
+    "value": 1.125,
+    "valueLow": 1.0,
+    "valueHigh": 1.25,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -6830,7 +6908,8 @@
       2.75,
       2.75,
       2.25,
-      1.75
+      1.75,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_right_shining_diamond_fleuron.webp",
     "historicalDates": [
@@ -6842,7 +6921,8 @@
       "2026-06-07",
       "2026-06-14",
       "2026-07-22",
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       2,
@@ -6853,6 +6933,7 @@
       4,
       3,
       3,
+      3,
       3
     ]
   },
@@ -6861,9 +6942,9 @@
     "name": "Royal Symbol",
     "englishName": "Royal Symbol",
     "category": "Драгоценности",
-    "value": 9.5,
-    "valueLow": 9.0,
-    "valueHigh": 10.0,
+    "value": 8.5,
+    "valueLow": 8.0,
+    "valueHigh": 9.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -6885,7 +6966,8 @@
       13.5,
       14.5,
       11.5,
-      9.5
+      9.5,
+      8.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_royal_symbol.webp",
     "historicalDates": [
@@ -6902,7 +6984,8 @@
       "2026-05-27",
       "2026-06-24",
       "2026-08-24",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -6912,6 +6995,7 @@
       4,
       4,
       4,
+      3,
       3,
       3,
       3,
@@ -9841,13 +9925,13 @@
     "value": 2.75,
     "valueLow": 2.5,
     "valueHigh": 3.0,
-    "demand": "Средний",
-    "stability": "Падает",
+    "demand": "Высокий",
+    "stability": "Стабильно",
     "glowColor": "rgba(59, 130, 246, 0.25)",
     "borderColor": "border-blue-500/30 group-hover:border-blue-500/60",
     "badgeColor": "bg-blue-500/10 text-blue-400 border-blue-500/25",
     "textColor": "text-blue-400",
-    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.875,
       0.8,
@@ -9864,6 +9948,7 @@
       3.75,
       3.25,
       3.125,
+      2.75,
       2.75
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_pepper_patch_stamp.webp",
@@ -9883,7 +9968,8 @@
       "2026-07-19",
       "2026-08-17",
       "2026-09-10",
-      "2026-10-09"
+      "2026-10-09",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -9901,7 +9987,8 @@
       3,
       3,
       3,
-      3
+      3,
+      4
     ]
   },
   {
@@ -9912,13 +9999,13 @@
     "value": 2.75,
     "valueLow": 2.5,
     "valueHigh": 3.0,
-    "demand": "Средний",
-    "stability": "Падает",
+    "demand": "Высокий",
+    "stability": "Стабильно",
     "glowColor": "rgba(59, 130, 246, 0.25)",
     "borderColor": "border-blue-500/30 group-hover:border-blue-500/60",
     "badgeColor": "bg-blue-500/10 text-blue-400 border-blue-500/25",
     "textColor": "text-blue-400",
-    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.875,
       0.825,
@@ -9933,6 +10020,7 @@
       3.75,
       3.25,
       3.125,
+      2.75,
       2.75
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_pine_tree_forest_stamp.webp",
@@ -9950,7 +10038,8 @@
       "2026-07-19",
       "2026-08-17",
       "2026-09-10",
-      "2026-10-09"
+      "2026-10-09",
+      "2026-12-18"
     ],
     "historicalDemand": [
       null,
@@ -9966,7 +10055,8 @@
       3,
       3,
       3,
-      3
+      3,
+      4
     ]
   },
   {
@@ -13698,9 +13788,9 @@
     "name": "Осенняя панама",
     "englishName": "Autumn Sunhat",
     "category": "Биквипы",
-    "value": 110.0,
+    "value": 96.25,
     "valueLow": 0.0,
-    "valueHigh": 220.0,
+    "valueHigh": 192.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -13756,9 +13846,9 @@
           },
           {
             "rollName": "15 Wfc",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -14148,9 +14238,9 @@
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 2 Bap",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -14222,18 +14312,18 @@
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 2 Bap + {HB} 1 Fp",
-            "valueLow": 252.0,
-            "valueHigh": 252.0,
-            "value": 252.0,
+            "valueLow": 220.5,
+            "valueHigh": 220.5,
+            "value": 220.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}+{Gingerbread Cub}",
             "isFloor": true
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 2 Bap + {HB} 2 Fp",
-            "valueLow": 340.0,
-            "valueHigh": 340.0,
-            "value": 340.0,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}+{Snow Cub}",
             "isFloor": true
@@ -14373,9 +14463,9 @@
     "name": "Новогодний волчок",
     "englishName": "Beesmas Top",
     "category": "Биквипы",
-    "value": 60.075,
+    "value": 52.575,
     "valueLow": 0.15,
-    "valueHigh": 120.0,
+    "valueHigh": 105.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -14413,9 +14503,9 @@
           },
           {
             "rollName": "{HB} 9 Critical Power",
-            "valueLow": 120.0,
-            "valueHigh": 120.0,
-            "value": 120.0,
+            "valueLow": 105.0,
+            "valueHigh": 105.0,
+            "value": 105.0,
             "demand": "Средний",
             "valueText": ">={Snow Cub}",
             "isFloor": true
@@ -14644,9 +14734,9 @@
     "name": "Берет",
     "englishName": "Beret",
     "category": "Биквипы",
-    "value": 110.125,
+    "value": 96.375,
     "valueLow": 0.25,
-    "valueHigh": 220.0,
+    "valueHigh": 192.5,
     "demand": "Низкий",
     "stability": "Растет",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -14713,9 +14803,9 @@
           },
           {
             "rollName": "{HB} 5 Bfc",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Средний",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -14898,9 +14988,9 @@
     "name": "Пузырьковый фонарик",
     "englishName": "Bubble Light",
     "category": "Биквипы",
-    "value": 20.075,
+    "value": 19.075,
     "valueLow": 0.15,
-    "valueHigh": 40.0,
+    "valueHigh": 38.0,
     "demand": "Низкий",
     "stability": "Растет",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -14928,9 +15018,9 @@
           },
           {
             "rollName": "{HB} 2 Bee Movespeed",
-            "valueLow": 40.0,
-            "valueHigh": 40.0,
-            "value": 40.0,
+            "valueLow": 38.0,
+            "valueHigh": 38.0,
+            "value": 38.0,
             "demand": "Низкий",
             "valueText": ">=2*{Noob Cub}",
             "isFloor": true
@@ -15417,9 +15507,9 @@
           },
           {
             "rollName": "{HB} 1.08 Pepper Patch Pollen + {HB} Honey From Instant Conversion",
-            "valueLow": 340.0,
+            "valueLow": 297.5,
             "valueHigh": 0.0,
-            "value": 170.0,
+            "value": 148.75,
             "demand": "Хайп",
             "valueText": "6*{Bee Cub}+{Snow Cub}",
             "isFloor": false
@@ -15525,9 +15615,9 @@
     "name": "Конфетное кольцо",
     "englishName": "Candy Ring",
     "category": "Биквипы",
-    "value": 130.125,
+    "value": 115.375,
     "valueLow": 0.25,
-    "valueHigh": 260.0,
+    "valueHigh": 230.5,
     "demand": "Низкий",
     "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -15574,18 +15664,18 @@
           },
           {
             "rollName": "{HB} 12 HaH",
-            "valueLow": 260.0,
-            "valueHigh": 260.0,
-            "value": 260.0,
+            "valueLow": 230.5,
+            "valueHigh": 230.5,
+            "value": 230.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}+{Noob Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 13 HaH",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}",
             "isFloor": true
@@ -15707,9 +15797,9 @@
           },
           {
             "rollName": "{HB} x1.01 Hft + {HB} 3 Hpg",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Низкий",
             "valueText": ">=3*{Bee Cub}",
             "isFloor": true
@@ -15946,9 +16036,9 @@
     "name": "Талисман демона",
     "englishName": "Demon Talisman",
     "category": "Биквипы",
-    "value": 80.0,
+    "value": 71.5,
     "valueLow": 0.0,
-    "valueHigh": 160.0,
+    "valueHigh": 143.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -15969,9 +16059,9 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Inferno",
-            "valueLow": 160.0,
-            "valueHigh": 160.0,
-            "value": 160.0,
+            "valueLow": 143.0,
+            "valueHigh": 143.0,
+            "value": 143.0,
             "demand": "Низкий",
             "valueText": ">={Snow Cub}+{Noob Cub}",
             "isFloor": true
@@ -16430,9 +16520,9 @@
     "name": "Сосульки",
     "englishName": "Icicles",
     "category": "Биквипы",
-    "value": 110.025,
+    "value": 96.275,
     "valueLow": 0.05,
-    "valueHigh": 220.0,
+    "valueHigh": 192.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -16491,9 +16581,9 @@
           },
           {
             "rollName": "{HB} 3 Monster Respawn Time",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Средний",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -16996,9 +17086,9 @@
     "name": "Бумажный ангел",
     "englishName": "Paper Angel",
     "category": "Биквипы",
-    "value": 170.165,
+    "value": 148.915,
     "valueLow": 0.33,
-    "valueHigh": 340.0,
+    "valueHigh": 297.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -17099,27 +17189,27 @@
           },
           {
             "rollName": "{HB} 2 Bap + 3 Atl",
-            "valueLow": 340.0,
-            "valueHigh": 340.0,
-            "value": 340.0,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}+{Snow Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 3 Bap + 1 Atl",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=2*{Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 3 Bap + 2 Atl",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=4*{Bee Cub}",
             "isFloor": true
@@ -17312,9 +17402,9 @@
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 5 Atl",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -17383,9 +17473,9 @@
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 4 Atl + {HB} 1 Bap",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -17402,9 +17492,9 @@
     "name": "Мятные антенны",
     "englishName": "Peppermint Antennas",
     "category": "Биквипы",
-    "value": 110.165,
+    "value": 96.415,
     "valueLow": 0.33,
-    "valueHigh": 220.0,
+    "valueHigh": 192.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -17435,18 +17525,18 @@
           },
           {
             "rollName": "5 Ar",
-            "valueLow": 120.0,
-            "valueHigh": 120.0,
-            "value": 120.0,
+            "valueLow": 105.0,
+            "valueHigh": 105.0,
+            "value": 105.0,
             "demand": "Высокий",
             "valueText": ">={Snow Cub}",
             "isFloor": true
           },
           {
             "rollName": "6 Ar",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=2*{Bee Cub}",
             "isFloor": true
@@ -17503,18 +17593,18 @@
           },
           {
             "rollName": "{HB} 1 Bar + 4 Ar",
-            "valueLow": 340.0,
+            "valueLow": 297.5,
             "valueHigh": 0.0,
-            "value": 170.0,
+            "value": 148.75,
             "demand": "Хайп",
             "valueText": "{Bee Cub}+{Snow Cub}",
             "isFloor": false
           },
           {
             "rollName": "{HB} 1 Bar + 5 Ar",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}",
             "isFloor": true
@@ -17531,9 +17621,9 @@
     "name": "Шишка",
     "englishName": "Pinecone",
     "category": "Биквипы",
-    "value": 138.0,
+    "value": 121.25,
     "valueLow": 0.0,
-    "valueHigh": 276.0,
+    "valueHigh": 242.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -17856,9 +17946,9 @@
           },
           {
             "rollName": "{HB} 10 Ptp + {HB} 20 Ptc",
-            "valueLow": 260.0,
-            "valueHigh": 260.0,
-            "value": 260.0,
+            "valueLow": 230.5,
+            "valueHigh": 230.5,
+            "value": 230.5,
             "demand": "Низкий",
             "valueText": ">={Bee Cub}+{Noob Cub}",
             "isFloor": true
@@ -17907,9 +17997,9 @@
           },
           {
             "rollName": "{HB} 11 Ptp + {HB} 20 Ptc",
-            "valueLow": 276.0,
-            "valueHigh": 276.0,
-            "value": 276.0,
+            "valueLow": 242.5,
+            "valueHigh": 242.5,
+            "value": 242.5,
             "demand": "Низкий",
             "valueText": ">={Bee Cub}+2*{Gloomy Cub}",
             "isFloor": true
@@ -17958,9 +18048,9 @@
           },
           {
             "rollName": "{HB} 9 Ptp + {HB} 20 Ptc",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Низкий",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -18009,9 +18099,9 @@
           },
           {
             "rollName": "{HB} ≤ 8 Ptp + {HB} 20 Ptc",
-            "valueLow": 160.0,
-            "valueHigh": 160.0,
-            "value": 160.0,
+            "valueLow": 143.0,
+            "valueHigh": 143.0,
+            "value": 143.0,
             "demand": "Низкий",
             "valueText": ">={Snow Cub}+{Noob Cub}",
             "isFloor": true
@@ -18960,9 +19050,9 @@
     "name": "Пуансеттия",
     "englishName": "Poinsettia",
     "category": "Биквипы",
-    "value": 170.25,
+    "value": 149.0,
     "valueLow": 0.5,
-    "valueHigh": 340.0,
+    "valueHigh": 297.5,
     "demand": "Низкий",
     "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -19044,36 +19134,36 @@
           },
           {
             "rollName": "{HB} 15 Rp",
-            "valueLow": 276.0,
-            "valueHigh": 276.0,
-            "value": 276.0,
+            "valueLow": 242.5,
+            "valueHigh": 242.5,
+            "value": 242.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}+{Gloomy Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 16 Rp",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=2*{Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 17 Rp",
-            "valueLow": 260.0,
-            "valueHigh": 260.0,
-            "value": 260.0,
+            "valueLow": 230.5,
+            "valueHigh": 230.5,
+            "value": 230.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}+{Noob Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 18 Rp",
-            "valueLow": 340.0,
-            "valueHigh": 340.0,
-            "value": 340.0,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Высокий",
             "valueText": ">=4*{Bee Cub}+{Snow Cub}",
             "isFloor": true
@@ -19134,9 +19224,9 @@
     "name": "Оленьи рога",
     "englishName": "Reindeer Antlers",
     "category": "Биквипы",
-    "value": 111.0,
+    "value": 97.25,
     "valueLow": 2.0,
-    "valueHigh": 220.0,
+    "valueHigh": 192.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -19177,9 +19267,9 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Baby Love",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=5*{Bee Cub}",
             "isFloor": true
@@ -19245,18 +19335,18 @@
           },
           {
             "rollName": "{HB} 7 Cap",
-            "valueLow": 252.0,
+            "valueLow": 220.5,
             "valueHigh": 0.0,
-            "value": 126.0,
+            "value": 110.25,
             "demand": "Высокий",
             "valueText": "{Bee Cub}+{Gingerbread Cub}",
             "isFloor": false
           },
           {
             "rollName": "{HB} 8 Cap",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}",
             "isFloor": true
@@ -19708,9 +19798,9 @@
           },
           {
             "rollName": "{+Ability from wax} Honey Mark + {HB} 2 Mark Duration",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}",
             "isFloor": true
@@ -20083,9 +20173,9 @@
     "name": "Повязка от пота",
     "englishName": "Sweatband",
     "category": "Биквипы",
-    "value": 130.075,
+    "value": 115.325,
     "valueLow": 0.15,
-    "valueHigh": 260.0,
+    "valueHigh": 230.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -20151,9 +20241,9 @@
           },
           {
             "rollName": "30 Red Gather Amount",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}",
             "isFloor": true
@@ -20268,18 +20358,18 @@
           },
           {
             "rollName": "29 Red Gather Amount + {HB} 1 Red Pollen",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "30 Red Gather Amount + {HB} 1 Red Pollen",
-            "valueLow": 260.0,
-            "valueHigh": 260.0,
-            "value": 260.0,
+            "valueLow": 230.5,
+            "valueHigh": 230.5,
+            "value": 230.5,
             "demand": "Хайп",
             "valueText": ">=2*{Bee Cub}+{Noob Cub}",
             "isFloor": true
@@ -20660,9 +20750,9 @@
     "name": "Игрушечный барабан",
     "englishName": "Toy Drum",
     "category": "Биквипы",
-    "value": 119.25,
+    "value": 105.0,
     "valueLow": 0.5,
-    "valueHigh": 238.0,
+    "valueHigh": 209.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -20720,27 +20810,27 @@
           },
           {
             "rollName": "{HB} 6 Bap",
-            "valueLow": 238.0,
-            "valueHigh": 238.0,
-            "value": 238.0,
+            "valueLow": 209.5,
+            "valueHigh": 209.5,
+            "value": 209.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}+{Doodle Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 7 Bap",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 8 Bap",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=6*{Bee Cub}",
             "isFloor": true
@@ -20793,9 +20883,9 @@
     "name": "Игрушечный рожок",
     "englishName": "Toy Horn",
     "category": "Биквипы",
-    "value": 138.125,
+    "value": 121.375,
     "valueLow": 0.25,
-    "valueHigh": 276.0,
+    "valueHigh": 242.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -20835,9 +20925,9 @@
           },
           {
             "rollName": "{HB} 4 Bap",
-            "valueLow": 276.0,
-            "valueHigh": 276.0,
-            "value": 276.0,
+            "valueLow": 242.5,
+            "valueHigh": 242.5,
+            "value": 242.5,
             "demand": "Хайп",
             "valueText": ">=5*{Bee Cub}+{Gloomy Cub}",
             "isFloor": true
@@ -21019,27 +21109,27 @@
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 6 Scp",
-            "valueLow": 340.0,
-            "valueHigh": 340.0,
-            "value": 340.0,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Хайп",
             "valueText": ">={Bee Cub}+{Snow Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 7 Scp",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 8 Scp",
-            "valueLow": 340.0,
-            "valueHigh": 340.0,
-            "value": 340.0,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Хайп",
             "valueText": ">=5*{Bee Cub}+{Snow Cub}",
             "isFloor": true
@@ -21063,9 +21153,9 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Melody + {HB} 1 Bee Movespeed",
-            "valueLow": 238.0,
-            "valueHigh": 238.0,
-            "value": 238.0,
+            "valueLow": 209.5,
+            "valueHigh": 209.5,
+            "value": 209.5,
             "demand": "Высокий",
             "valueText": ">={Bee Cub}+{Doodle Cub}",
             "isFloor": true
@@ -21091,18 +21181,18 @@
           },
           {
             "rollName": "{+Ability from wax} Melody + {HB} 3 Scp",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Высокий",
             "valueText": ">=2*{Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "{+Ability from wax} Melody + {HB} 4 Scp",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Высокий",
             "valueText": ">=4*{Bee Cub}",
             "isFloor": true
@@ -21184,9 +21274,9 @@
         "rolls": [
           {
             "rollName": "{HB} 10 Scp",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=7*{Bee Cub}",
             "isFloor": true
@@ -21228,27 +21318,27 @@
           },
           {
             "rollName": "{HB} 7 Scp",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Высокий",
             "valueText": ">={Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 8 Scp",
-            "valueLow": 220.0,
-            "valueHigh": 220.0,
-            "value": 220.0,
+            "valueLow": 192.5,
+            "valueHigh": 192.5,
+            "value": 192.5,
             "demand": "Хайп",
             "valueText": ">=2*{Bee Cub}",
             "isFloor": true
           },
           {
             "rollName": "{HB} 9 Scp",
-            "valueLow": 340.0,
-            "valueHigh": 340.0,
-            "value": 340.0,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Хайп",
             "valueText": ">=3*{Bee Cub}+{Snow Cub}",
             "isFloor": true
