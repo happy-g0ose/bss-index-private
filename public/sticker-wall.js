@@ -384,11 +384,14 @@
           } else {
             // Hold: barely-there floating movement, like a live wallpaper.
             // Runs indefinitely — the stickers stay on screen.
+            // Frequencies are whole cycles per 20 s, so the drift is exactly
+            // periodic and can be looped seamlessly in a live-wallpaper capture.
             var ht = (loopT - SWEEP_MS) / 1000;
+            var dw = (Math.PI * 2) / 20;
             alpha = 1;
-            oy = Math.sin(ht * 0.9 + s.t * 12) * 3.5;
-            ox = Math.sin(ht * 0.6 + s.t * 7) * 2.5;
-            sc = 1 + Math.sin(ht * 0.8 + s.t * 9) * 0.006;
+            oy = Math.sin(ht * dw * 3 + s.t * 12) * 3.5;
+            ox = Math.sin(ht * dw * 2 + s.t * 7) * 2.5;
+            sc = 1 + Math.sin(ht * dw * 3 + s.t * 9) * 0.006;
           }
 
           ctx.globalAlpha = alpha;
