@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { MouseEvent } from 'react';
 import { motion, type Variants } from 'framer-motion';
-import { TrendingUp, TrendingDown, Minus, Plus } from 'lucide-react';
+import { TrendingUp, TrendingDown, Minus, Plus, Star } from 'lucide-react';
 import { transliterate, resolveQuery, getStatBadgesForGroup, RU_ABBR_MAP, STAT_ABBR_LABELS } from './BeequipsPage';
 import RollText from './RollText';
 import type { BSSItem } from '../data/items';
@@ -19,9 +19,11 @@ interface ItemCardProps {
   searchQuery?: string;
   showWeekBadge?: boolean;
   showSparkline?: boolean;
+  isFavorite?: boolean;
+  onToggleFavorite?: (id: string) => void;
 }
 
-export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, index: _index, lang, searchQuery, showWeekBadge = true, showSparkline = true }: ItemCardProps) {
+export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, index: _index, lang, searchQuery, showWeekBadge = true, showSparkline = true, isFavorite = false, onToggleFavorite }: ItemCardProps) {
   const [coords, setCoords] = useState({ x: 0, y: 0 });
 
   const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
@@ -187,19 +189,39 @@ export default function ItemCard({ item, onClick, onAddToSideA, onAddToSideB, in
         <span className={`text-[10px] uppercase font-extrabold tracking-wider px-2.5 py-0.5 rounded border ${item.badgeColor}`}>
           {translateCategory(item.category, lang)}
         </span>
-        {weekChange !== null && Math.abs(weekChange) >= 1 && (
-          <span
-            title={t('item.change.week', lang)}
-            className={`flex items-center gap-1 text-[10px] font-black px-2 py-0.5 rounded border select-none ${
-              weekChange > 0
-                ? 'bg-emerald-500/10 text-emerald-600 border-emerald-500/25'
-                : 'bg-red-500/10 text-red-500 border-red-500/25'
-            }`}
-          >
-            {weekChange > 0 ? <TrendingUp className="h-3 w-3" /> : <TrendingDown className="h-3 w-3" />}
-            {weekChange > 0 ? '+' : ''}{weekChange.toFixed(0)}%
-          </span>
-        )}
+        <div className="flex items-center gap-1.5 shrink-0">
+          {weekChange !== null && Math.abs(weekChange) >= 1 && (
+            <span
+              title={t('item.change.week', lang)}
+              className={`flex items-center gap-1 text-[10px] font-black px-2 py-0.5 rounded border select-none ${
+                weekChange > 0
+                  ? 'bg-emerald-500/10 text-emerald-600 border-emerald-500/25'
+                  : 'bg-red-500/10 text-red-500 border-red-500/25'
+              }`}
+            >
+              {weekChange > 0 ? <TrendingUp className="h-3 w-3" /> : <TrendingDown className="h-3 w-3" />}
+              {weekChange > 0 ? '+' : ''}{weekChange.toFixed(0)}%
+            </span>
+          )}
+          {onToggleFavorite && (
+            <button
+              onClick={(e) => {
+                e.stopPropagation();
+                onToggleFavorite(item.id);
+              }}
+              aria-label={t(isFavorite ? 'item.favorite.remove' : 'item.favorite.add', lang)}
+              title={t(isFavorite ? 'item.favorite.remove' : 'item.favorite.add', lang)}
+              aria-pressed={isFavorite}
+              className={`h-6 w-6 shrink-0 rounded-lg border flex items-center justify-center transition-all cursor-pointer ${
+                isFavorite
+                  ? 'bg-amber-500/15 border-amber-500/40 text-amber-400 hover:bg-amber-500/25'
+                  : 'bg-neutral-900/50 border-white/5 text-neutral-500 hover:text-amber-400 hover:border-amber-500/30'
+              }`}
+            >
+              <Star className="h-3.5 w-3.5" fill={isFavorite ? 'currentColor' : 'none'} />
+            </button>
+          )}
+        </div>
       </div>
 
       {/* Center Layout: Visual SVG + Info */}
