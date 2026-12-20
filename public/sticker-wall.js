@@ -29,13 +29,8 @@
   var ROTATION = 11;
   var SWEEP_MS = 4200;
   var FADE_MS = 520;
-  // After the reveal the wall holds, drifts gently, then fades away and the
-  // whole cycle starts again. One loop = reveal + hold + exit + small gap.
-  var HOLD_MS = 7000;
-  var EXIT_MS = 3200;
-  var EXIT_FADE = 700;
-  var GAP_MS = 1600;
-  var LOOP_MS = SWEEP_MS + HOLD_MS + EXIT_MS + GAP_MS;
+  // After the reveal the wall stays: stickers never fade out. They only keep
+  // a slow live-wallpaper drift once they have all arrived.
   var DELAY_MS = 40;
   var SCRIM = 0.87;
   // Light theme: the same wall, washed towards the white surface instead of
@@ -357,17 +352,15 @@
     }
 
     /**
-     * Looping wallpaper: the wall sweeps in, holds with a slow breathing drift,
-     * then dissolves away and comes back again. The blurred backdrop stays
-     * underneath the whole time, so the exit is a gentle fade instead of a cut.
+     * Live wallpaper: the wall sweeps in, then holds forever with a slow
+     * breathing drift. Nothing dissolves or disappears after the reveal.
      */
     function runLoop(list, committed, w, h) {
       var startedAt = performance.now();
-      var exitSpan = EXIT_MS - EXIT_FADE;
 
       var frame = function (now) {
         if (cancelled) return;
-        var loopT = (now - startedAt) % LOOP_MS;
+        var loopT = now - startedAt;
 
         ctx.drawImage(committed, 0, 0);
 
@@ -388,24 +381,14 @@
             var e = easeOut(k);
             alpha = e;
             oy = (1 - e) * 22;
-          } else if (loopT < SWEEP_MS + HOLD_MS) {
+          } else {
             // Hold: barely-there floating movement, like a live wallpaper.
+            // Runs indefinitely — the stickers stay on screen.
             var ht = (loopT - SWEEP_MS) / 1000;
             alpha = 1;
             oy = Math.sin(ht * 0.9 + s.t * 12) * 3.5;
             ox = Math.sin(ht * 0.6 + s.t * 7) * 2.5;
             sc = 1 + Math.sin(ht * 0.8 + s.t * 9) * 0.006;
-          } else if (loopT < SWEEP_MS + HOLD_MS + EXIT_MS) {
-            // Exit: opposite diagonal, stickers dissolve while drifting away.
-            var et = clamp01((loopT - SWEEP_MS - HOLD_MS - (1 - s.t) * exitSpan) / EXIT_FADE);
-            if (et >= 1) continue;
-            var ee = easeOut(et);
-            alpha = 1 - ee;
-            ox = ee * 26;
-            oy = ee * 40;
-            sc = 1 - ee * 0.07;
-          } else {
-            continue; // gap between cycles
           }
 
           ctx.globalAlpha = alpha;
