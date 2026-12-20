@@ -169,13 +169,20 @@ function buildSeoFields(item, lang) {
   };
 }
 
-/** Build JSON-LD structured data for an item page. */
+/**
+ * Build JSON-LD structured data for an item page.
+ *
+ * NOTE on offers: prices on this site are trading values in in-game stars
+ * (★), not a real currency. Schema.org / Google demand an ISO 4217 currency
+ * code in offers.priceCurrency, and there is no legitimate code for stars —
+ * "BSS" triggered a critical Search Console error for every item page. We
+ * therefore do NOT emit offers at all: the value is published as an
+ * additionalProperty instead, so the markup stays truthful and valid.
+ */
 function buildJsonLd(item, url, seo) {
-  const isBeequip = item.category === 'Биквипы';
-
   const payload = {
     '@context': 'https://schema.org',
-    '@type': isBeequip ? 'Product' : 'Product',
+    '@type': 'Product',
     name: item.name,
     alternateName: item.englishName,
     description: seo.description,
@@ -185,20 +192,19 @@ function buildJsonLd(item, url, seo) {
     brand: { '@type': 'Brand', name: 'Bee Swarm Simulator' },
   };
 
-  if (item.value > 0) {
-    payload.offers = {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'BSS',
-      lowPrice: item.valueLow > 0 ? item.valueLow : item.value,
-      highPrice: item.valueHigh > 0 ? item.valueHigh : item.value,
-      offerCount: isBeequip ? countRolls(item) : 1,
-      availability: 'https://schema.org/InStock',
-    };
-  }
-
-  payload.additionalProperty = [
+  const props = [
     { '@type': 'PropertyValue', name: 'Спрос / Demand', value: seo.demandEn },
   ];
+  if (item.value > 0) {
+    props.push({
+      '@type': 'PropertyValue',
+      name: 'Value (★)',
+      value: item.valueLow > 0 || item.valueHigh > 0
+        ? (item.valueLow > 0 ? item.valueLow : item.value) + ' - ' + (item.valueHigh > 0 ? item.valueHigh : item.value)
+        : item.value,
+    });
+  }
+  payload.additionalProperty = props;
 
   return payload;
 }
@@ -253,10 +259,6 @@ function axisTicks(lo, hi, target = 3) {
   return ticks.length >= 2 ? ticks : [lo, hi];
 }
 
-function countRolls(item) {
-  if (!Array.isArray(item.beequipData)) return 0;
-  return item.beequipData.reduce((sum, g) => sum + (Array.isArray(g.rolls) ? g.rolls.length : 0), 0);
-}
 
 /** Render the visible, indexable body content for an item page. */
 function renderBody(item, seo, url, altUrl, related, selectedRoll) {
@@ -636,14 +638,6 @@ function injectIntoTemplate(template, item, seo, url, altUrl, related, selectedR
     <meta property="og:image" content="${esc(ogImage)}" />
     <meta property="og:image:width" content="512" />
     <meta property="og:image:height" content="512" />
-    ${seo.isBeequip
-      ? `
-    <meta property="product:price:amount" content="${item.value}" />
-    <meta property="product:price:currency" content="BSS" />
-    <meta property="product:availability" content="https://schema.org/InStock" />
-      `
-      : ''
-    }
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${esc(seo.title)}" />
