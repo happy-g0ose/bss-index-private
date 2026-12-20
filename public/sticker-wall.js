@@ -29,6 +29,13 @@
   var ROTATION = 11;
   var SWEEP_MS = 4200;
   var FADE_MS = 520;
+  // After the reveal the wall holds, drifts gently, then fades away and the
+  // whole cycle starts again. One loop = reveal + hold + exit + small gap.
+  var HOLD_MS = 7000;
+  var EXIT_MS = 3200;
+  var EXIT_FADE = 700;
+  var GAP_MS = 1600;
+  var LOOP_MS = SWEEP_MS + HOLD_MS + EXIT_MS + GAP_MS;
   var DELAY_MS = 40;
   var SCRIM = 0.87;
   // Light theme: the same wall, washed towards the white surface instead of
@@ -349,59 +356,73 @@
       root.classList.add('is-ready');
     }
 
-    function animate(list, committed, w, h) {
-      var cctx = committed.getContext('2d');
-      if (!cctx) return;
+    /**
+     * Looping wallpaper: the wall sweeps in, holds with a slow breathing drift,
+     * then dissolves away and comes back again. The blurred backdrop stays
+     * underneath the whole time, so the exit is a gentle fade instead of a cut.
+     */
+    function runLoop(list, committed, w, h) {
       var startedAt = performance.now();
-      var done = 0;
-      var index = 0;
+      var exitSpan = EXIT_MS - EXIT_FADE;
 
       var frame = function (now) {
         if (cancelled) return;
-        var elapsed = now - startedAt - DELAY_MS;
+        var loopT = (now - startedAt) % LOOP_MS;
+
         ctx.drawImage(committed, 0, 0);
 
-        while (index < list.length) {
-          var s = list[index];
-          // Images arrive in this exact order, so waiting here is at most a
-          // frame or two - and it keeps the sweep from skipping a sticker.
-          if (!s.img) {
-            if (s.failed) {
-              done += 1;
-              index += 1;
-              continue;
-            }
-            break;
-          }
-          var start = s.t * (SWEEP_MS - FADE_MS);
-          if (elapsed < start) break;
+        for (var i = 0; i < list.length; i += 1) {
+          var s = list[i];
+          if (!s.img) continue;
           if (!s.canvas) s.canvas = makeSprite(s.img, s.side, s.angle);
-          var k = clamp01((elapsed - start) / FADE_MS);
-          if (k >= 1) {
-            // Both buffers: the copy above happened before this loop, so a
-            // sticker composited only into 'committed' would blink out for one
-            // frame. That was the black flash in the video version.
-            var dx = s.x - s.canvas.width / 2;
-            var dy = s.y - s.canvas.height / 2;
-            cctx.drawImage(s.canvas, dx, dy);
-            ctx.drawImage(s.canvas, dx, dy);
-            done += 1;
-            index += 1;
-            continue;
+
+          var alpha = 0;
+          var ox = 0;
+          var oy = 0;
+          var sc = 1;
+
+          if (loopT < SWEEP_MS) {
+            // Reveal: same diagonal sweep as before.
+            var k = clamp01((loopT - s.t * (SWEEP_MS - FADE_MS)) / FADE_MS);
+            if (k <= 0) continue;
+            var e = easeOut(k);
+            alpha = e;
+            oy = (1 - e) * 22;
+          } else if (loopT < SWEEP_MS + HOLD_MS) {
+            // Hold: barely-there floating movement, like a live wallpaper.
+            var ht = (loopT - SWEEP_MS) / 1000;
+            alpha = 1;
+            oy = Math.sin(ht * 0.9 + s.t * 12) * 3.5;
+            ox = Math.sin(ht * 0.6 + s.t * 7) * 2.5;
+            sc = 1 + Math.sin(ht * 0.8 + s.t * 9) * 0.006;
+          } else if (loopT < SWEEP_MS + HOLD_MS + EXIT_MS) {
+            // Exit: opposite diagonal, stickers dissolve while drifting away.
+            var et = clamp01((loopT - SWEEP_MS - HOLD_MS - (1 - s.t) * exitSpan) / EXIT_FADE);
+            if (et >= 1) continue;
+            var ee = easeOut(et);
+            alpha = 1 - ee;
+            ox = ee * 26;
+            oy = ee * 40;
+            sc = 1 - ee * 0.07;
+          } else {
+            continue; // gap between cycles
           }
-          var e = easeOut(k);
-          ctx.globalAlpha = e;
-          ctx.drawImage(s.canvas, s.x - s.canvas.width / 2, s.y - s.canvas.height / 2 + (1 - e) * 22);
-          ctx.globalAlpha = 1;
-          break;
+
+          ctx.globalAlpha = alpha;
+          if (sc !== 1) {
+            ctx.save();
+            ctx.translate(s.x + ox, s.y + oy);
+            ctx.scale(sc, sc);
+            ctx.drawImage(s.canvas, -s.canvas.width / 2, -s.canvas.height / 2);
+            ctx.restore();
+          } else {
+            ctx.drawImage(s.canvas, s.x - s.canvas.width / 2 + ox, s.y - s.canvas.height / 2 + oy);
+          }
         }
 
+        ctx.globalAlpha = 1;
         paintScrim(w, h);
-
-        if (done >= list.length) {
-          root.classList.add('is-ready');
-          return;
-        }
+        root.classList.add('is-ready');
         raf = window.requestAnimationFrame(frame);
       };
 
@@ -422,7 +443,7 @@
         return;
       }
       raf = window.requestAnimationFrame(function () {
-        animate(built.slots, built.committed, built.w, built.h);
+        runLoop(built.slots, built.committed, built.w, built.h);
       });
     }
 
@@ -459,9 +480,18 @@
         if (cancelled || slots.length === 0) return;
         window.cancelAnimationFrame(raf);
         var dim = size();
+        // Carry decoded images over to the new layout so the wall does not
+        // turn blank for a moment after a resize or phone rotation.
+        var keep = {};
+        slots.forEach(function (s) { if (s.img) keep[s.file] = s.img; });
         slots = layoutSlots(Math.min(files.length, tileBudget()), dim.w, dim.h);
+        slots.forEach(function (s) { if (keep[s.file]) s.img = keep[s.file]; });
         var built = prepare(slots, dim.w, dim.h);
-        if (built) drawCompleted(built.slots, built.committed, built.w, built.h);
+        if (!built) return;
+        if (reducedMotion()) drawCompleted(built.slots, built.committed, built.w, built.h);
+        else raf = window.requestAnimationFrame(function () {
+          runLoop(built.slots, built.committed, built.w, built.h);
+        });
       }, 220);
     };
     window.addEventListener('resize', onResize);
