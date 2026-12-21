@@ -14607,8 +14607,8 @@
             "image": "/images/sprouts_1782327303837_3127b017.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-14T02:21:50.665Z",
-            "demand": 4,
+            "last_updated": "2026-12-20T21:51:29.561Z",
+            "demand": 5,
             "value_min": "1",
             "value_max": null,
             "history": [
@@ -14621,6 +14621,12 @@
               {
                 "date": "2026-12-14",
                 "demand": 4,
+                "value_min": "1",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
                 "value_min": "1",
                 "value_max": null
               }
@@ -22998,13 +23004,13 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-19T19:15:07.969Z",
+      "last_updated": "2026-12-21T06:53:42.916Z",
       "stat_groups": {
         "Honey At Hive (Full Waxed)": {
           "{HB} 10 HaH": {
             "demand": 4,
-            "value_min": "56",
-            "value_max": "60",
+            "value_min": "50",
+            "value_max": "54",
             "history": [
               {
                 "date": "2026-03-21",
@@ -23059,13 +23065,19 @@
                 "demand": 4,
                 "value_min": "56",
                 "value_max": "60"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "50",
+                "value_max": "54"
               }
             ]
           },
           "{HB} 11 HaH": {
             "demand": 3,
-            "value_min": "115",
-            "value_max": "125",
+            "value_min": "100",
+            "value_max": "110",
             "history": [
               {
                 "date": "2026-03-21",
@@ -23132,11 +23144,17 @@
                 "demand": 3,
                 "value_min": "115",
                 "value_max": "125"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "100",
+                "value_max": "110"
               }
             ]
           },
           "{HB} 12 HaH": {
-            "demand": 5,
+            "demand": 4,
             "value_min": ">={Bee Cub}+{Noob Cub}",
             "value_max": null,
             "history": [
@@ -23199,11 +23217,17 @@
                 "demand": 5,
                 "value_min": ">={Bee Cub}+{Noob Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": ">={Bee Cub}+{Noob Cub}",
+                "value_max": null
               }
             ]
           },
           "{HB} 13 HaH": {
-            "demand": 5,
+            "demand": 4,
             "value_min": ">=3*{Bee Cub}",
             "value_max": null,
             "history": [
@@ -23254,6 +23278,12 @@
                 "demand": 5,
                 "value_min": ">=3*{Bee Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": ">=3*{Bee Cub}",
+                "value_max": null
               }
             ]
           },
@@ -23271,8 +23301,8 @@
             ]
           },
           "{HB} 6 HaH": {
-            "demand": 2,
-            "value_min": "2",
+            "demand": 3,
+            "value_min": "2.5",
             "value_max": "3",
             "history": [
               {
@@ -23298,13 +23328,19 @@
                 "demand": 2,
                 "value_min": "2",
                 "value_max": "3"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "2.5",
+                "value_max": "3"
               }
             ]
           },
           "{HB} 7 HaH": {
             "demand": 4,
-            "value_min": "9",
-            "value_max": "11",
+            "value_min": "8",
+            "value_max": "10",
             "history": [
               {
                 "date": "2026-04-02",
@@ -23341,13 +23377,19 @@
                 "demand": 4,
                 "value_min": "9",
                 "value_max": "11"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "8",
+                "value_max": "10"
               }
             ]
           },
           "{HB} 8 HaH": {
             "demand": 4,
-            "value_min": "19",
-            "value_max": "21",
+            "value_min": "16",
+            "value_max": "18",
             "history": [
               {
                 "date": "2026-04-09",
@@ -23378,13 +23420,19 @@
                 "demand": 4,
                 "value_min": "19",
                 "value_max": "21"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "16",
+                "value_max": "18"
               }
             ]
           },
           "{HB} 9 HaH": {
             "demand": 4,
-            "value_min": "28",
-            "value_max": "31",
+            "value_min": "25",
+            "value_max": "28",
             "history": [
               {
                 "date": "2026-03-21",
@@ -23439,6 +23487,12 @@
                 "demand": 4,
                 "value_min": "28",
                 "value_max": "31"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "25",
+                "value_max": "28"
               }
             ]
           }
@@ -24929,7 +24983,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-11-30T01:35:35.100Z",
+      "last_updated": "2026-12-20T21:46:22.155Z",
       "stat_groups": {
         "Honey At Hive (Full Waxed)": {
           "{HB} 2 HaH": {
@@ -25045,8 +25099,8 @@
           },
           "{HB} 5 HaH": {
             "demand": 4,
-            "value_min": "25",
-            "value_max": "28",
+            "value_min": "22",
+            "value_max": "25",
             "history": [
               {
                 "date": "2026-03-26",
@@ -25089,13 +25143,19 @@
                 "demand": 4,
                 "value_min": "25",
                 "value_max": "28"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "22",
+                "value_max": "25"
               }
             ]
           },
           "{HB} 6 HaH": {
             "demand": 4,
-            "value_min": "60",
-            "value_max": "64",
+            "value_min": "52",
+            "value_max": "56",
             "history": [
               {
                 "date": "2026-03-26",
@@ -25180,13 +25240,19 @@
                 "demand": 4,
                 "value_min": "60",
                 "value_max": "64"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "52",
+                "value_max": "56"
               }
             ]
           },
           "{HB} 7 HaH": {
             "demand": 4,
-            "value_min": "140",
-            "value_max": "150",
+            "value_min": "120",
+            "value_max": "130",
             "history": [
               {
                 "date": "2026-03-26",
@@ -25253,12 +25319,18 @@
                 "demand": 4,
                 "value_min": "140",
                 "value_max": "150"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "120",
+                "value_max": "130"
               }
             ]
           },
           "{HB} 8 HaH": {
             "demand": 4,
-            "value_min": ">=330",
+            "value_min": ">=290",
             "value_max": null,
             "history": [
               {
@@ -25337,6 +25409,12 @@
                 "date": "2026-11-30",
                 "demand": 4,
                 "value_min": ">=330",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": ">=290",
                 "value_max": null
               }
             ]
@@ -26166,7 +26244,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-08T04:00:03.252Z",
+      "last_updated": "2026-12-20T23:49:25.329Z",
       "stat_groups": {
         "Base Critical Power (Unwaxed)": {
           "{HB} 2 Ctp 4★ Pot": {
@@ -26391,8 +26469,8 @@
         "Critical Power (Full Waxed)": {
           "{HB} 3 Ctp": {
             "demand": 1,
-            "value_min": "4",
-            "value_max": "5",
+            "value_min": "3",
+            "value_max": "4",
             "history": [
               {
                 "date": "2026-04-04",
@@ -26417,13 +26495,19 @@
                 "demand": 1,
                 "value_min": "4",
                 "value_max": "5"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 1,
+                "value_min": "3",
+                "value_max": "4"
               }
             ]
           },
           "{HB} 4 Ctp": {
             "demand": 1,
-            "value_min": "9",
-            "value_max": "10",
+            "value_min": "6",
+            "value_max": "7",
             "history": [
               {
                 "date": "2026-04-04",
@@ -26454,13 +26538,19 @@
                 "demand": 1,
                 "value_min": "9",
                 "value_max": "10"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 1,
+                "value_min": "6",
+                "value_max": "7"
               }
             ]
           },
           "{HB} 5 Ctp": {
             "demand": 3,
-            "value_min": "18",
-            "value_max": "20",
+            "value_min": "12",
+            "value_max": "15",
             "history": [
               {
                 "date": "2026-03-09",
@@ -26497,13 +26587,19 @@
                 "demand": 3,
                 "value_min": "18",
                 "value_max": "20"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 3,
+                "value_min": "12",
+                "value_max": "15"
               }
             ]
           },
           "{HB} 6 Ctp": {
             "demand": 4,
-            "value_min": "50",
-            "value_max": "53",
+            "value_min": "34",
+            "value_max": "37",
             "history": [
               {
                 "date": "2026-03-09",
@@ -26540,13 +26636,19 @@
                 "demand": 4,
                 "value_min": "50",
                 "value_max": "53"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "34",
+                "value_max": "37"
               }
             ]
           },
           "{HB} 7 Ctp": {
             "demand": 5,
-            "value_min": "110",
-            "value_max": "115",
+            "value_min": "80",
+            "value_max": "85",
             "history": [
               {
                 "date": "2026-03-09",
@@ -26583,6 +26685,12 @@
                 "demand": 5,
                 "value_min": "110",
                 "value_max": "115"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": "80",
+                "value_max": "85"
               }
             ]
           }
@@ -26692,8 +26800,8 @@
           },
           "{HB} 2 Scp": {
             "demand": 3,
-            "value_min": "14",
-            "value_max": "15",
+            "value_min": "10",
+            "value_max": "12",
             "history": [
               {
                 "date": "2026-03-09",
@@ -26718,12 +26826,18 @@
                 "demand": 3,
                 "value_min": "14",
                 "value_max": "15"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 3,
+                "value_min": "10",
+                "value_max": "12"
               }
             ]
           },
           "{HB} 3 Scp": {
             "demand": 4,
-            "value_min": ">=70",
+            "value_min": ">=50",
             "value_max": null,
             "history": [
               {
@@ -26755,6 +26869,12 @@
                 "demand": 4,
                 "value_min": ">=70",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": ">=50",
+                "value_max": null
               }
             ]
           }
@@ -26762,8 +26882,8 @@
         "Super Crit Power + Critical Power (Full Waxed)": {
           "{HB} 1 Scp + {HB} 1 Ctp": {
             "demand": 2,
-            "value_min": "5",
-            "value_max": "6",
+            "value_min": "4",
+            "value_max": "5",
             "history": [
               {
                 "date": "2026-04-04",
@@ -26794,13 +26914,19 @@
                 "demand": 2,
                 "value_min": "5",
                 "value_max": "6"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 2,
+                "value_min": "4",
+                "value_max": "5"
               }
             ]
           },
           "{HB} 1 Scp + {HB} 2 Ctp": {
             "demand": 3,
-            "value_min": "10",
-            "value_max": "12",
+            "value_min": "7",
+            "value_max": "10",
             "history": [
               {
                 "date": "2026-04-04",
@@ -26831,13 +26957,19 @@
                 "demand": 3,
                 "value_min": "10",
                 "value_max": "12"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 3,
+                "value_min": "7",
+                "value_max": "10"
               }
             ]
           },
           "{HB} 1 Scp + {HB} 3 Ctp": {
             "demand": 3,
-            "value_min": "22",
-            "value_max": "25",
+            "value_min": "15",
+            "value_max": "18",
             "history": [
               {
                 "date": "2026-04-04",
@@ -26874,13 +27006,19 @@
                 "demand": 3,
                 "value_min": "22",
                 "value_max": "25"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 3,
+                "value_min": "15",
+                "value_max": "18"
               }
             ]
           },
           "{HB} 1 Scp + {HB} 4 Ctp": {
             "demand": 4,
-            "value_min": "56",
-            "value_max": "60",
+            "value_min": "36",
+            "value_max": "40",
             "history": [
               {
                 "date": "2026-04-04",
@@ -26917,13 +27055,19 @@
                 "demand": 4,
                 "value_min": "56",
                 "value_max": "60"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "36",
+                "value_max": "40"
               }
             ]
           },
           "{HB} 1 Scp + {HB} 5 Ctp": {
             "demand": 4,
-            "value_min": "118",
-            "value_max": "124",
+            "value_min": "80",
+            "value_max": "85",
             "history": [
               {
                 "date": "2026-03-09",
@@ -26972,26 +27116,38 @@
                 "demand": 4,
                 "value_min": "118",
                 "value_max": "124"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "80",
+                "value_max": "85"
               }
             ]
           },
           "{HB} 1 Scp + {HB} 6 Ctp": {
-            "demand": 4,
-            "value_min": "220",
-            "value_max": "230",
+            "demand": 5,
+            "value_min": "155",
+            "value_max": "165",
             "history": [
               {
                 "date": "2026-09-21",
                 "demand": 4,
                 "value_min": "220",
                 "value_max": "230"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": "155",
+                "value_max": "165"
               }
             ]
           },
           "{HB} 2 Scp + {HB} 1 Ctp": {
             "demand": 3,
-            "value_min": "22",
-            "value_max": "25",
+            "value_min": "16",
+            "value_max": "19",
             "history": [
               {
                 "date": "2026-03-09",
@@ -27040,13 +27196,19 @@
                 "demand": 3,
                 "value_min": "22",
                 "value_max": "25"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 3,
+                "value_min": "16",
+                "value_max": "19"
               }
             ]
           },
           "{HB} 2 Scp + {HB} 2 Ctp": {
             "demand": 4,
-            "value_min": "56",
-            "value_max": "60",
+            "value_min": "38",
+            "value_max": "42",
             "history": [
               {
                 "date": "2026-03-09",
@@ -27095,13 +27257,19 @@
                 "demand": 4,
                 "value_min": "56",
                 "value_max": "60"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "38",
+                "value_max": "42"
               }
             ]
           },
           "{HB} 2 Scp + {HB} 3 Ctp": {
             "demand": 4,
-            "value_min": "123",
-            "value_max": "127",
+            "value_min": "85",
+            "value_max": "90",
             "history": [
               {
                 "date": "2026-03-09",
@@ -27150,13 +27318,19 @@
                 "demand": 4,
                 "value_min": "123",
                 "value_max": "127"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 4,
+                "value_min": "85",
+                "value_max": "90"
               }
             ]
           },
           "{HB} 2 Scp + {HB} 4 Ctp": {
-            "demand": 4,
-            "value_min": "240",
-            "value_max": "250",
+            "demand": 5,
+            "value_min": "185",
+            "value_max": "195",
             "history": [
               {
                 "date": "2026-03-09",
@@ -27205,12 +27379,18 @@
                 "demand": 4,
                 "value_min": "240",
                 "value_max": "250"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": "185",
+                "value_max": "195"
               }
             ]
           },
           "{HB} 2 Scp + {HB} 5 Ctp": {
-            "demand": 4,
-            "value_min": ">=425",
+            "demand": 5,
+            "value_min": ">325",
             "value_max": null,
             "history": [
               {
@@ -27260,19 +27440,32 @@
                 "demand": 4,
                 "value_min": ">=425",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": ">325",
+                "value_max": null
               }
             ]
           },
           "{HB} 2 Scp + {HB} 6 Ctp": {
-            "demand": 4,
-            "value_min": ">=800",
+            "demand": 5,
+            "value_min": ">=500",
             "value_max": null,
-            "history": []
+            "history": [
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": ">=500",
+                "value_max": null
+              }
+            ]
           },
           "{HB} 3 Scp + {HB} 1 Ctp": {
-            "demand": 4,
-            "value_min": "135",
-            "value_max": "145",
+            "demand": 5,
+            "value_min": "95",
+            "value_max": "100",
             "history": [
               {
                 "date": "2026-03-09",
@@ -27327,13 +27520,19 @@
                 "demand": 4,
                 "value_min": "135",
                 "value_max": "145"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": "95",
+                "value_max": "100"
               }
             ]
           },
           "{HB} 3 Scp + {HB} 2 Ctp": {
-            "demand": 4,
-            "value_min": "240",
-            "value_max": "250",
+            "demand": 5,
+            "value_min": "185",
+            "value_max": "195",
             "history": [
               {
                 "date": "2026-03-09",
@@ -27376,12 +27575,18 @@
                 "demand": 4,
                 "value_min": "240",
                 "value_max": "250"
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": "185",
+                "value_max": "195"
               }
             ]
           },
           "{HB} 3 Scp + {HB} 3 Ctp": {
-            "demand": 4,
-            "value_min": ">=425",
+            "demand": 5,
+            "value_min": ">=320",
             "value_max": null,
             "history": [
               {
@@ -27431,12 +27636,18 @@
                 "demand": 4,
                 "value_min": ">=425",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": ">=320",
+                "value_max": null
               }
             ]
           },
           "{HB} 3 Scp + {HB} 4 Ctp": {
-            "demand": 4,
-            "value_min": ">=900",
+            "demand": 5,
+            "value_min": ">=600",
             "value_max": null,
             "history": [
               {
@@ -27486,12 +27697,18 @@
                 "demand": 4,
                 "value_min": ">=900",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": ">=600",
+                "value_max": null
               }
             ]
           },
           "{HB} 3 Scp + {HB} 5 Ctp": {
-            "demand": 4,
-            "value_min": ">=1500",
+            "demand": 5,
+            "value_min": ">=1000",
             "value_max": null,
             "history": [
               {
@@ -27535,6 +27752,12 @@
                 "demand": 4,
                 "value_min": ">=1500",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-20",
+                "demand": 5,
+                "value_min": ">=1000",
+                "value_max": null
               }
             ]
           }
@@ -27546,13 +27769,13 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-11-30T03:15:54.115Z",
+      "last_updated": "2026-12-21T06:55:26.205Z",
       "stat_groups": {
         "Blue Boost (Full Waxed)": {
           "{+Ability from wax} Blue boost": {
             "demand": 3,
-            "value_min": "40",
-            "value_max": "45",
+            "value_min": "32",
+            "value_max": "37",
             "history": [
               {
                 "date": "2026-03-10",
@@ -27607,6 +27830,12 @@
                 "demand": 3,
                 "value_min": "40",
                 "value_max": "45"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "32",
+                "value_max": "37"
               }
             ]
           }
@@ -27684,8 +27913,8 @@
         "Red Boost (Full Waxed)": {
           "{+Ability from wax} Red boost": {
             "demand": 3,
-            "value_min": "40",
-            "value_max": "45",
+            "value_min": "32",
+            "value_max": "37",
             "history": [
               {
                 "date": "2026-03-10",
@@ -27740,6 +27969,12 @@
                 "demand": 3,
                 "value_min": "40",
                 "value_max": "45"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "32",
+                "value_max": "37"
               }
             ]
           }
@@ -35809,8 +36044,8 @@
       "image": "/images/Poinsettia.png",
       "acronyms": null,
       "is_beesmas": true,
-      "note": "BGP and RP values are currently outdated.",
-      "last_updated": "2026-12-03T02:27:33.929Z",
+      "note": null,
+      "last_updated": "2026-12-21T07:02:15.185Z",
       "stat_groups": {
         "Potential (Unwaxed)": {
           "4★ Pot": {
@@ -35885,9 +36120,9 @@
         },
         "Red Pollen (Full Waxed)": {
           "{HB} 10 Rp": {
-            "demand": 4,
-            "value_min": "50",
-            "value_max": "54",
+            "demand": 3,
+            "value_min": "45",
+            "value_max": "49",
             "history": [
               {
                 "date": "2026-03-26",
@@ -35924,13 +36159,19 @@
                 "demand": 4,
                 "value_min": "50",
                 "value_max": "54"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "45",
+                "value_max": "49"
               }
             ]
           },
           "{HB} 11 Rp": {
-            "demand": 4,
-            "value_min": "75",
-            "value_max": "80",
+            "demand": 3,
+            "value_min": "65",
+            "value_max": "70",
             "history": [
               {
                 "date": "2026-03-26",
@@ -35955,13 +36196,19 @@
                 "demand": 4,
                 "value_min": "75",
                 "value_max": "80"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "65",
+                "value_max": "70"
               }
             ]
           },
           "{HB} 12 Rp": {
             "demand": 4,
-            "value_min": "105",
-            "value_max": "110",
+            "value_min": "95",
+            "value_max": "100",
             "history": [
               {
                 "date": "2026-03-26",
@@ -35992,13 +36239,19 @@
                 "demand": 4,
                 "value_min": "105",
                 "value_max": "110"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "95",
+                "value_max": "100"
               }
             ]
           },
           "{HB} 13 Rp": {
             "demand": 4,
-            "value_min": "140",
-            "value_max": "150",
+            "value_min": "125",
+            "value_max": "135",
             "history": [
               {
                 "date": "2026-03-26",
@@ -36017,13 +36270,19 @@
                 "demand": 4,
                 "value_min": "140",
                 "value_max": "150"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "125",
+                "value_max": "135"
               }
             ]
           },
           "{HB} 14 Rp": {
-            "demand": 5,
-            "value_min": "200",
-            "value_max": "210",
+            "demand": 4,
+            "value_min": "170",
+            "value_max": "180",
             "history": [
               {
                 "date": "2026-03-26",
@@ -36048,6 +36307,12 @@
                 "demand": 5,
                 "value_min": "200",
                 "value_max": "210"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "170",
+                "value_max": "180"
               }
             ]
           },
@@ -36249,7 +36514,7 @@
             ]
           },
           "{HB} 5 Rp": {
-            "demand": 3,
+            "demand": 1,
             "value_min": "2",
             "value_max": "3",
             "history": [
@@ -36262,6 +36527,12 @@
               {
                 "date": "2026-06-08",
                 "demand": 3,
+                "value_min": "2",
+                "value_max": "3"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 1,
                 "value_min": "2",
                 "value_max": "3"
               }
@@ -36300,8 +36571,8 @@
           },
           "{HB} 7 Rp": {
             "demand": 3,
-            "value_min": "8",
-            "value_max": "9",
+            "value_min": "7",
+            "value_max": "8",
             "history": [
               {
                 "date": "2026-03-26",
@@ -36332,13 +36603,19 @@
                 "demand": 3,
                 "value_min": "8",
                 "value_max": "9"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "7",
+                "value_max": "8"
               }
             ]
           },
           "{HB} 8 Rp": {
             "demand": 4,
-            "value_min": "16",
-            "value_max": "18",
+            "value_min": "14",
+            "value_max": "16",
             "history": [
               {
                 "date": "2026-03-26",
@@ -36369,13 +36646,19 @@
                 "demand": 4,
                 "value_min": "16",
                 "value_max": "18"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "14",
+                "value_max": "16"
               }
             ]
           },
           "{HB} 9 Rp": {
             "demand": 3,
-            "value_min": "32",
-            "value_max": "36",
+            "value_min": "28",
+            "value_max": "32",
             "history": [
               {
                 "date": "2026-03-26",
@@ -36412,6 +36695,12 @@
                 "demand": 3,
                 "value_min": "32",
                 "value_max": "36"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "28",
+                "value_max": "32"
               }
             ]
           }
@@ -41861,7 +42150,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-20T06:46:19.995Z",
+      "last_updated": "2026-12-20T23:35:08.514Z",
       "stat_groups": {
         "Bee Ability Pollen (Full Waxed)": {
           "{HB} 1 Bap": {
@@ -42298,7 +42587,7 @@
           },
           "{HB} 7 Bap": {
             "demand": 3,
-            "value_min": ">=3*{Bee Cub}",
+            "value_min": ">=2*{Bee Cub}+{Snow Cub}",
             "value_max": null,
             "history": [
               {
@@ -42370,14 +42659,14 @@
               {
                 "date": "2026-12-20",
                 "demand": 3,
-                "value_min": ">=3*{Bee Cub}",
+                "value_min": ">=2*{Bee Cub}+{Snow Cub}",
                 "value_max": null
               }
             ]
           },
           "{HB} 8 Bap": {
             "demand": 3,
-            "value_min": ">=6*{Bee Cub}",
+            "value_min": ">=5*{Bee Cub}+{Snow Cub}",
             "value_max": null,
             "history": [
               {
@@ -42455,7 +42744,7 @@
               {
                 "date": "2026-12-20",
                 "demand": 3,
-                "value_min": ">=6*{Bee Cub}",
+                "value_min": ">=5*{Bee Cub}+{Snow Cub}",
                 "value_max": null
               }
             ]
