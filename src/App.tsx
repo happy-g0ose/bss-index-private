@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
-import { Filter, SlidersHorizontal, AlertCircle, Search, GitCompare, Star } from 'lucide-react';
+import { Filter, SlidersHorizontal, AlertCircle, Search, GitCompare } from 'lucide-react';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
 import ItemCard from './components/ItemCard';
@@ -64,29 +64,6 @@ function BssApp({ items }: { items: BSSItem[] }) {
   const [isAuthorsModalOpen, setIsAuthorsModalOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [toast, setToast] = useState<{ show: boolean; message: string; side: 'A' | 'B' | null }>({ show: false, message: '', side: null });
-
-  // Watchlist: item ids the visitor starred. Stored locally, no account needed.
-  const [favorites, setFavorites] = useState<string[]>(() => {
-    try {
-      const raw = JSON.parse(localStorage.getItem('bss_favorites') || '[]');
-      return Array.isArray(raw) ? raw.filter((x): x is string => typeof x === 'string') : [];
-    } catch {
-      return [];
-    }
-  });
-  const [onlyFavorites, setOnlyFavorites] = useState(false);
-
-  const toggleFavorite = (id: string) => {
-    setFavorites((prev) => {
-      const next = prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id];
-      try {
-        localStorage.setItem('bss_favorites', JSON.stringify(next));
-      } catch {
-        /* private mode / quota — the session still works */
-      }
-      return next;
-    });
-  };
 
   const [lang, setLangState] = useState<Language>(() => {
     // The root is the English home page, always. Only the /ru/ mirror is
@@ -240,7 +217,7 @@ function BssApp({ items }: { items: BSSItem[] }) {
   // Any change to the visible set of items starts the batch again.
   useEffect(() => {
     setVisibleCount(24);
-  }, [searchQuery, selectedCategory, sortingOption, activeTab, onlyFavorites]);
+  }, [searchQuery, selectedCategory, sortingOption, activeTab]);
 
   const handleAddToSideA = (item: BSSItem) => {
     const updated = [...sideA, item];
@@ -293,10 +270,6 @@ function BssApp({ items }: { items: BSSItem[] }) {
 
       // Category filter
       if (selectedCategory !== 'Все' && item.category !== selectedCategory) {
-        return false;
-      }
-      // Watchlist filter
-      if (onlyFavorites && !favorites.includes(item.id)) {
         return false;
       }
       // Search filter
@@ -493,20 +466,6 @@ function BssApp({ items }: { items: BSSItem[] }) {
                 <span className="text-[10px] font-bold text-neutral-500 uppercase tracking-widest mr-2 flex items-center gap-1">
                   <Filter className="h-3.5 w-3.5 text-neutral-500" /> {t('catalog.filter.label', lang)}
                 </span>
-                <button
-                  onClick={() => setOnlyFavorites(v => !v)}
-                  aria-pressed={onlyFavorites}
-                  title={t('catalog.favorites', lang)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg border transition-all duration-200 cursor-pointer ${
-                    onlyFavorites
-                      ? 'bg-amber-500 border-amber-500 text-neutral-950 font-black shadow-md'
-                      : 'bg-neutral-900/40 border-white/5 text-neutral-400 hover:text-amber-300 hover:border-amber-500/30'
-                  }`}
-                >
-                  <Star className="h-3.5 w-3.5" fill={onlyFavorites ? 'currentColor' : 'none'} />
-                  {t('catalog.favorites', lang)}
-                  <span className={`font-mono text-[10px] ${onlyFavorites ? 'text-neutral-800' : 'text-neutral-500'}`}>{favorites.length}</span>
-                </button>
                 {categories.map(cat => {
                   // Same artwork as the category cards in the trade picker, so
                   // "Vouchers" is recognisable at a glance instead of a word.
@@ -556,8 +515,6 @@ function BssApp({ items }: { items: BSSItem[] }) {
                       lang={lang}
                       searchQuery={searchQuery}
                       showSparkline={showSparklines}
-                      isFavorite={favorites.includes(item.id)}
-                      onToggleFavorite={toggleFavorite}
                     />
                   ))
                 ) : (

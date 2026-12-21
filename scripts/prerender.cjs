@@ -172,24 +172,23 @@ function buildSeoFields(item, lang) {
 /**
  * Build JSON-LD structured data for an item page.
  *
- * NOTE on offers: prices on this site are trading values in in-game stars
- * (★), not a real currency. Schema.org / Google demand an ISO 4217 currency
- * code in offers.priceCurrency, and there is no legitimate code for stars —
- * "BSS" triggered a critical Search Console error for every item page. We
- * therefore do NOT emit offers at all: the value is published as an
- * additionalProperty instead, so the markup stays truthful and valid.
+ * NOTE on type: these are trading values in in-game stars (★), not money.
+ * A Product without offers/review/aggregateRating is a critical Search
+ * Console error, and offers would need an ISO 4217 currency that does not
+ * exist for stars ("BSS" was rejected). So the page is described as a plain
+ * Thing: name, description, image, category and the value as an
+ * additionalProperty — truthful markup with nothing Google can flag.
  */
 function buildJsonLd(item, url, seo) {
   const payload = {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'Thing',
     name: item.name,
     alternateName: item.englishName,
     description: seo.description,
     image: item.image ? [item.image] : undefined,
     category: seo.categoryEn,
     url,
-    brand: { '@type': 'Brand', name: 'Bee Swarm Simulator' },
   };
 
   const props = [
