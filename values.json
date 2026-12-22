@@ -20259,13 +20259,13 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-11-30T04:45:48.243Z",
+      "last_updated": "2026-12-22T02:27:55.519Z",
       "stat_groups": {
         "Blue Boost (Full Waxed)": {
           "{+Ability from wax} Blue Boost": {
             "demand": 4,
-            "value_min": "16",
-            "value_max": "18",
+            "value_min": "17",
+            "value_max": "19",
             "history": [
               {
                 "date": "2026-03-09",
@@ -20302,6 +20302,12 @@
                 "demand": 4,
                 "value_min": "16",
                 "value_max": "18"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "17",
+                "value_max": "19"
               }
             ]
           }
@@ -24843,7 +24849,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-19T19:04:53.695Z",
+      "last_updated": "2026-12-22T01:08:41.613Z",
       "stat_groups": {
         "Inferno (Full Waxed)": {
           "{+Ability from wax} Inferno": {
@@ -24886,9 +24892,9 @@
             "history": []
           },
           "3★ Pot": {
-            "demand": 1,
-            "value_min": "0.33",
-            "value_max": "1",
+            "demand": 2,
+            "value_min": "2",
+            "value_max": "3",
             "history": [
               {
                 "date": "2026-06-21",
@@ -24901,26 +24907,38 @@
                 "demand": 1,
                 "value_min": "0.33",
                 "value_max": "1"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 2,
+                "value_min": "2",
+                "value_max": "3"
               }
             ]
           },
           "4★ Pot": {
-            "demand": 1,
-            "value_min": "1.25",
-            "value_max": "1.5",
+            "demand": 3,
+            "value_min": "3.25",
+            "value_max": "3.5",
             "history": [
               {
                 "date": "2026-06-21",
                 "demand": 1,
                 "value_min": "1.25",
                 "value_max": "1.5"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "3.25",
+                "value_max": "3.5"
               }
             ]
           },
           "5★ Pot": {
-            "demand": 1,
-            "value_min": "1.75",
-            "value_max": "2",
+            "demand": 3,
+            "value_min": "3.25",
+            "value_max": "3.5",
             "history": [
               {
                 "date": "2026-06-21",
@@ -24933,6 +24951,12 @@
                 "demand": 1,
                 "value_min": "1.75",
                 "value_max": "2"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "3.25",
+                "value_max": "3.5"
               }
             ]
           }
@@ -28056,7 +28080,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-17T19:50:19.521Z",
+      "last_updated": "2026-12-22T02:35:33.757Z",
       "stat_groups": {
         "Ability Token Lifespan (Full Waxed)": {
           "{HB} 2 Atl": {
@@ -28143,9 +28167,9 @@
             ]
           },
           "{HB} 2 Bap": {
-            "demand": 5,
-            "value_min": "40",
-            "value_max": "45",
+            "demand": 4,
+            "value_min": "30",
+            "value_max": "35",
             "history": [
               {
                 "date": "2026-03-09",
@@ -28206,13 +28230,19 @@
                 "demand": 5,
                 "value_min": "40",
                 "value_max": "45"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "30",
+                "value_max": "35"
               }
             ]
           },
           "{HB} 3 Bap": {
             "demand": 5,
-            "value_min": "220",
-            "value_max": "230",
+            "value_min": "195",
+            "value_max": "205",
             "history": [
               {
                 "date": "2026-03-09",
@@ -28285,6 +28315,12 @@
                 "demand": 5,
                 "value_min": "220",
                 "value_max": "230"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": "195",
+                "value_max": "205"
               }
             ]
           }
@@ -28373,8 +28409,8 @@
           },
           "{HB} 2 Bap + 1 Atl": {
             "demand": 5,
-            "value_min": "80",
-            "value_max": "85",
+            "value_min": "70",
+            "value_max": "75",
             "history": [
               {
                 "date": "2026-03-09",
@@ -28447,13 +28483,19 @@
                 "demand": 5,
                 "value_min": "80",
                 "value_max": "85"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": "70",
+                "value_max": "75"
               }
             ]
           },
           "{HB} 2 Bap + 2 Atl": {
             "demand": 5,
-            "value_min": "170",
-            "value_max": "180",
+            "value_min": "160",
+            "value_max": "170",
             "history": [
               {
                 "date": "2026-03-09",
@@ -28496,6 +28538,12 @@
                 "demand": 5,
                 "value_min": "170",
                 "value_max": "180"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": "160",
+                "value_max": "170"
               }
             ]
           },
@@ -28773,7 +28821,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-19T19:07:22.114Z",
+      "last_updated": "2026-12-22T02:13:17.838Z",
       "stat_groups": {
         "Ability Token Lifespan (Full Waxed)": {
           "{HB} 3 Atl": {
@@ -29070,8 +29118,8 @@
           },
           "{+Ability from wax} Token Link + {HB} 4 Atl": {
             "demand": 5,
-            "value_min": "100",
-            "value_max": "110",
+            "value_min": "110",
+            "value_max": "120",
             "history": [
               {
                 "date": "2026-04-02",
@@ -29114,12 +29162,18 @@
                 "demand": 5,
                 "value_min": "100",
                 "value_max": "110"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": "110",
+                "value_max": "120"
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 5 Atl": {
             "demand": 5,
-            "value_min": ">={Bee Cub}",
+            "value_min": ">={Bee Cub}+{Gloomy Cub}",
             "value_max": null,
             "history": [
               {
@@ -29163,6 +29217,12 @@
                 "demand": 5,
                 "value_min": ">={Bee Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": ">={Bee Cub}+{Gloomy Cub}",
+                "value_max": null
               }
             ]
           }
@@ -29170,8 +29230,8 @@
         "Token Link + Bee Ability Pollen (Full Waxed)": {
           "{+Ability from wax} Token Link + {HB} 1 Atl + {HB} 1 Bap": {
             "demand": 4,
-            "value_min": "85",
-            "value_max": "90",
+            "value_min": "75",
+            "value_max": "80",
             "history": [
               {
                 "date": "2026-06-07",
@@ -29232,12 +29292,18 @@
                 "demand": 4,
                 "value_min": "85",
                 "value_max": "90"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "75",
+                "value_max": "80"
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 1 Atl + {HB} 2 Bap": {
             "demand": 5,
-            "value_min": ">=440",
+            "value_min": ">=400",
             "value_max": null,
             "history": [
               {
@@ -29275,26 +29341,19 @@
                 "demand": 5,
                 "value_min": ">=440",
                 "value_max": null
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Atl + {HB} 3 Bap": {
-            "demand": 5,
-            "value_min": "TBD",
-            "value_max": null,
-            "history": [
+              },
               {
-                "date": "2026-06-07",
+                "date": "2026-12-22",
                 "demand": 5,
-                "value_min": "TBD",
+                "value_min": ">=400",
                 "value_max": null
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 2 Atl + {HB} 1 Bap (Full Waxed)": {
             "demand": 4,
-            "value_min": "100",
-            "value_max": "105",
+            "value_min": "90",
+            "value_max": "95",
             "history": [
               {
                 "date": "2026-04-03",
@@ -29367,12 +29426,18 @@
                 "demand": 4,
                 "value_min": "100",
                 "value_max": "105"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "90",
+                "value_max": "95"
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 2 Atl + {HB} 2 Bap": {
             "demand": 5,
-            "value_min": ">=530",
+            "value_min": ">=480",
             "value_max": null,
             "history": [
               {
@@ -29410,13 +29475,19 @@
                 "demand": 5,
                 "value_min": ">=530",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": ">=480",
+                "value_max": null
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 3 Atl + {HB} 1 Bap (Full Waxed)": {
             "demand": 4,
-            "value_min": "120",
-            "value_max": "125",
+            "value_min": "110",
+            "value_max": "115",
             "history": [
               {
                 "date": "2026-04-03",
@@ -29489,12 +29560,18 @@
                 "demand": 4,
                 "value_min": "120",
                 "value_max": "125"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "110",
+                "value_max": "115"
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 3 Atl + {HB} 2 Bap": {
             "demand": 5,
-            "value_min": ">=660",
+            "value_min": ">=600",
             "value_max": null,
             "history": [
               {
@@ -29525,6 +29602,12 @@
                 "date": "2026-11-30",
                 "demand": 5,
                 "value_min": ">=660",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": ">=600",
                 "value_max": null
               }
             ]
@@ -29956,7 +30039,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-06T20:13:22.107Z",
+      "last_updated": "2026-12-22T06:40:35.374Z",
       "stat_groups": {
         "Pinetree Capacity + Pinetree Pollen (Unwaxed)": {
           "13 Ptc + 10 Pp 4★ Pot": {
@@ -30340,8 +30423,8 @@
           },
           "13 Ptc + 10 Pp + 1 Ar 5★ Pot": {
             "demand": 4,
-            "value_min": "2.5",
-            "value_max": "3",
+            "value_min": "3",
+            "value_max": "3.5",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30354,6 +30437,12 @@
                 "demand": 4,
                 "value_min": "2.5",
                 "value_max": "3"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "3",
+                "value_max": "3.5"
               }
             ]
           },
@@ -30372,8 +30461,8 @@
           },
           "13 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot": {
             "demand": 4,
-            "value_min": "2.5",
-            "value_max": "3",
+            "value_min": "3",
+            "value_max": "3.5",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30386,6 +30475,12 @@
                 "demand": 4,
                 "value_min": "2.5",
                 "value_max": "3"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "3",
+                "value_max": "3.5"
               }
             ]
           },
@@ -30409,9 +30504,9 @@
             ]
           },
           "14 Ptc + 10 Pp + 1 Ar 4★ Pot": {
-            "demand": 3,
-            "value_min": "25",
-            "value_max": "30",
+            "demand": 2,
+            "value_min": "16",
+            "value_max": "18",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30424,13 +30519,19 @@
                 "demand": 3,
                 "value_min": "25",
                 "value_max": "30"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 2,
+                "value_min": "16",
+                "value_max": "18"
               }
             ]
           },
           "14 Ptc + 10 Pp + 1 Ar 5★ Pot": {
             "demand": 3,
-            "value_min": "30",
-            "value_max": "33",
+            "value_min": "27",
+            "value_max": "30",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30455,6 +30556,12 @@
                 "demand": 3,
                 "value_min": "30",
                 "value_max": "33"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "27",
+                "value_max": "30"
               }
             ]
           },
@@ -30471,10 +30578,10 @@
               }
             ]
           },
-          "14 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot (Unwaxed)": {
-            "demand": 1,
-            "value_min": "8",
-            "value_max": "10",
+          "14 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot": {
+            "demand": 2,
+            "value_min": "12",
+            "value_max": "13",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30487,13 +30594,19 @@
                 "demand": 1,
                 "value_min": "8",
                 "value_max": "10"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 2,
+                "value_min": "12",
+                "value_max": "13"
               }
             ]
           },
-          "14 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot (Unwaxed)": {
+          "14 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot": {
             "demand": 3,
-            "value_min": "20",
-            "value_max": "22",
+            "value_min": "18",
+            "value_max": "20",
             "history": [
               {
                 "date": "2026-06-03",
@@ -30512,13 +30625,19 @@
                 "demand": 3,
                 "value_min": "20",
                 "value_max": "22"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "18",
+                "value_max": "20"
               }
             ]
           },
           "15 Ptc + 10 Pp + 1 Ar 3★ Pot": {
-            "demand": 3,
-            "value_min": "10",
-            "value_max": "14",
+            "demand": 1,
+            "value_min": "9",
+            "value_max": "10",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30531,13 +30650,19 @@
                 "demand": 3,
                 "value_min": "10",
                 "value_max": "14"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 1,
+                "value_min": "9",
+                "value_max": "10"
               }
             ]
           },
           "15 Ptc + 10 Pp + 1 Ar 4★ Pot": {
-            "demand": 4,
-            "value_min": "40",
-            "value_max": "50",
+            "demand": 2,
+            "value_min": "30",
+            "value_max": "34",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30556,13 +30681,19 @@
                 "demand": 4,
                 "value_min": "40",
                 "value_max": "50"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 2,
+                "value_min": "30",
+                "value_max": "34"
               }
             ]
           },
           "15 Ptc + 10 Pp + 1 Ar 5★ Pot": {
-            "demand": 2,
-            "value_min": "53",
-            "value_max": "58",
+            "demand": 3,
+            "value_min": "47",
+            "value_max": "52",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30593,12 +30724,18 @@
                 "demand": 2,
                 "value_min": "53",
                 "value_max": "58"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "47",
+                "value_max": "52"
               }
             ]
           },
-          "15 Ptc + ≤ 9 Pp + 1 Ar 3★ Pot (Unwaxed)": {
-            "demand": 3,
-            "value_min": "6",
+          "15 Ptc + ≤ 9 Pp + 1 Ar 3★ Pot": {
+            "demand": 1,
+            "value_min": "7",
             "value_max": "8",
             "history": [
               {
@@ -30612,13 +30749,19 @@
                 "demand": 3,
                 "value_min": "6",
                 "value_max": "8"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 1,
+                "value_min": "7",
+                "value_max": "8"
               }
             ]
           },
-          "15 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot (Unwaxed)": {
-            "demand": 4,
-            "value_min": "30",
-            "value_max": "35",
+          "15 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot": {
+            "demand": 2,
+            "value_min": "23",
+            "value_max": "25",
             "history": [
               {
                 "date": "2026-04-25",
@@ -30631,13 +30774,19 @@
                 "demand": 4,
                 "value_min": "30",
                 "value_max": "35"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 2,
+                "value_min": "23",
+                "value_max": "25"
               }
             ]
           },
           "15 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot": {
-            "demand": 2,
-            "value_min": "40",
-            "value_max": "44",
+            "demand": 3,
+            "value_min": "35",
+            "value_max": "40",
             "history": [
               {
                 "date": "2026-04-15",
@@ -30668,6 +30817,12 @@
                 "demand": 2,
                 "value_min": "40",
                 "value_max": "44"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "35",
+                "value_max": "40"
               }
             ]
           },
@@ -32870,7 +33025,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": "Shades above 1/6, 1/6/F, and their SCP equivalents may receive significant overpays due to Beemas approaching soon.",
-      "last_updated": "2026-12-14T16:55:56.979Z",
+      "last_updated": "2026-12-22T05:27:50.926Z",
       "stat_groups": {
         "Focus + Super Crit Chance (Full Waxed)": {
           "Focus": {
@@ -32934,21 +33089,27 @@
         "Potential (Unwaxed)": {
           "2★ Pot": {
             "demand": 3,
-            "value_min": "3",
-            "value_max": "3.5",
+            "value_min": "2",
+            "value_max": "3",
             "history": [
               {
                 "date": "2026-09-19",
                 "demand": 3,
                 "value_min": "3",
                 "value_max": "3.5"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "2",
+                "value_max": "3"
               }
             ]
           },
           "3★ Pot": {
             "demand": 4,
-            "value_min": "6",
-            "value_max": "6.5",
+            "value_min": "5",
+            "value_max": "6",
             "history": [
               {
                 "date": "2026-04-04",
@@ -32997,13 +33158,19 @@
                 "demand": 4,
                 "value_min": "6",
                 "value_max": "6.5"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "5",
+                "value_max": "6"
               }
             ]
           },
           "4★ Pot": {
             "demand": 4,
-            "value_min": "12",
-            "value_max": "13",
+            "value_min": "11",
+            "value_max": "12",
             "history": [
               {
                 "date": "2026-03-10",
@@ -33094,13 +33261,19 @@
                 "demand": 4,
                 "value_min": "12",
                 "value_max": "13"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "11",
+                "value_max": "12"
               }
             ]
           },
           "5★ Pot": {
             "demand": 5,
-            "value_min": "24",
-            "value_max": "27",
+            "value_min": "21",
+            "value_max": "24",
             "history": [
               {
                 "date": "2026-03-10",
@@ -33197,6 +33370,12 @@
                 "demand": 5,
                 "value_min": "24",
                 "value_max": "27"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 5,
+                "value_min": "21",
+                "value_max": "24"
               }
             ]
           },
@@ -39843,7 +40022,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-13T20:33:03.759Z",
+      "last_updated": "2026-12-21T23:51:22.350Z",
       "stat_groups": {
         "Blue Field Capacity (Full Waxed)": {
           "{HB} 5.6-5.9 Bfc": {
@@ -40700,9 +40879,9 @@
         },
         "Blue Field Capacity (Unwaxed)": {
           "{HB} 4 Bfc 4★ Pot": {
-            "demand": 1,
-            "value_min": "0.5",
-            "value_max": "1",
+            "demand": 4,
+            "value_min": "3",
+            "value_max": "4",
             "history": [
               {
                 "date": "2026-03-26",
@@ -40715,24 +40894,36 @@
                 "demand": 1,
                 "value_min": "0.5",
                 "value_max": "1"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "3",
+                "value_max": "4"
               }
             ]
           },
           "{HB} 4 Bfc 5★ Pot": {
-            "demand": 1,
-            "value_min": "1.5",
-            "value_max": "2",
+            "demand": 4,
+            "value_min": "3",
+            "value_max": "4",
             "history": [
               {
                 "date": "2026-06-06",
                 "demand": 1,
                 "value_min": "1.5",
                 "value_max": "2"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "3",
+                "value_max": "4"
               }
             ]
           },
           "{HB} 4.1-4.4 Bfc 4★ Pot": {
-            "demand": 2,
+            "demand": 4,
             "value_min": "3",
             "value_max": "4",
             "history": [
@@ -40747,12 +40938,18 @@
                 "demand": 2,
                 "value_min": "3",
                 "value_max": "4"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "3",
+                "value_max": "4"
               }
             ]
           },
           "{HB} 4.1-4.4 Bfc 5★ Pot": {
-            "demand": 2,
-            "value_min": "4",
+            "demand": 4,
+            "value_min": "5",
             "value_max": "6",
             "history": [
               {
@@ -40766,13 +40963,19 @@
                 "demand": 2,
                 "value_min": "4",
                 "value_max": "6"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "5",
+                "value_max": "6"
               }
             ]
           },
           "{HB} 4.5-4.6 Bfc 4★ Pot": {
-            "demand": 3,
-            "value_min": "6",
-            "value_max": "8",
+            "demand": 4,
+            "value_min": "4",
+            "value_max": "6",
             "history": [
               {
                 "date": "2026-03-26",
@@ -40791,13 +40994,19 @@
                 "demand": 3,
                 "value_min": "6",
                 "value_max": "8"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 4,
+                "value_min": "4",
+                "value_max": "6"
               }
             ]
           },
           "{HB} 4.5-4.6 Bfc 5★ Pot": {
             "demand": 3,
-            "value_min": "8",
-            "value_max": "10",
+            "value_min": "7",
+            "value_max": "9",
             "history": [
               {
                 "date": "2026-03-26",
@@ -40822,37 +41031,71 @@
                 "demand": 3,
                 "value_min": "8",
                 "value_max": "10"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "7",
+                "value_max": "9"
               }
             ]
           },
           "{HB} 4.7-4.8 Bfc 4★ Pot": {
             "demand": 3,
-            "value_min": "10",
-            "value_max": "12",
-            "history": []
+            "value_min": "6",
+            "value_max": "8",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "6",
+                "value_max": "8"
+              }
+            ]
           },
           "{HB} 4.7-4.8 Bfc 5★ Pot": {
-            "demand": 4,
-            "value_min": "12",
-            "value_max": "18",
-            "history": []
+            "demand": 3,
+            "value_min": "10",
+            "value_max": "12",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "demand": 3,
+                "value_min": "10",
+                "value_max": "12"
+              }
+            ]
           },
           "{HB} 4.9 Bfc 4★ Pot": {
-            "demand": 4,
-            "value_min": "17",
-            "value_max": "18",
-            "history": []
+            "demand": 2,
+            "value_min": "10",
+            "value_max": "11",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "demand": 2,
+                "value_min": "10",
+                "value_max": "11"
+              }
+            ]
           },
           "{HB} 4.9 Bfc 5★ Pot": {
-            "demand": 4,
-            "value_min": "26",
-            "value_max": "28",
-            "history": []
-          },
-          "{HB} 5 Bfc 4★ Pot": {
-            "demand": 4,
+            "demand": 2,
             "value_min": "15",
             "value_max": "17",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "demand": 2,
+                "value_min": "15",
+                "value_max": "17"
+              }
+            ]
+          },
+          "{HB} 5 Bfc 4★ Pot": {
+            "demand": 2,
+            "value_min": "13",
+            "value_max": "15",
             "history": [
               {
                 "date": "2026-06-06",
@@ -40865,13 +41108,19 @@
                 "demand": 4,
                 "value_min": "15",
                 "value_max": "17"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 2,
+                "value_min": "13",
+                "value_max": "15"
               }
             ]
           },
           "{HB} 5 Bfc 5★ Pot": {
-            "demand": 5,
-            "value_min": "55",
-            "value_max": "58",
+            "demand": 2,
+            "value_min": "25",
+            "value_max": "28",
             "history": [
               {
                 "date": "2026-03-26",
@@ -40890,6 +41139,12 @@
                 "demand": 5,
                 "value_min": "55",
                 "value_max": "58"
+              },
+              {
+                "date": "2026-12-21",
+                "demand": 2,
+                "value_min": "25",
+                "value_max": "28"
               }
             ]
           }
@@ -43408,7 +43663,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-11-30T02:44:46.927Z",
+      "last_updated": "2026-12-22T05:28:15.988Z",
       "stat_groups": {
         "Bee Movespeed + Super Crit Power (Full Waxed)": {
           "{HB} 1 Bms + {HB} 1 Scp": {
@@ -43675,8 +43930,8 @@
         "Melody (Full Waxed)": {
           "{+Ability from wax} Melody": {
             "demand": 2,
-            "value_min": "120",
-            "value_max": "130",
+            "value_min": "100",
+            "value_max": "110",
             "history": [
               {
                 "date": "2026-03-09",
@@ -43725,6 +43980,12 @@
                 "demand": 2,
                 "value_min": "120",
                 "value_max": "130"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 2,
+                "value_min": "100",
+                "value_max": "110"
               }
             ]
           }
@@ -43771,8 +44032,8 @@
         "Melody + Super Crit Power (Full Waxed)": {
           "{+Ability from wax} Melody + {HB} 1 Scp": {
             "demand": 3,
-            "value_min": "195",
-            "value_max": "200",
+            "value_min": "155",
+            "value_max": "160",
             "history": [
               {
                 "date": "2026-04-03",
@@ -43803,13 +44064,19 @@
                 "demand": 3,
                 "value_min": "195",
                 "value_max": "200"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 3,
+                "value_min": "155",
+                "value_max": "160"
               }
             ]
           },
           "{+Ability from wax} Melody + {HB} 2 Scp": {
             "demand": 4,
-            "value_min": "325",
-            "value_max": "340",
+            "value_min": "290",
+            "value_max": "300",
             "history": [
               {
                 "date": "2026-04-03",
@@ -43846,6 +44113,12 @@
                 "demand": 4,
                 "value_min": "325",
                 "value_max": "340"
+              },
+              {
+                "date": "2026-12-22",
+                "demand": 4,
+                "value_min": "290",
+                "value_max": "300"
               }
             ]
           },

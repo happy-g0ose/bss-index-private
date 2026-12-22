@@ -14764,7 +14764,8 @@
       12.0,
       14.5,
       15.0,
-      17.0
+      17.0,
+      18.0
     ],
     "historicalDates": [
       "2026-03-09",
@@ -14772,7 +14773,8 @@
       "2026-06-20",
       "2026-09-25",
       "2026-09-27",
-      "2026-10-11"
+      "2026-10-11",
+      "2026-12-22"
     ],
     "image": "https://bssmvalues.com/images/Beret.png",
     "beequipData": [
@@ -14781,9 +14783,9 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Blue Boost",
-            "valueLow": 16.0,
-            "valueHigh": 18.0,
-            "value": 17.0,
+            "valueLow": 17.0,
+            "valueHigh": 19.0,
+            "value": 18.0,
             "demand": "Высокий"
           }
         ]
@@ -14947,6 +14949,7 @@
       3,
       3,
       3,
+      4,
       4
     ]
   },
@@ -16108,24 +16111,24 @@
           },
           {
             "rollName": "3★ Pot",
-            "valueLow": 0.33,
-            "valueHigh": 1.0,
-            "value": 0.665,
+            "valueLow": 2.0,
+            "valueHigh": 3.0,
+            "value": 2.5,
             "demand": "Низкий"
           },
           {
             "rollName": "4★ Pot",
-            "valueLow": 1.25,
-            "valueHigh": 1.5,
-            "value": 1.375,
-            "demand": "Низкий"
+            "valueLow": 3.25,
+            "valueHigh": 3.5,
+            "value": 3.375,
+            "demand": "Средний"
           },
           {
             "rollName": "5★ Pot",
-            "valueLow": 1.75,
-            "valueHigh": 2.0,
-            "value": 1.875,
-            "demand": "Низкий"
+            "valueLow": 3.25,
+            "valueHigh": 3.5,
+            "value": 3.375,
+            "demand": "Средний"
           }
         ]
       }
@@ -17165,16 +17168,16 @@
           },
           {
             "rollName": "{HB} 2 Bap",
-            "valueLow": 40.0,
-            "valueHigh": 45.0,
-            "value": 42.5,
-            "demand": "Хайп"
+            "valueLow": 30.0,
+            "valueHigh": 35.0,
+            "value": 32.5,
+            "demand": "Высокий"
           },
           {
             "rollName": "{HB} 3 Bap",
-            "valueLow": 220.0,
-            "valueHigh": 230.0,
-            "value": 225.0,
+            "valueLow": 195.0,
+            "valueHigh": 205.0,
+            "value": 200.0,
             "demand": "Хайп"
           }
         ]
@@ -17205,16 +17208,16 @@
           },
           {
             "rollName": "{HB} 2 Bap + 1 Atl",
-            "valueLow": 80.0,
-            "valueHigh": 85.0,
-            "value": 82.5,
+            "valueLow": 70.0,
+            "valueHigh": 75.0,
+            "value": 72.5,
             "demand": "Хайп"
           },
           {
             "rollName": "{HB} 2 Bap + 2 Atl",
-            "valueLow": 170.0,
-            "valueHigh": 180.0,
-            "value": 175.0,
+            "valueLow": 160.0,
+            "valueHigh": 170.0,
+            "value": 165.0,
             "demand": "Хайп"
           },
           {
@@ -17291,9 +17294,9 @@
     "name": "Скрепка",
     "englishName": "Paperclip",
     "category": "Биквипы",
-    "value": 330.0,
-    "valueLow": 0.0,
-    "valueHigh": 660.0,
+    "value": 300.05,
+    "valueLow": 0.1,
+    "valueHigh": 600.0,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -17425,18 +17428,18 @@
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 4 Atl",
-            "valueLow": 100.0,
-            "valueHigh": 110.0,
-            "value": 105.0,
+            "valueLow": 110.0,
+            "valueHigh": 120.0,
+            "value": 115.0,
             "demand": "Хайп"
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 5 Atl",
-            "valueLow": 192.5,
-            "valueHigh": 192.5,
-            "value": 192.5,
+            "valueLow": 242.5,
+            "valueHigh": 242.5,
+            "value": 242.5,
             "demand": "Хайп",
-            "valueText": ">={Bee Cub}",
+            "valueText": ">={Bee Cub}+{Gloomy Cub}",
             "isFloor": true
           }
         ]
@@ -17446,59 +17449,50 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 1 Atl + {HB} 1 Bap",
-            "valueLow": 85.0,
-            "valueHigh": 90.0,
-            "value": 87.5,
+            "valueLow": 75.0,
+            "valueHigh": 80.0,
+            "value": 77.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 1 Atl + {HB} 2 Bap",
-            "valueLow": 440.0,
-            "valueHigh": 440.0,
-            "value": 440.0,
+            "valueLow": 400.0,
+            "valueHigh": 400.0,
+            "value": 400.0,
             "demand": "Хайп",
-            "valueText": ">=440",
+            "valueText": ">=400",
             "isFloor": true
           },
           {
-            "rollName": "{+Ability from wax} Token Link + {HB} 1 Atl + {HB} 3 Bap",
-            "valueLow": 0.0,
-            "valueHigh": 0.0,
-            "value": 0.0,
-            "demand": "Хайп",
-            "valueText": "TBD",
-            "isFloor": false
-          },
-          {
             "rollName": "{+Ability from wax} Token Link + {HB} 2 Atl + {HB} 1 Bap (Full Waxed)",
-            "valueLow": 100.0,
-            "valueHigh": 105.0,
-            "value": 102.5,
+            "valueLow": 90.0,
+            "valueHigh": 95.0,
+            "value": 92.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 2 Atl + {HB} 2 Bap",
-            "valueLow": 530.0,
-            "valueHigh": 530.0,
-            "value": 530.0,
+            "valueLow": 480.0,
+            "valueHigh": 480.0,
+            "value": 480.0,
             "demand": "Хайп",
-            "valueText": ">=530",
+            "valueText": ">=480",
             "isFloor": true
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 3 Atl + {HB} 1 Bap (Full Waxed)",
-            "valueLow": 120.0,
-            "valueHigh": 125.0,
-            "value": 122.5,
+            "valueLow": 110.0,
+            "valueHigh": 115.0,
+            "value": 112.5,
             "demand": "Высокий"
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 3 Atl + {HB} 2 Bap",
-            "valueLow": 660.0,
-            "valueHigh": 660.0,
-            "value": 660.0,
+            "valueLow": 600.0,
+            "valueHigh": 600.0,
+            "value": 600.0,
             "demand": "Хайп",
-            "valueText": ">=660",
+            "valueText": ">=600",
             "isFloor": true
           },
           {
@@ -17801,9 +17795,9 @@
           },
           {
             "rollName": "13 Ptc + 10 Pp + 1 Ar 5★ Pot",
-            "valueLow": 2.5,
-            "valueHigh": 3.0,
-            "value": 2.75,
+            "valueLow": 3.0,
+            "valueHigh": 3.5,
+            "value": 3.25,
             "demand": "Высокий"
           },
           {
@@ -17815,9 +17809,9 @@
           },
           {
             "rollName": "13 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot",
-            "valueLow": 2.5,
-            "valueHigh": 3.0,
-            "value": 2.75,
+            "valueLow": 3.0,
+            "valueHigh": 3.5,
+            "value": 3.25,
             "demand": "Высокий"
           },
           {
@@ -17829,16 +17823,16 @@
           },
           {
             "rollName": "14 Ptc + 10 Pp + 1 Ar 4★ Pot",
-            "valueLow": 25.0,
-            "valueHigh": 30.0,
-            "value": 27.5,
-            "demand": "Средний"
+            "valueLow": 16.0,
+            "valueHigh": 18.0,
+            "value": 17.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "14 Ptc + 10 Pp + 1 Ar 5★ Pot",
-            "valueLow": 30.0,
-            "valueHigh": 33.0,
-            "value": 31.5,
+            "valueLow": 27.0,
+            "valueHigh": 30.0,
+            "value": 28.5,
             "demand": "Средний"
           },
           {
@@ -17849,60 +17843,60 @@
             "demand": "Средний"
           },
           {
-            "rollName": "14 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot (Unwaxed)",
-            "valueLow": 8.0,
-            "valueHigh": 10.0,
-            "value": 9.0,
+            "rollName": "14 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot",
+            "valueLow": 12.0,
+            "valueHigh": 13.0,
+            "value": 12.5,
             "demand": "Низкий"
           },
           {
-            "rollName": "14 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot (Unwaxed)",
-            "valueLow": 20.0,
-            "valueHigh": 22.0,
-            "value": 21.0,
+            "rollName": "14 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot",
+            "valueLow": 18.0,
+            "valueHigh": 20.0,
+            "value": 19.0,
             "demand": "Средний"
           },
           {
             "rollName": "15 Ptc + 10 Pp + 1 Ar 3★ Pot",
-            "valueLow": 10.0,
-            "valueHigh": 14.0,
-            "value": 12.0,
-            "demand": "Средний"
+            "valueLow": 9.0,
+            "valueHigh": 10.0,
+            "value": 9.5,
+            "demand": "Низкий"
           },
           {
             "rollName": "15 Ptc + 10 Pp + 1 Ar 4★ Pot",
-            "valueLow": 40.0,
-            "valueHigh": 50.0,
-            "value": 45.0,
-            "demand": "Высокий"
+            "valueLow": 30.0,
+            "valueHigh": 34.0,
+            "value": 32.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "15 Ptc + 10 Pp + 1 Ar 5★ Pot",
-            "valueLow": 53.0,
-            "valueHigh": 58.0,
-            "value": 55.5,
-            "demand": "Низкий"
-          },
-          {
-            "rollName": "15 Ptc + ≤ 9 Pp + 1 Ar 3★ Pot (Unwaxed)",
-            "valueLow": 6.0,
-            "valueHigh": 8.0,
-            "value": 7.0,
+            "valueLow": 47.0,
+            "valueHigh": 52.0,
+            "value": 49.5,
             "demand": "Средний"
           },
           {
-            "rollName": "15 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot (Unwaxed)",
-            "valueLow": 30.0,
-            "valueHigh": 35.0,
-            "value": 32.5,
-            "demand": "Высокий"
+            "rollName": "15 Ptc + ≤ 9 Pp + 1 Ar 3★ Pot",
+            "valueLow": 7.0,
+            "valueHigh": 8.0,
+            "value": 7.5,
+            "demand": "Низкий"
+          },
+          {
+            "rollName": "15 Ptc + ≤ 9 Pp + 1 Ar 4★ Pot",
+            "valueLow": 23.0,
+            "valueHigh": 25.0,
+            "value": 24.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "15 Ptc + ≤ 9 Pp + 1 Ar 5★ Pot",
-            "valueLow": 40.0,
-            "valueHigh": 44.0,
-            "value": 42.0,
-            "demand": "Низкий"
+            "valueLow": 35.0,
+            "valueHigh": 40.0,
+            "value": 37.5,
+            "demand": "Средний"
           },
           {
             "rollName": "13 Ptc + 10 Pp + 1 Ar 3★ Pot",
@@ -18625,30 +18619,30 @@
         "rolls": [
           {
             "rollName": "2★ Pot",
-            "valueLow": 3.0,
-            "valueHigh": 3.5,
-            "value": 3.25,
+            "valueLow": 2.0,
+            "valueHigh": 3.0,
+            "value": 2.5,
             "demand": "Средний"
           },
           {
             "rollName": "3★ Pot",
-            "valueLow": 6.0,
-            "valueHigh": 6.5,
-            "value": 6.25,
+            "valueLow": 5.0,
+            "valueHigh": 6.0,
+            "value": 5.5,
             "demand": "Высокий"
           },
           {
             "rollName": "4★ Pot",
-            "valueLow": 12.0,
-            "valueHigh": 13.0,
-            "value": 12.5,
+            "valueLow": 11.0,
+            "valueHigh": 12.0,
+            "value": 11.5,
             "demand": "Высокий"
           },
           {
             "rollName": "5★ Pot",
-            "valueLow": 24.0,
-            "valueHigh": 27.0,
-            "value": 25.5,
+            "valueLow": 21.0,
+            "valueHigh": 24.0,
+            "value": 22.5,
             "demand": "Хайп"
           },
           {
@@ -19949,8 +19943,8 @@
     "name": "Снежная тиара",
     "englishName": "Snow Tiara",
     "category": "Биквипы",
-    "value": 135.25,
-    "valueLow": 0.5,
+    "value": 136.5,
+    "valueLow": 3.0,
     "valueHigh": 270.0,
     "demand": "Низкий",
     "stability": "Растет",
@@ -20104,87 +20098,87 @@
         "rolls": [
           {
             "rollName": "{HB} 4 Bfc 4★ Pot",
-            "valueLow": 0.5,
-            "valueHigh": 1.0,
-            "value": 0.75,
-            "demand": "Низкий"
+            "valueLow": 3.0,
+            "valueHigh": 4.0,
+            "value": 3.5,
+            "demand": "Высокий"
           },
           {
             "rollName": "{HB} 4 Bfc 5★ Pot",
-            "valueLow": 1.5,
-            "valueHigh": 2.0,
-            "value": 1.75,
-            "demand": "Низкий"
+            "valueLow": 3.0,
+            "valueHigh": 4.0,
+            "value": 3.5,
+            "demand": "Высокий"
           },
           {
             "rollName": "{HB} 4.1-4.4 Bfc 4★ Pot",
             "valueLow": 3.0,
             "valueHigh": 4.0,
             "value": 3.5,
-            "demand": "Низкий"
+            "demand": "Высокий"
           },
           {
             "rollName": "{HB} 4.1-4.4 Bfc 5★ Pot",
-            "valueLow": 4.0,
+            "valueLow": 5.0,
             "valueHigh": 6.0,
-            "value": 5.0,
-            "demand": "Низкий"
+            "value": 5.5,
+            "demand": "Высокий"
           },
           {
             "rollName": "{HB} 4.5-4.6 Bfc 4★ Pot",
+            "valueLow": 4.0,
+            "valueHigh": 6.0,
+            "value": 5.0,
+            "demand": "Высокий"
+          },
+          {
+            "rollName": "{HB} 4.5-4.6 Bfc 5★ Pot",
+            "valueLow": 7.0,
+            "valueHigh": 9.0,
+            "value": 8.0,
+            "demand": "Средний"
+          },
+          {
+            "rollName": "{HB} 4.7-4.8 Bfc 4★ Pot",
             "valueLow": 6.0,
             "valueHigh": 8.0,
             "value": 7.0,
             "demand": "Средний"
           },
           {
-            "rollName": "{HB} 4.5-4.6 Bfc 5★ Pot",
-            "valueLow": 8.0,
-            "valueHigh": 10.0,
-            "value": 9.0,
-            "demand": "Средний"
-          },
-          {
-            "rollName": "{HB} 4.7-4.8 Bfc 4★ Pot",
+            "rollName": "{HB} 4.7-4.8 Bfc 5★ Pot",
             "valueLow": 10.0,
             "valueHigh": 12.0,
             "value": 11.0,
             "demand": "Средний"
           },
           {
-            "rollName": "{HB} 4.7-4.8 Bfc 5★ Pot",
-            "valueLow": 12.0,
-            "valueHigh": 18.0,
-            "value": 15.0,
-            "demand": "Высокий"
-          },
-          {
             "rollName": "{HB} 4.9 Bfc 4★ Pot",
-            "valueLow": 17.0,
-            "valueHigh": 18.0,
-            "value": 17.5,
-            "demand": "Высокий"
+            "valueLow": 10.0,
+            "valueHigh": 11.0,
+            "value": 10.5,
+            "demand": "Низкий"
           },
           {
             "rollName": "{HB} 4.9 Bfc 5★ Pot",
-            "valueLow": 26.0,
-            "valueHigh": 28.0,
-            "value": 27.0,
-            "demand": "Высокий"
-          },
-          {
-            "rollName": "{HB} 5 Bfc 4★ Pot",
             "valueLow": 15.0,
             "valueHigh": 17.0,
             "value": 16.0,
-            "demand": "Высокий"
+            "demand": "Низкий"
+          },
+          {
+            "rollName": "{HB} 5 Bfc 4★ Pot",
+            "valueLow": 13.0,
+            "valueHigh": 15.0,
+            "value": 14.0,
+            "demand": "Низкий"
           },
           {
             "rollName": "{HB} 5 Bfc 5★ Pot",
-            "valueLow": 55.0,
-            "valueHigh": 58.0,
-            "value": 56.5,
-            "demand": "Хайп"
+            "valueLow": 25.0,
+            "valueHigh": 28.0,
+            "value": 26.5,
+            "demand": "Низкий"
           }
         ]
       }
@@ -21084,9 +21078,9 @@
     "name": "Свисток",
     "englishName": "Whistle",
     "category": "Биквипы",
-    "value": 170.0,
+    "value": 150.0,
     "valueLow": 0.0,
-    "valueHigh": 340.0,
+    "valueHigh": 300.0,
     "demand": "Низкий",
     "stability": "Растет",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -21174,9 +21168,9 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Melody",
-            "valueLow": 120.0,
-            "valueHigh": 130.0,
-            "value": 125.0,
+            "valueLow": 100.0,
+            "valueHigh": 110.0,
+            "value": 105.0,
             "demand": "Низкий"
           }
         ]
@@ -21200,16 +21194,16 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Melody + {HB} 1 Scp",
-            "valueLow": 195.0,
-            "valueHigh": 200.0,
-            "value": 197.5,
+            "valueLow": 155.0,
+            "valueHigh": 160.0,
+            "value": 157.5,
             "demand": "Средний"
           },
           {
             "rollName": "{+Ability from wax} Melody + {HB} 2 Scp",
-            "valueLow": 325.0,
-            "valueHigh": 340.0,
-            "value": 332.5,
+            "valueLow": 290.0,
+            "valueHigh": 300.0,
+            "value": 295.0,
             "demand": "Высокий"
           },
           {
