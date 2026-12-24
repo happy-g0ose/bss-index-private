@@ -2000,8 +2000,8 @@
             "image": "/images/Peppermint_Robo_Cub.webp",
             "acronyms": "PPM",
             "note": null,
-            "last_updated": "2026-12-18T17:24:58.484Z",
-            "demand": 4,
+            "last_updated": "2026-12-24T00:46:45.478Z",
+            "demand": 5,
             "value_min": "90",
             "value_max": "100",
             "history": [
@@ -2296,6 +2296,12 @@
               {
                 "date": "2026-12-18",
                 "demand": 4,
+                "value_min": "90",
+                "value_max": "100"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
                 "value_min": "90",
                 "value_max": "100"
               }
@@ -2759,8 +2765,8 @@
             "image": "/images/Snow_Cub.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T17:25:09.381Z",
-            "demand": 4,
+            "last_updated": "2026-12-24T00:46:35.193Z",
+            "demand": 5,
             "value_min": "100",
             "value_max": "110",
             "history": [
@@ -3079,6 +3085,12 @@
               {
                 "date": "2026-12-18",
                 "demand": 4,
+                "value_min": "100",
+                "value_max": "110"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
                 "value_min": "100",
                 "value_max": "110"
               }
@@ -5492,8 +5504,8 @@
             "image": "/images/Offline_Voucher.webp",
             "acronyms": "OFV",
             "note": "OFV may be released during Beesmas via the shop or other methods. Consider this risk before investing.",
-            "last_updated": "2026-12-18T18:34:28.911Z",
-            "demand": 4,
+            "last_updated": "2026-12-24T00:53:42.130Z",
+            "demand": 3,
             "value_min": "22",
             "value_max": "25",
             "history": [
@@ -5868,6 +5880,12 @@
                 "demand": 4,
                 "value_min": "22",
                 "value_max": "25"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "22",
+                "value_max": "25"
               }
             ]
           },
@@ -5875,10 +5893,10 @@
             "image": "/images/Ticket_Voucher.webp",
             "acronyms": "TV",
             "note": null,
-            "last_updated": "2026-12-18T18:34:38.358Z",
+            "last_updated": "2026-12-24T00:46:04.677Z",
             "demand": 5,
-            "value_min": "0.8",
-            "value_max": "0.9",
+            "value_min": "0.7",
+            "value_max": "0.8",
             "history": [
               {
                 "date": "2025-12-27",
@@ -6053,6 +6071,12 @@
                 "demand": 5,
                 "value_min": "0.8",
                 "value_max": "0.9"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": "0.7",
+                "value_max": "0.8"
               }
             ]
           }
@@ -8229,10 +8253,10 @@
             "image": "/images/Hivesticker_walking_stick_nymph.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-11T22:03:04.718Z",
-            "demand": 3,
-            "value_min": "0.25",
-            "value_max": "0.33",
+            "last_updated": "2026-12-24T00:45:47.019Z",
+            "demand": 4,
+            "value_min": "0.5",
+            "value_max": "0.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -8305,6 +8329,12 @@
                 "demand": 3,
                 "value_min": "0.25",
                 "value_max": "0.33"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "0.5",
+                "value_max": "0.75"
               }
             ]
           }
@@ -8881,10 +8911,10 @@
             "image": "/images/Hivesticker_nessie.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T18:43:07.085Z",
+            "last_updated": "2026-12-23T22:14:16.619Z",
             "demand": 2,
-            "value_min": "32",
-            "value_max": "37",
+            "value_min": "28",
+            "value_max": "32",
             "history": [
               {
                 "date": "2025-05-29",
@@ -9041,6 +9071,12 @@
                 "demand": 2,
                 "value_min": "32",
                 "value_max": "37"
+              },
+              {
+                "date": "2026-12-23",
+                "demand": 2,
+                "value_min": "28",
+                "value_max": "32"
               }
             ]
           },
@@ -9530,10 +9566,10 @@
             "image": "/images/Hivesticker_left_gold_swirl_fleuron.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T18:35:18.192Z",
+            "last_updated": "2026-12-23T22:11:52.257Z",
             "demand": 3,
             "value_min": "1",
-            "value_max": "1.25",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2025-05-31",
@@ -9594,6 +9630,12 @@
                 "demand": 3,
                 "value_min": "1",
                 "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-23",
+                "demand": 3,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           },
@@ -9601,10 +9643,10 @@
             "image": "/images/Hivesticker_left_mythic_gem_fleuron.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T18:35:25.964Z",
+            "last_updated": "2026-12-23T22:11:43.632Z",
             "demand": 3,
             "value_min": "1",
-            "value_max": "1.25",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2025-05-31",
@@ -9671,6 +9713,12 @@
                 "demand": 3,
                 "value_min": "1",
                 "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-23",
+                "demand": 3,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           },
@@ -9678,10 +9726,10 @@
             "image": "/images/Hivesticker_left_shining_diamond_fleuron.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T18:35:44.008Z",
+            "last_updated": "2026-12-23T22:11:59.497Z",
             "demand": 3,
             "value_min": "1",
-            "value_max": "1.25",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2026-02-21",
@@ -9742,6 +9790,12 @@
                 "demand": 3,
                 "value_min": "1",
                 "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-23",
+                "demand": 3,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           },
@@ -9914,10 +9968,10 @@
             "image": "/images/Hivesticker_right_gold_swirl_fleuron.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T18:35:02.510Z",
+            "last_updated": "2026-12-23T22:12:12.529Z",
             "demand": 3,
             "value_min": "1",
-            "value_max": "1.25",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2025-05-31",
@@ -9978,6 +10032,12 @@
                 "demand": 3,
                 "value_min": "1",
                 "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-23",
+                "demand": 3,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           },
@@ -10062,10 +10122,10 @@
             "image": "/images/Hivesticker_right_shining_diamond_fleuron.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T18:36:31.607Z",
+            "last_updated": "2026-12-23T22:12:21.333Z",
             "demand": 3,
             "value_min": "1",
-            "value_max": "1.25",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2026-02-21",
@@ -10126,6 +10186,12 @@
                 "demand": 3,
                 "value_min": "1",
                 "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-23",
+                "demand": 3,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           },
@@ -12461,10 +12527,10 @@
             "image": "/images/Hivesticker_bamboo_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:58:32.994Z",
+            "last_updated": "2026-12-24T01:41:40.767Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.5",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2025-08-01",
@@ -12555,6 +12621,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.5",
+                "value_max": "0.66"
               }
             ]
           },
@@ -12562,10 +12634,10 @@
             "image": "/images/Hivesticker_blue_flower_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:58:44.807Z",
+            "last_updated": "2026-12-24T01:41:47.421Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.5",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -12644,6 +12716,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.5",
+                "value_max": "0.66"
               }
             ]
           },
@@ -12651,10 +12729,10 @@
             "image": "/images/Hivesticker_cactus_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:58:52.880Z",
+            "last_updated": "2026-12-24T01:42:45.491Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -12733,6 +12811,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -12740,10 +12824,10 @@
             "image": "/images/Hivesticker_clover_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:00.807Z",
+            "last_updated": "2026-12-24T01:43:41.421Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -12822,6 +12906,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -12829,10 +12919,10 @@
             "image": "/images/Hivesticker_coconut_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:06.437Z",
+            "last_updated": "2026-12-24T01:43:48.302Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -12911,6 +13001,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -12918,10 +13014,10 @@
             "image": "/images/Hivesticker_dandelion_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:13.146Z",
+            "last_updated": "2026-12-24T01:43:53.995Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13000,6 +13096,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -13072,10 +13174,10 @@
             "image": "/images/Hivesticker_mountain_top_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:18.488Z",
+            "last_updated": "2026-12-24T01:43:22.271Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13154,6 +13256,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -13161,10 +13269,10 @@
             "image": "/images/Hivesticker_mushroom_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:25.136Z",
+            "last_updated": "2026-12-24T01:43:14.165Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13243,6 +13351,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -13250,10 +13364,10 @@
             "image": "/images/Hivesticker_pepper_patch_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T17:29:15.331Z",
+            "last_updated": "2026-12-24T01:41:01.017Z",
             "demand": 4,
-            "value_min": "2.5",
-            "value_max": "3",
+            "value_min": "3",
+            "value_max": "3.5",
             "history": [
               {
                 "date": "2025-06-19",
@@ -13356,6 +13470,12 @@
                 "demand": 4,
                 "value_min": "2.5",
                 "value_max": "3"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "3",
+                "value_max": "3.5"
               }
             ]
           },
@@ -13363,10 +13483,10 @@
             "image": "/images/Hivesticker_pine_tree_forest_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T17:29:10.961Z",
+            "last_updated": "2026-12-24T01:41:12.217Z",
             "demand": 4,
-            "value_min": "2.5",
-            "value_max": "3",
+            "value_min": "3",
+            "value_max": "3.5",
             "history": [
               {
                 "date": "2025-06-19",
@@ -13457,6 +13577,12 @@
                 "demand": 4,
                 "value_min": "2.5",
                 "value_max": "3"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "3",
+                "value_max": "3.5"
               }
             ]
           },
@@ -13464,10 +13590,10 @@
             "image": "/images/Hivesticker_pineapple_patch_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:31.402Z",
+            "last_updated": "2026-12-24T01:43:04.517Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13546,6 +13672,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -13553,10 +13685,10 @@
             "image": "/images/Hivesticker_pumpkin_patch_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:40.951Z",
+            "last_updated": "2026-12-24T01:41:55.272Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13635,6 +13767,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -13642,10 +13780,10 @@
             "image": "/images/Hivesticker_rose_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T22:00:13.679Z",
+            "last_updated": "2026-12-24T01:41:24.284Z",
             "demand": 3,
-            "value_min": "0.5",
-            "value_max": "0.75",
+            "value_min": "0.75",
+            "value_max": "1",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13712,6 +13850,12 @@
                 "demand": 3,
                 "value_min": "0.5",
                 "value_max": "0.75"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.75",
+                "value_max": "1"
               }
             ]
           },
@@ -13719,10 +13863,10 @@
             "image": "/images/Hivesticker_spider_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T22:00:23.956Z",
+            "last_updated": "2026-12-24T01:41:30.182Z",
             "demand": 3,
-            "value_min": "0.50",
-            "value_max": "0.75",
+            "value_min": "0.75",
+            "value_max": "1",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13789,6 +13933,12 @@
                 "demand": 3,
                 "value_min": "0.50",
                 "value_max": "0.75"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.75",
+                "value_max": "1"
               }
             ]
           },
@@ -13796,10 +13946,10 @@
             "image": "/images/Hivesticker_strawberry_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:48.632Z",
+            "last_updated": "2026-12-24T01:42:57.850Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2025-08-28",
@@ -13884,6 +14034,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -13891,10 +14047,10 @@
             "image": "/images/Hivesticker_stump_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T21:59:55.169Z",
+            "last_updated": "2026-12-24T01:42:05.054Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -13979,6 +14135,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           },
@@ -13986,10 +14148,10 @@
             "image": "/images/Hivesticker_sunflower_field_stamp.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-10-01T22:00:02.574Z",
+            "last_updated": "2026-12-24T01:44:03.851Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.50",
+            "value_min": "0.50",
+            "value_max": "0.66",
             "history": [
               {
                 "date": "2026-02-21",
@@ -14062,6 +14224,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.50"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "0.50",
+                "value_max": "0.66"
               }
             ]
           }
@@ -14504,15 +14672,21 @@
             "image": "/images/debug_wax_1782327279486_6b3d63ba.webp",
             "acronyms": "Debug",
             "note": "Debug Wax is currently overvalued because of its limited number of copies until BBM.",
-            "last_updated": "2026-12-03T02:24:09.658Z",
+            "last_updated": "2026-12-24T01:46:12.899Z",
             "demand": 5,
-            "value_min": ">={Bee Cub}+{Noob Cub}",
+            "value_min": ">={Bee Cub}",
             "value_max": null,
             "history": [
               {
                 "date": "2026-12-03",
                 "demand": 5,
                 "value_min": ">={Bee Cub}+{Noob Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": ">={Bee Cub}",
                 "value_max": null
               }
             ]
@@ -14699,11 +14873,18 @@
             "image": "/images/smoking_pop_planter_of_plenty_1797978919398_93e810a4.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-22T22:35:19.782Z",
+            "last_updated": "2026-12-23T22:12:43.726Z",
             "demand": 2,
-            "value_min": "0.75",
-            "value_max": "1",
-            "history": []
+            "value_min": "1",
+            "value_max": null,
+            "history": [
+              {
+                "date": "2026-12-23",
+                "demand": 2,
+                "value_min": "1",
+                "value_max": null
+              }
+            ]
           }
         }
       },
@@ -16060,10 +16241,10 @@
             "image": "/images/Hivesticker_palm_tree.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
+            "last_updated": "2026-12-24T00:54:24.032Z",
             "demand": 1,
-            "value_min": "0.2",
-            "value_max": "0.25",
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -16088,6 +16269,12 @@
                 "demand": 1,
                 "value_min": "0.2",
                 "value_max": "0.25"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 1,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
@@ -16447,10 +16634,10 @@
             "image": "/images/Hivesticker_shining_halo.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
+            "last_updated": "2026-12-24T00:54:13.842Z",
             "demand": 1,
-            "value_min": "0.15",
-            "value_max": "0.2",
+            "value_min": "0.2",
+            "value_max": "0.25",
             "history": [
               {
                 "date": "2026-02-21",
@@ -16469,6 +16656,12 @@
                 "demand": 1,
                 "value_min": "0.15",
                 "value_max": "0.2"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 1,
+                "value_min": "0.2",
+                "value_max": "0.25"
               }
             ]
           },
@@ -17827,7 +18020,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": "High {HB} capacity may increase the value of sunhats. Current values do not factor this in.",
-      "last_updated": "2026-12-19T19:11:00.200Z",
+      "last_updated": "2026-12-23T21:58:51.689Z",
       "stat_groups": {
         "White Field Capacity (Full Waxed)": {
           "10 Wfc": {
@@ -17926,7 +18119,7 @@
           },
           "14 Wfc": {
             "demand": 4,
-            "value_min": ">=75",
+            "value_min": ">=65",
             "value_max": null,
             "history": [
               {
@@ -17957,6 +18150,12 @@
                 "date": "2026-11-30",
                 "demand": 4,
                 "value_min": ">=75",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-23",
+                "demand": 4,
+                "value_min": ">=65",
                 "value_max": null
               }
             ]
@@ -18438,7 +18637,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-11-15T22:47:12.359Z",
+      "last_updated": "2026-12-24T00:44:37.012Z",
       "stat_groups": {
         "Potential (Unwaxed)": {
           "3★ Pot": {
@@ -18932,8 +19131,8 @@
         "Token Link + {HB} Bee Ability Pollen + {HB} Bubble Pollen (Full Waxed)": {
           "{+Ability from wax} Token Link + {HB} 1 Bap + {HB} 1 Bp": {
             "demand": 5,
-            "value_min": "75",
-            "value_max": "80",
+            "value_min": "50",
+            "value_max": "55",
             "history": [
               {
                 "date": "2026-06-05",
@@ -18946,12 +19145,18 @@
                 "demand": 5,
                 "value_min": "75",
                 "value_max": "80"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": "50",
+                "value_max": "55"
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 1 Bap + {HB} 2 Bp": {
             "demand": 5,
-            "value_min": ">=225",
+            "value_min": ">=165",
             "value_max": null,
             "history": [
               {
@@ -18971,12 +19176,18 @@
                 "demand": 5,
                 "value_min": ">=225",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": ">=165",
+                "value_max": null
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 2 Bap + {HB} 1 Bp": {
             "demand": 5,
-            "value_min": ">=400",
+            "value_min": ">=300",
             "value_max": null,
             "history": [
               {
@@ -18996,12 +19207,18 @@
                 "demand": 5,
                 "value_min": ">=400",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": ">=300",
+                "value_max": null
               }
             ]
           },
           "{+Ability from wax} Token Link + {HB} 2 Bap + {HB} 2 Bp": {
             "demand": 5,
-            "value_min": ">=825",
+            "value_min": ">=650",
             "value_max": null,
             "history": [
               {
@@ -19026,6 +19243,12 @@
                 "date": "2026-11-15",
                 "demand": 5,
                 "value_min": ">=825",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": ">=650",
                 "value_max": null
               }
             ]
@@ -25531,13 +25754,13 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-11T00:14:59.965Z",
+      "last_updated": "2026-12-24T00:40:05.180Z",
       "stat_groups": {
         "Honey At Hive (Full Waxed)": {
           "{HB} 1 HaH": {
             "demand": 3,
-            "value_min": "9",
-            "value_max": "9.5",
+            "value_min": "8",
+            "value_max": "8.5",
             "history": [
               {
                 "date": "2026-06-16",
@@ -25562,6 +25785,12 @@
                 "demand": 3,
                 "value_min": "9",
                 "value_max": "9.5"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 3,
+                "value_min": "8",
+                "value_max": "8.5"
               }
             ]
           },
@@ -25604,8 +25833,8 @@
           },
           "{HB} 3 HaH": {
             "demand": 2,
-            "value_min": "115",
-            "value_max": "125",
+            "value_min": "100",
+            "value_max": "110",
             "history": [
               {
                 "date": "2026-03-09",
@@ -25636,6 +25865,12 @@
                 "demand": 2,
                 "value_min": "115",
                 "value_max": "125"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 2,
+                "value_min": "100",
+                "value_max": "110"
               }
             ]
           },
@@ -28096,7 +28331,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-22T02:35:33.757Z",
+      "last_updated": "2026-12-24T00:41:31.917Z",
       "stat_groups": {
         "Ability Token Lifespan (Full Waxed)": {
           "{HB} 2 Atl": {
@@ -28400,8 +28635,8 @@
           },
           "{HB} 1 Bap + 3 Atl": {
             "demand": 4,
-            "value_min": "55",
-            "value_max": "60",
+            "value_min": "50",
+            "value_max": "55",
             "history": [
               {
                 "date": "2026-03-09",
@@ -28420,6 +28655,12 @@
                 "demand": 4,
                 "value_min": "55",
                 "value_max": "60"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "50",
+                "value_max": "55"
               }
             ]
           },
@@ -43808,7 +44049,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-19T19:05:35.586Z",
+      "last_updated": "2026-12-24T00:40:57.978Z",
       "stat_groups": {
         "Bee Ability Pollen (Full Waxed)": {
           "{HB} 1 Bap": {
@@ -43832,8 +44073,8 @@
           },
           "{HB} 2 Bap": {
             "demand": 4,
-            "value_min": "28",
-            "value_max": "32",
+            "value_min": "22",
+            "value_max": "26",
             "history": [
               {
                 "date": "2026-03-26",
@@ -43876,6 +44117,12 @@
                 "demand": 4,
                 "value_min": "28",
                 "value_max": "32"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "22",
+                "value_max": "26"
               }
             ]
           },
