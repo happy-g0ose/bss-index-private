@@ -5504,10 +5504,10 @@
             "image": "/images/Offline_Voucher.webp",
             "acronyms": "OFV",
             "note": "OFV may be released during Beesmas via the shop or other methods. Consider this risk before investing.",
-            "last_updated": "2026-12-24T00:53:42.130Z",
-            "demand": 3,
-            "value_min": "22",
-            "value_max": "25",
+            "last_updated": "2026-12-25T07:46:42.652Z",
+            "demand": 2,
+            "value_min": "TBD",
+            "value_max": null,
             "history": [
               {
                 "date": "2025-12-27",
@@ -5886,6 +5886,12 @@
                 "demand": 3,
                 "value_min": "22",
                 "value_max": "25"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 2,
+                "value_min": "TBD",
+                "value_max": null
               }
             ]
           },
@@ -8253,10 +8259,10 @@
             "image": "/images/Hivesticker_walking_stick_nymph.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-24T00:45:47.019Z",
+            "last_updated": "2026-12-25T02:46:57.407Z",
             "demand": 4,
-            "value_min": "0.5",
-            "value_max": "0.75",
+            "value_min": "1",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2025-06-19",
@@ -8335,6 +8341,12 @@
                 "demand": 4,
                 "value_min": "0.5",
                 "value_max": "0.75"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           }
@@ -15134,10 +15146,10 @@
             "image": "/images/Hivesticker_black_star.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-06-24T22:48:16.045Z",
-            "demand": 2,
-            "value_min": "0.33",
-            "value_max": "0.4",
+            "last_updated": "2026-12-25T07:45:14.203Z",
+            "demand": 4,
+            "value_min": "1.25",
+            "value_max": "1.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -15216,6 +15228,12 @@
                 "demand": 2,
                 "value_min": "0.33",
                 "value_max": "0.4"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "1.25",
+                "value_max": "1.75"
               }
             ]
           },
@@ -15474,10 +15492,10 @@
             "image": "/images/Hivesticker_cyan_star.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-06-24T02:33:37.309Z",
-            "demand": 1,
-            "value_min": "0.2",
-            "value_max": "0.25",
+            "last_updated": "2026-12-25T07:45:37.815Z",
+            "demand": 4,
+            "value_min": "0.75",
+            "value_max": "1.25",
             "history": [
               {
                 "date": "2025-06-19",
@@ -15556,6 +15574,12 @@
                 "demand": 1,
                 "value_min": "0.2",
                 "value_max": "0.25"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "0.75",
+                "value_max": "1.25"
               }
             ]
           },
@@ -16669,10 +16693,10 @@
             "image": "/images/Hivesticker_shining_star.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-06-24T02:30:14.819Z",
-            "demand": 1,
-            "value_min": "0.2",
-            "value_max": "0.25",
+            "last_updated": "2026-12-25T07:46:28.833Z",
+            "demand": 4,
+            "value_min": "0.75",
+            "value_max": "1.25",
             "history": [
               {
                 "date": "2025-06-19",
@@ -16757,6 +16781,12 @@
                 "demand": 1,
                 "value_min": "0.2",
                 "value_max": "0.25"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "0.75",
+                "value_max": "1.25"
               }
             ]
           },
@@ -18637,7 +18667,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-24T00:44:37.012Z",
+      "last_updated": "2026-12-25T02:54:30.748Z",
       "stat_groups": {
         "Potential (Unwaxed)": {
           "3★ Pot": {
@@ -18698,157 +18728,8 @@
             ]
           }
         },
-        "Token Link + Gathering Bubble Chance (Full Waxed)": {
-          "{+Ability from wax} Token Link + 15 Gbc": {
-            "demand": 3,
-            "value_min": "4",
-            "value_max": "5",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "5",
-                "value_max": "5.5"
-              },
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "5",
-                "value_max": "6"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "5",
-                "value_max": "6"
-              },
-              {
-                "date": "2026-10-10",
-                "demand": 3,
-                "value_min": "4",
-                "value_max": "5"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + 16 Gbc": {
-            "demand": 3,
-            "value_min": "6",
-            "value_max": "7",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "6",
-                "value_max": "6.5"
-              },
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "6.5",
-                "value_max": "7"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "7",
-                "value_max": "8"
-              },
-              {
-                "date": "2026-10-10",
-                "demand": 3,
-                "value_min": "6",
-                "value_max": "7"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + 17 Gbc": {
-            "demand": 3,
-            "value_min": "8",
-            "value_max": "9",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "7",
-                "value_max": "8"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "9",
-                "value_max": "10"
-              },
-              {
-                "date": "2026-10-10",
-                "demand": 3,
-                "value_min": "8",
-                "value_max": "9"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + 18 Gbc": {
-            "demand": 3,
-            "value_min": "11",
-            "value_max": "13",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "10",
-                "value_max": "12"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 0,
-                "value_min": "9",
-                "value_max": "10"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "13",
-                "value_max": "15"
-              },
-              {
-                "date": "2026-10-10",
-                "demand": 3,
-                "value_min": "11",
-                "value_max": "13"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + 19 Gbc": {
-            "demand": 2,
-            "value_min": "23",
-            "value_max": "26",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "30",
-                "value_max": "30"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 0,
-                "value_min": "25",
-                "value_max": "25"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "25",
-                "value_max": "28"
-              },
-              {
-                "date": "2026-10-10",
-                "demand": 2,
-                "value_min": "23",
-                "value_max": "26"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + ≤ 14 Gbc": {
+        "Token Link (Full Waxed)": {
+          "{+Ability from wax} Token Link": {
             "demand": 3,
             "value_min": "3",
             "value_max": "4",
@@ -18886,177 +18767,11 @@
             ]
           }
         },
-        "Token Link + {HB} Bee Ability Pollen + Gathering Bubble Chance (Full Waxed)": {
-          "{+Ability from wax} Token Link + {HB} 1 Bap + 15 Gbc": {
+        "Token Link + {HB} Bee Ability Pollen (Full Waxed)": {
+          "{+Ability from wax} Token Link + {HB} 1 Bap": {
             "demand": 4,
-            "value_min": "36",
-            "value_max": "37",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "23",
-                "value_max": "26"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 4,
-                "value_min": "33",
-                "value_max": "34"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 5,
-                "value_min": "49",
-                "value_max": "50"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 5,
-                "value_min": "45",
-                "value_max": "46"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 4,
-                "value_min": "36",
-                "value_max": "37"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Bap + 16 Gbc": {
-            "demand": 3,
-            "value_min": "38",
-            "value_max": "39",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "30",
-                "value_max": "30"
-              },
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "30",
-                "value_max": "35"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "35",
-                "value_max": "36"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 4,
-                "value_min": "51",
-                "value_max": "52"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 4,
-                "value_min": "47",
-                "value_max": "48"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 3,
-                "value_min": "38",
-                "value_max": "39"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Bap + 17 Gbc": {
-            "demand": 3,
-            "value_min": "40",
-            "value_max": "41",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "40",
-                "value_max": "40"
-              },
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "40",
-                "value_max": "45"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "38",
-                "value_max": "40"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 4,
-                "value_min": "53",
-                "value_max": "54"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 4,
-                "value_min": "49",
-                "value_max": "50"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 3,
-                "value_min": "40",
-                "value_max": "41"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Bap + 18 Gbc": {
-            "demand": 2,
-            "value_min": "43",
-            "value_max": "44",
-            "history": [
-              {
-                "date": "2026-03-09",
-                "demand": 0,
-                "value_min": "50",
-                "value_max": "50"
-              },
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "50",
-                "value_max": "60"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "42",
-                "value_max": "45"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 4,
-                "value_min": "55",
-                "value_max": "56"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 3,
-                "value_min": "51",
-                "value_max": "52"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 2,
-                "value_min": "43",
-                "value_max": "44"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Bap + ≤ 14 Gbc": {
-            "demand": 4,
-            "value_min": "32",
-            "value_max": "35",
+            "value_min": "26",
+            "value_max": "29",
             "history": [
               {
                 "date": "2026-03-09",
@@ -19087,6 +18802,12 @@
                 "demand": 4,
                 "value_min": "32",
                 "value_max": "35"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "26",
+                "value_max": "29"
               }
             ]
           },
@@ -19389,149 +19110,7 @@
             ]
           }
         },
-        "Token Link + {HB} Bubble Pollen + Gathering Bubble Chance (Full Waxed)": {
-          "{+Ability from wax} Token Link + {HB} 1 Bp + 15 Gbc": {
-            "demand": 4,
-            "value_min": "8",
-            "value_max": "9",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "6",
-                "value_max": "7"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 4,
-                "value_min": "11",
-                "value_max": "12"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 4,
-                "value_min": "9",
-                "value_max": "10"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 4,
-                "value_min": "8",
-                "value_max": "9"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Bp + 16 Gbc": {
-            "demand": 3,
-            "value_min": "10",
-            "value_max": "11",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "9",
-                "value_max": "12"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "8",
-                "value_max": "9"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "13",
-                "value_max": "14"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 3,
-                "value_min": "11",
-                "value_max": "12"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 3,
-                "value_min": "10",
-                "value_max": "11"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Bp + 17 Gbc": {
-            "demand": 3,
-            "value_min": "12",
-            "value_max": "13",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "15",
-                "value_max": "18"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "10",
-                "value_max": "11"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "15",
-                "value_max": "16"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 3,
-                "value_min": "13",
-                "value_max": "14"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 3,
-                "value_min": "12",
-                "value_max": "13"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 1 Bp + 18 Gbc": {
-            "demand": 2,
-            "value_min": "15",
-            "value_max": "17",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "20",
-                "value_max": "24"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "12",
-                "value_max": "15"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "18",
-                "value_max": "20"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 3,
-                "value_min": "16",
-                "value_max": "18"
-              },
-              {
-                "date": "2026-10-13",
-                "demand": 2,
-                "value_min": "15",
-                "value_max": "17"
-              }
-            ]
-          },
+        "Token Link + {HB} Bubble Pollen (Full Waxed)": {
           "{+Ability from wax} Token Link + {HB} 1 Bp + ≤ 14 Gbc": {
             "demand": 4,
             "value_min": "7",
@@ -19563,158 +19142,10 @@
               }
             ]
           },
-          "{+Ability from wax} Token Link + {HB} 2 Bp + 15 Gbc": {
+          "{+Ability from wax} Token Link + {HB} 2 Bp": {
             "demand": 4,
-            "value_min": "33",
-            "value_max": "34",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "23",
-                "value_max": "26"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 4,
-                "value_min": "33",
-                "value_max": "34"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 4,
-                "value_min": "44",
-                "value_max": "45"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 4,
-                "value_min": "42",
-                "value_max": "43"
-              },
-              {
-                "date": "2026-10-18",
-                "demand": 4,
-                "value_min": "33",
-                "value_max": "34"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 2 Bp + 16 Gbc": {
-            "demand": 3,
-            "value_min": "35",
-            "value_max": "36",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "30",
-                "value_max": "34"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "35",
-                "value_max": "36"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "46",
-                "value_max": "47"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 3,
-                "value_min": "44",
-                "value_max": "45"
-              },
-              {
-                "date": "2026-10-18",
-                "demand": 3,
-                "value_min": "35",
-                "value_max": "36"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 2 Bp + 17 Gbc": {
-            "demand": 3,
-            "value_min": "37",
-            "value_max": "38",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "40",
-                "value_max": "45"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "38",
-                "value_max": "40"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "48",
-                "value_max": "49"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 3,
-                "value_min": "46",
-                "value_max": "47"
-              },
-              {
-                "date": "2026-10-18",
-                "demand": 3,
-                "value_min": "37",
-                "value_max": "38"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 2 Bp + 18 Gbc": {
-            "demand": 2,
-            "value_min": "41",
-            "value_max": "42",
-            "history": [
-              {
-                "date": "2026-04-02",
-                "demand": 0,
-                "value_min": "50",
-                "value_max": "60"
-              },
-              {
-                "date": "2026-04-22",
-                "demand": 3,
-                "value_min": "42",
-                "value_max": "45"
-              },
-              {
-                "date": "2026-06-04",
-                "demand": 3,
-                "value_min": "50",
-                "value_max": "52"
-              },
-              {
-                "date": "2026-07-03",
-                "demand": 3,
-                "value_min": "48",
-                "value_max": "50"
-              },
-              {
-                "date": "2026-10-18",
-                "demand": 2,
-                "value_min": "41",
-                "value_max": "42"
-              }
-            ]
-          },
-          "{+Ability from wax} Token Link + {HB} 2 Bp + ≤ 14 Gbc": {
-            "demand": 4,
-            "value_min": "29",
-            "value_max": "32",
+            "value_min": "23",
+            "value_max": "26",
             "history": [
               {
                 "date": "2026-04-02",
@@ -19745,12 +19176,18 @@
                 "demand": 4,
                 "value_min": "29",
                 "value_max": "32"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "23",
+                "value_max": "26"
               }
             ]
           },
-          "{+Ability from wax} Token Link + {HB} 3 Bp + ≤ 15 Gbc": {
+          "{+Ability from wax} Token Link + {HB} 3 Bp": {
             "demand": 5,
-            "value_min": ">= 80",
+            "value_min": ">= 60",
             "value_max": null,
             "history": [
               {
@@ -19788,11 +19225,17 @@
                 "demand": 5,
                 "value_min": ">= 80",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": ">= 60",
+                "value_max": null
               }
             ]
           }
         },
-        "{HB} Bee Ability Pollen NO Token Link (Full Waxed)": {
+        "{HB} Bee Ability Pollen with NO Token Link (Full Waxed)": {
           "{HB} 2 Bee Ability Pollen": {
             "demand": 0,
             "value_min": "TBD",
@@ -21323,7 +20766,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-15T06:33:39.810Z",
+      "last_updated": "2026-12-24T19:09:08.498Z",
       "stat_groups": {
         "Bubble Pollen (Full Waxed)": {
           "{HB} 15 Bp": {
@@ -22723,8 +22166,8 @@
           },
           "{HB} 1.08 Pepper Patch Pollen": {
             "demand": 5,
-            "value_min": "320",
-            "value_max": "340",
+            "value_min": "290",
+            "value_max": "305",
             "history": [
               {
                 "date": "2026-06-21",
@@ -22761,6 +22204,12 @@
                 "demand": 5,
                 "value_min": "320",
                 "value_max": "340"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": "290",
+                "value_max": "305"
               }
             ]
           }
@@ -22843,8 +22292,8 @@
           },
           "{HB} 1.07 Pepper Patch Pollen + {HB} Honey From Instant Conversion": {
             "demand": 5,
-            "value_min": "305",
-            "value_max": "325",
+            "value_min": "245",
+            "value_max": "260",
             "history": [
               {
                 "date": "2026-03-26",
@@ -22929,6 +22378,12 @@
                 "demand": 5,
                 "value_min": "305",
                 "value_max": "325"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": "245",
+                "value_max": "260"
               }
             ]
           },
@@ -29078,7 +28533,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-22T02:13:17.838Z",
+      "last_updated": "2026-12-25T04:42:54.089Z",
       "stat_groups": {
         "Potential (Unwaxed)": {
           "4★ Pot": {
@@ -29694,7 +29149,7 @@
           },
           "{+Ability from wax} Token Link + {HB} 2 Atl + {HB} 2 Bap": {
             "demand": 5,
-            "value_min": ">=480",
+            "value_min": ">=500",
             "value_max": null,
             "history": [
               {
@@ -29737,6 +29192,12 @@
                 "date": "2026-12-22",
                 "demand": 5,
                 "value_min": ">=480",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": ">=500",
                 "value_max": null
               }
             ]
@@ -29828,7 +29289,7 @@
           },
           "{+Ability from wax} Token Link + {HB} 3 Atl + {HB} 2 Bap": {
             "demand": 5,
-            "value_min": ">=600",
+            "value_min": ">=650",
             "value_max": null,
             "history": [
               {
@@ -29865,6 +29326,12 @@
                 "date": "2026-12-22",
                 "demand": 5,
                 "value_min": ">=600",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": ">=650",
                 "value_max": null
               }
             ]
@@ -37701,7 +37168,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-19T19:06:02.962Z",
+      "last_updated": "2026-12-25T02:04:18.386Z",
       "stat_groups": {
         "Baby Love (Full Waxed)": {
           "{+Ability from wax} Baby Love": {
@@ -37869,20 +37336,26 @@
           "{HB} 1 Cap": {
             "demand": 4,
             "value_min": "4",
-            "value_max": "5",
+            "value_max": "4.5",
             "history": [
               {
                 "date": "2026-05-25",
                 "demand": 4,
                 "value_min": "4",
                 "value_max": "5"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "4",
+                "value_max": "4.5"
               }
             ]
           },
           "{HB} 2 Cap": {
             "demand": 5,
-            "value_min": "9",
-            "value_max": "9.5",
+            "value_min": "8",
+            "value_max": "8.5",
             "history": [
               {
                 "date": "2026-03-26",
@@ -37913,13 +37386,19 @@
                 "demand": 5,
                 "value_min": "9",
                 "value_max": "9.5"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 5,
+                "value_min": "8",
+                "value_max": "8.5"
               }
             ]
           },
           "{HB} 3 Cap": {
             "demand": 4,
-            "value_min": "17",
-            "value_max": "19",
+            "value_min": "15",
+            "value_max": "17",
             "history": [
               {
                 "date": "2026-03-09",
@@ -37956,13 +37435,19 @@
                 "demand": 4,
                 "value_min": "17",
                 "value_max": "19"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "15",
+                "value_max": "17"
               }
             ]
           },
           "{HB} 4 Cap": {
             "demand": 4,
-            "value_min": "36",
-            "value_max": "40",
+            "value_min": "28",
+            "value_max": "32",
             "history": [
               {
                 "date": "2026-03-09",
@@ -38017,13 +37502,19 @@
                 "demand": 4,
                 "value_min": "36",
                 "value_max": "40"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "28",
+                "value_max": "32"
               }
             ]
           },
           "{HB} 5 Cap": {
             "demand": 4,
-            "value_min": "77",
-            "value_max": "82",
+            "value_min": "52",
+            "value_max": "56",
             "history": [
               {
                 "date": "2026-03-09",
@@ -38066,13 +37557,25 @@
                 "demand": 4,
                 "value_min": "77",
                 "value_max": "82"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "62",
+                "value_max": "66"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "52",
+                "value_max": "56"
               }
             ]
           },
           "{HB} 6 Cap": {
             "demand": 4,
-            "value_min": "170",
-            "value_max": "180",
+            "value_min": "100",
+            "value_max": "105",
             "history": [
               {
                 "date": "2026-03-09",
@@ -38133,13 +37636,25 @@
                 "demand": 4,
                 "value_min": "170",
                 "value_max": "180"
+              },
+              {
+                "date": "2026-12-24",
+                "demand": 4,
+                "value_min": "120",
+                "value_max": "125"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "100",
+                "value_max": "105"
               }
             ]
           },
           "{HB} 7 Cap": {
-            "demand": 4,
-            "value_min": "{Bee Cub}+{Gingerbread Cub}",
-            "value_max": "{Bee Cub}+{Noob Cub}",
+            "demand": 3,
+            "value_min": ">={Bee Cub}",
+            "value_max": null,
             "history": [
               {
                 "date": "2026-03-26",
@@ -38194,12 +37709,18 @@
                 "demand": 4,
                 "value_min": "{Bee Cub}+{Gingerbread Cub}",
                 "value_max": "{Bee Cub}+{Noob Cub}"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
+                "value_min": ">={Bee Cub}",
+                "value_max": null
               }
             ]
           },
           "{HB} 8 Cap": {
-            "demand": 5,
-            "value_min": ">=3*{Bee Cub}",
+            "demand": 3,
+            "value_min": ">=2*{Bee Cub}+{Gloomy Cub}",
             "value_max": null,
             "history": [
               {
@@ -38254,6 +37775,12 @@
                 "date": "2026-07-02",
                 "demand": 5,
                 "value_min": ">=3*{Bee Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
+                "value_min": ">=2*{Bee Cub}+{Gloomy Cub}",
                 "value_max": null
               }
             ]
@@ -44049,7 +43576,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-24T00:40:57.978Z",
+      "last_updated": "2026-12-25T05:06:58.298Z",
       "stat_groups": {
         "Bee Ability Pollen (Full Waxed)": {
           "{HB} 1 Bap": {
@@ -44073,8 +43600,8 @@
           },
           "{HB} 2 Bap": {
             "demand": 4,
-            "value_min": "22",
-            "value_max": "26",
+            "value_min": "25",
+            "value_max": "28",
             "history": [
               {
                 "date": "2026-03-26",
@@ -44123,6 +43650,12 @@
                 "demand": 4,
                 "value_min": "22",
                 "value_max": "26"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "25",
+                "value_max": "28"
               }
             ]
           },
@@ -44485,7 +44018,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-22T05:28:15.988Z",
+      "last_updated": "2026-12-25T03:03:46.531Z",
       "stat_groups": {
         "Bee Movespeed + Super Crit Power (Full Waxed)": {
           "{HB} 1 Bms + {HB} 1 Scp": {
@@ -45229,8 +44762,8 @@
         },
         "Super Crit Power (Full Waxed)": {
           "{HB} 10 Scp": {
-            "demand": 5,
-            "value_min": ">=7*{Bee Cub}",
+            "demand": 3,
+            "value_min": ">=6*{Bee Cub}",
             "value_max": null,
             "history": [
               {
@@ -45280,13 +44813,19 @@
                 "demand": 5,
                 "value_min": ">=7*{Bee Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
+                "value_min": ">=6*{Bee Cub}",
+                "value_max": null
               }
             ]
           },
           "{HB} 2 Scp": {
             "demand": 2,
             "value_min": "1",
-            "value_max": "1.5",
+            "value_max": "2",
             "history": [
               {
                 "date": "2026-04-15",
@@ -45305,13 +44844,19 @@
                 "demand": 2,
                 "value_min": "1",
                 "value_max": "1.5"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 2,
+                "value_min": "1",
+                "value_max": "2"
               }
             ]
           },
           "{HB} 3 Scp": {
             "demand": 3,
-            "value_min": "9",
-            "value_max": "11",
+            "value_min": "8",
+            "value_max": "9",
             "history": [
               {
                 "date": "2026-03-09",
@@ -45330,13 +44875,19 @@
                 "demand": 3,
                 "value_min": "9",
                 "value_max": "11"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
+                "value_min": "8",
+                "value_max": "9"
               }
             ]
           },
           "{HB} 4 Scp": {
             "demand": 4,
-            "value_min": "24",
-            "value_max": "27",
+            "value_min": "21",
+            "value_max": "23",
             "history": [
               {
                 "date": "2026-03-09",
@@ -45373,13 +44924,19 @@
                 "demand": 4,
                 "value_min": "24",
                 "value_max": "27"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "21",
+                "value_max": "23"
               }
             ]
           },
           "{HB} 5 Scp": {
             "demand": 4,
-            "value_min": "56",
-            "value_max": "62",
+            "value_min": "45",
+            "value_max": "49",
             "history": [
               {
                 "date": "2026-04-09",
@@ -45398,13 +44955,19 @@
                 "demand": 4,
                 "value_min": "56",
                 "value_max": "62"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "45",
+                "value_max": "49"
               }
             ]
           },
           "{HB} 6 Scp": {
-            "demand": 4,
-            "value_min": "135",
-            "value_max": "140",
+            "demand": 5,
+            "value_min": "90",
+            "value_max": "95",
             "history": [
               {
                 "date": "2026-03-09",
@@ -45423,13 +44986,19 @@
                 "demand": 4,
                 "value_min": "135",
                 "value_max": "140"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": "90",
+                "value_max": "95"
               }
             ]
           },
           "{HB} 7 Scp": {
             "demand": 4,
-            "value_min": ">={Bee Cub}",
-            "value_max": null,
+            "value_min": "180",
+            "value_max": "185",
             "history": [
               {
                 "date": "2026-04-03",
@@ -45454,11 +45023,17 @@
                 "demand": 4,
                 "value_min": ">={Bee Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "180",
+                "value_max": "185"
               }
             ]
           },
           "{HB} 8 Scp": {
-            "demand": 5,
+            "demand": 4,
             "value_min": ">=2*{Bee Cub}",
             "value_max": null,
             "history": [
@@ -45503,11 +45078,17 @@
                 "demand": 5,
                 "value_min": ">=2*{Bee Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": ">=2*{Bee Cub}",
+                "value_max": null
               }
             ]
           },
           "{HB} 9 Scp": {
-            "demand": 5,
+            "demand": 3,
             "value_min": ">=3*{Bee Cub}+{Snow Cub}",
             "value_max": null,
             "history": [
@@ -45556,6 +45137,12 @@
               {
                 "date": "2026-06-27",
                 "demand": 5,
+                "value_min": ">=3*{Bee Cub}+{Snow Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
                 "value_min": ">=3*{Bee Cub}+{Snow Cub}",
                 "value_max": null
               }
