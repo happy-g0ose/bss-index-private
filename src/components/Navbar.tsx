@@ -31,7 +31,7 @@ export default function Navbar({ onSearchClick, onAuthorsClick, onSettingsClick,
           />
           <div className="leading-none text-left">
             <div className="flex items-center gap-1.5">
-              <span className="text-sm font-black tracking-widest uppercase bg-gradient-to-r from-amber-400 to-yellow-200 bg-clip-text text-transparent font-sans">
+              <span className="text-sm font-black tracking-widest uppercase text-amber-400 font-sans drop-shadow-[0_0_8px_rgba(245,158,11,0.35)]">
                 BSS INDEX
               </span>
               <span className="px-1 py-0.5 rounded text-[8px] font-black bg-amber-500/10 text-amber-400 border border-amber-500/25 uppercase tracking-wider select-none align-middle inline-block">
