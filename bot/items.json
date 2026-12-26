@@ -2549,9 +2549,9 @@
     "name": "Icy Crowned Hive Skin",
     "englishName": "Icy Crowned Hive Skin",
     "category": "Скины на улей",
-    "value": 33.5,
-    "valueLow": 32.0,
-    "valueHigh": 35.0,
+    "value": 32.5,
+    "valueLow": 31.0,
+    "valueHigh": 34.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(245, 158, 11, 0.25)",
@@ -2614,7 +2614,8 @@
       49.5,
       47.5,
       36.5,
-      33.5
+      33.5,
+      32.5
     ],
     "image": "https://bssmvalues.com/images/Hive_model_icy_crowned.webp",
     "historicalDates": [
@@ -2672,7 +2673,8 @@
       "2026-10-10",
       "2026-10-24",
       "2026-11-29",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -2729,6 +2731,7 @@
       4,
       3,
       3,
+      3,
       3
     ]
   },
@@ -2740,13 +2743,13 @@
     "value": 0.75,
     "valueLow": 0.7,
     "valueHigh": 0.8,
-    "demand": "Хайп",
-    "stability": "Падает",
+    "demand": "Высокий",
+    "stability": "Стабильно",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.415,
       0.225,
@@ -2777,6 +2780,7 @@
       1.0,
       0.95,
       0.85,
+      0.75,
       0.75
     ],
     "image": "https://bssmvalues.com/images/Ticket_Voucher.webp",
@@ -2810,7 +2814,8 @@
       "2026-09-26",
       "2026-11-29",
       "2026-12-18",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-26"
     ],
     "historicalDemand": [
       5,
@@ -2842,7 +2847,8 @@
       5,
       4,
       5,
-      5
+      5,
+      4
     ]
   },
   {
@@ -3609,23 +3615,24 @@
     "name": "Flying Brave Bee",
     "englishName": "Flying Brave Bee",
     "category": "Стикеры пчел",
-    "value": 0.175,
-    "valueLow": 0.15,
-    "valueHigh": 0.2,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.83,
+    "valueLow": 0.66,
+    "valueHigh": 1.0,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продать сложно, цену сильно занижают. Мало покупателей, частые заниженные предложения, продаётся долго.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       3.0,
       0.075,
       0.375,
       0.29,
       0.175,
-      0.175
+      0.175,
+      0.83
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_flying_brave_bee.webp",
     "historicalDates": [
@@ -3634,7 +3641,8 @@
       "2026-01-23",
       "2026-01-27",
       "2026-02-21",
-      "2026-06-14"
+      "2026-06-14",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -3642,7 +3650,8 @@
       3,
       3,
       2,
-      1
+      1,
+      5
     ]
   },
   {
@@ -3650,23 +3659,24 @@
     "name": "Flying Ninja Bee",
     "englishName": "Flying Ninja Bee",
     "category": "Стикеры пчел",
-    "value": 0.175,
-    "valueLow": 0.15,
-    "valueHigh": 0.2,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.83,
+    "valueLow": 0.66,
+    "valueHigh": 1.0,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продать сложно, цену сильно занижают. Мало покупателей, частые заниженные предложения, продаётся долго.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
       0.375,
       0.175,
       0.175,
       0.175,
-      0.175
+      0.175,
+      0.83
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_flying_ninja_bee.webp",
     "historicalDates": [
@@ -3675,7 +3685,8 @@
       "2026-01-27",
       "2026-02-21",
       "2026-05-12",
-      "2026-06-14"
+      "2026-06-14",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -3683,7 +3694,8 @@
       2,
       2,
       2,
-      1
+      1,
+      5
     ]
   },
   {
@@ -3691,23 +3703,24 @@
     "name": "Flying Rad Bee",
     "englishName": "Flying Rad Bee",
     "category": "Стикеры пчел",
-    "value": 0.175,
-    "valueLow": 0.15,
-    "valueHigh": 0.2,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.83,
+    "valueLow": 0.66,
+    "valueHigh": 1.0,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продать сложно, цену сильно занижают. Мало покупателей, частые заниженные предложения, продаётся долго.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
       0.375,
       0.175,
       0.175,
       0.175,
-      0.175
+      0.175,
+      0.83
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_flying_rad_bee.webp",
     "historicalDates": [
@@ -3716,7 +3729,8 @@
       "2026-01-27",
       "2026-02-21",
       "2026-05-12",
-      "2026-06-14"
+      "2026-06-14",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -3724,7 +3738,8 @@
       2,
       2,
       2,
-      1
+      1,
+      5
     ]
   },
   {
@@ -4042,34 +4057,37 @@
     "name": "Drooping Stubborn Bee",
     "englishName": "Drooping Stubborn Bee",
     "category": "Стикеры пчел",
-    "value": 0.415,
-    "valueLow": 0.33,
-    "valueHigh": 0.5,
-    "demand": "Средний",
-    "stability": "Падает",
+    "value": 0.83,
+    "valueLow": 0.66,
+    "valueHigh": 1.0,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.225,
       0.625,
       0.58,
-      0.415
+      0.415,
+      0.83
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_drooping_stubborn_bee.webp",
     "historicalDates": [
       "2026-02-21",
       "2026-06-07",
       "2026-06-24",
-      "2026-10-14"
+      "2026-10-14",
+      "2026-12-26"
     ],
     "historicalDemand": [
       1,
       3,
       3,
-      3
+      3,
+      5
     ]
   },
   {
@@ -4077,16 +4095,16 @@
     "name": "Wobbly Looker Bee",
     "englishName": "Wobbly Looker Bee",
     "category": "Стикеры пчел",
-    "value": 0.415,
-    "valueLow": 0.33,
-    "valueHigh": 0.5,
-    "demand": "Средний",
-    "stability": "Падает",
+    "value": 0.83,
+    "valueLow": 0.66,
+    "valueHigh": 1.0,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продаётся, но не быстро, цена принимается неохотно. Смешанные предложения — и честные, и заниженные, нужно терпение.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.375,
       0.415,
@@ -4094,7 +4112,8 @@
       0.225,
       0.625,
       0.58,
-      0.415
+      0.415,
+      0.83
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_wobbly_looker_bee.webp",
     "historicalDates": [
@@ -4104,7 +4123,8 @@
       "2026-04-14",
       "2026-06-07",
       "2026-07-22",
-      "2026-10-14"
+      "2026-10-14",
+      "2026-12-26"
     ],
     "historicalDemand": [
       4,
@@ -4113,7 +4133,8 @@
       3,
       3,
       3,
-      3
+      3,
+      5
     ]
   },
   {
@@ -4318,28 +4339,31 @@
     "name": "Honey Bee Bear (HBB)",
     "englishName": "Honey Bee Bear",
     "category": "Стикеры медведей",
-    "value": 0.0375,
-    "valueLow": 0.025,
-    "valueHigh": 0.05,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.54,
+    "valueLow": 0.33,
+    "valueHigh": 0.75,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
-      0.0375
+      0.0375,
+      0.54
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_honey_bee_bear.webp",
     "historicalDates": [
       "2025-06-19",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
-      0
+      0,
+      5
     ]
   },
   {
@@ -5362,13 +5386,13 @@
     "value": 1.25,
     "valueLow": 1.0,
     "valueHigh": 1.5,
-    "demand": "Высокий",
-    "stability": "Растет",
+    "demand": "Хайп",
+    "stability": "Стабильно",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.225,
       2.0,
@@ -5383,6 +5407,7 @@
       0.175,
       0.29,
       0.625,
+      1.25,
       1.25
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_walking_stick_nymph.webp",
@@ -5400,7 +5425,8 @@
       "2026-05-12",
       "2026-12-11",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -5416,7 +5442,8 @@
       1,
       3,
       4,
-      4
+      4,
+      5
     ]
   },
   {
@@ -6018,11 +6045,11 @@
     "name": "Ionic Column Middle",
     "englishName": "Ionic Column Middle",
     "category": "Искусство",
-    "value": 5.5,
-    "valueLow": 5.0,
-    "valueHigh": 6.0,
+    "value": 4.5,
+    "valueLow": 4.0,
+    "valueHigh": 5.0,
     "demand": "Средний",
-    "stability": "Растет",
+    "stability": "Падает",
     "glowColor": "rgba(59, 130, 246, 0.25)",
     "borderColor": "border-blue-500/30 group-hover:border-blue-500/60",
     "badgeColor": "bg-blue-500/10 text-blue-400 border-blue-500/25",
@@ -6038,7 +6065,8 @@
       3.75,
       4.25,
       4.5,
-      5.5
+      5.5,
+      4.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_ionic_column_middle.webp",
     "historicalDates": [
@@ -6051,7 +6079,8 @@
       "2026-04-27",
       "2026-05-02",
       "2026-05-17",
-      "2026-05-21"
+      "2026-05-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -6063,6 +6092,7 @@
       3,
       3,
       3,
+      3,
       3
     ]
   },
@@ -6071,9 +6101,9 @@
     "name": "Ionic Column Base",
     "englishName": "Ionic Column Base",
     "category": "Искусство",
-    "value": 20.0,
-    "valueLow": 19.0,
-    "valueHigh": 21.0,
+    "value": 16.0,
+    "valueLow": 15.0,
+    "valueHigh": 17.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -6104,7 +6134,8 @@
       28.5,
       25.0,
       21.0,
-      20.0
+      20.0,
+      16.0
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_ionic_column_base.webp",
     "historicalDates": [
@@ -6130,7 +6161,8 @@
       "2026-06-21",
       "2026-07-22",
       "2026-09-29",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -6155,6 +6187,7 @@
       4,
       3,
       3,
+      3,
       3
     ]
   },
@@ -6163,9 +6196,9 @@
     "name": "Ionic Column Top",
     "englishName": "Ionic Column Top",
     "category": "Искусство",
-    "value": 20.0,
-    "valueLow": 19.0,
-    "valueHigh": 21.0,
+    "value": 16.0,
+    "valueLow": 15.0,
+    "valueHigh": 17.0,
     "demand": "Средний",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -6195,7 +6228,8 @@
       28.5,
       25.0,
       21.0,
-      20.0
+      20.0,
+      16.0
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_ionic_column_top.webp",
     "historicalDates": [
@@ -6220,7 +6254,8 @@
       "2026-06-18",
       "2026-07-22",
       "2026-09-29",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -6242,6 +6277,7 @@
       4,
       4,
       4,
+      3,
       3,
       3,
       3
@@ -7830,11 +7866,11 @@
     "name": "Blowing Leaf",
     "englishName": "Blowing Leaf",
     "category": "Листья",
-    "value": 0.0125,
+    "value": 0.015,
     "valueLow": 0.0,
-    "valueHigh": 0.025,
+    "valueHigh": 0.03,
     "demand": "Низкий",
-    "stability": "Стабильно",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
@@ -7842,15 +7878,18 @@
     "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
     "historicalPrices": [
       0.0125,
-      0.0125
+      0.0125,
+      0.015
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_blowing_leaf.webp",
     "historicalDates": [
       "2025-06-19",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
+      0,
       0
     ]
   },
@@ -7859,16 +7898,16 @@
     "name": "Cordate Leaf",
     "englishName": "Cordate Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
@@ -7876,7 +7915,8 @@
       0.1,
       0.075,
       0.32,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_cordate_leaf.webp",
     "historicalDates": [
@@ -7886,7 +7926,8 @@
       "2026-01-08",
       "2026-01-23",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -7895,7 +7936,8 @@
       1,
       1,
       1,
-      0
+      0,
+      4
     ]
   },
   {
@@ -7903,16 +7945,16 @@
     "name": "Cunate Leaf",
     "englishName": "Cunate Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
@@ -7920,7 +7962,8 @@
       0.1,
       0.075,
       0.05,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_cunate_leaf.webp",
     "historicalDates": [
@@ -7930,7 +7973,8 @@
       "2026-01-08",
       "2026-01-23",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -7939,7 +7983,8 @@
       1,
       1,
       1,
-      0
+      0,
+      4
     ]
   },
   {
@@ -7947,23 +7992,24 @@
     "name": "Elliptic Leaf",
     "englishName": "Elliptic Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
       0.175,
       0.1,
       0.075,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_elliptic_leaf.webp",
     "historicalDates": [
@@ -7972,7 +8018,8 @@
       "2025-12-30",
       "2026-01-08",
       "2026-01-23",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -7980,7 +8027,8 @@
       5,
       1,
       1,
-      1
+      1,
+      4
     ]
   },
   {
@@ -7988,23 +8036,24 @@
     "name": "Hastate Leaf",
     "englishName": "Hastate Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
       0.175,
       0.1,
       0.05,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_hastate_leaf.webp",
     "historicalDates": [
@@ -8013,7 +8062,8 @@
       "2025-12-30",
       "2026-01-08",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -8021,7 +8071,8 @@
       5,
       1,
       1,
-      0
+      0,
+      4
     ]
   },
   {
@@ -8029,23 +8080,24 @@
     "name": "Lanceolate Leaf",
     "englishName": "Lanceolate Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
       0.175,
       0.075,
       0.05,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_lanceolate_leaf.webp",
     "historicalDates": [
@@ -8054,7 +8106,8 @@
       "2025-12-30",
       "2026-01-23",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -8062,7 +8115,8 @@
       5,
       5,
       5,
-      0
+      0,
+      4
     ]
   },
   {
@@ -8070,16 +8124,16 @@
     "name": "Lyrate Leaf",
     "englishName": "Lyrate Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
@@ -8087,7 +8141,8 @@
       0.1,
       0.075,
       0.05,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_lyrate_leaf.webp",
     "historicalDates": [
@@ -8097,7 +8152,8 @@
       "2026-01-08",
       "2026-01-23",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -8106,7 +8162,8 @@
       1,
       1,
       1,
-      0
+      0,
+      4
     ]
   },
   {
@@ -8114,22 +8171,23 @@
     "name": "Oblique Leaf",
     "englishName": "Oblique Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
       0.175,
       0.175,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_oblique_leaf.webp",
     "historicalDates": [
@@ -8137,14 +8195,16 @@
       "2025-12-26",
       "2025-12-30",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
       5,
       5,
       5,
-      0
+      0,
+      4
     ]
   },
   {
@@ -8152,16 +8212,16 @@
     "name": "Reniform Leaf",
     "englishName": "Reniform Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
@@ -8169,7 +8229,8 @@
       0.1,
       0.075,
       0.05,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_reniform_leaf.webp",
     "historicalDates": [
@@ -8179,7 +8240,8 @@
       "2026-01-08",
       "2026-01-23",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -8188,7 +8250,8 @@
       1,
       1,
       1,
-      0
+      0,
+      4
     ]
   },
   {
@@ -8196,16 +8259,16 @@
     "name": "Rhomboid Leaf",
     "englishName": "Rhomboid Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
@@ -8213,7 +8276,8 @@
       0.1,
       0.075,
       0.05,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_rhomboid_leaf.webp",
     "historicalDates": [
@@ -8223,7 +8287,8 @@
       "2026-01-08",
       "2026-01-23",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -8232,7 +8297,8 @@
       1,
       1,
       1,
-      0
+      0,
+      4
     ]
   },
   {
@@ -8240,16 +8306,16 @@
     "name": "Spatulate Leaf",
     "englishName": "Spatulate Leaf",
     "category": "Листья",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0125,
       0.29,
@@ -8257,7 +8323,8 @@
       0.1,
       0.075,
       0.05,
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_spatulate_leaf.webp",
     "historicalDates": [
@@ -8267,7 +8334,8 @@
       "2026-01-08",
       "2026-01-23",
       "2026-02-21",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -8276,7 +8344,8 @@
       1,
       1,
       1,
-      0
+      0,
+      4
     ]
   },
   {
@@ -8284,31 +8353,34 @@
     "name": "Petal Wand",
     "englishName": "Petal Wand",
     "category": "Инструменты",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.54,
+    "valueLow": 0.33,
+    "valueHigh": 0.75,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
       0.0375,
-      0.0125
+      0.0125,
+      0.54
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_petal_wand.webp",
     "historicalDates": [
       "2025-06-19",
       "2026-02-21",
-      "2026-06-07"
+      "2026-06-07",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
       0,
-      0
+      0,
+      5
     ]
   },
   {
@@ -11384,25 +11456,28 @@
     "name": "Traffic Light",
     "englishName": "Traffic Light",
     "category": "Разное",
-    "value": 0.0125,
-    "valueLow": 0.0,
-    "valueHigh": 0.025,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.175,
+    "valueLow": 0.15,
+    "valueHigh": 0.2,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
-      0.0125
+      0.0125,
+      0.175
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_traffic_light.webp",
     "historicalDates": [
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
-      0
+      0,
+      4
     ]
   },
   {
@@ -11564,28 +11639,31 @@
     "name": "Barcode",
     "englishName": "Barcode",
     "category": "Разное",
-    "value": 0.0375,
-    "valueLow": 0.025,
-    "valueHigh": 0.05,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.54,
+    "valueLow": 0.33,
+    "valueHigh": 0.75,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
-      0.0375
+      0.0375,
+      0.54
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_barcode.webp",
     "historicalDates": [
       "2025-06-19",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
-      0
+      0,
+      5
     ]
   },
   {
@@ -11840,28 +11918,31 @@
     "name": "Pink Chair",
     "englishName": "Pink Chair",
     "category": "Разное",
-    "value": 0.0375,
-    "valueLow": 0.025,
-    "valueHigh": 0.05,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.54,
+    "valueLow": 0.33,
+    "valueHigh": 0.75,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
-      0.0375
+      0.0375,
+      0.54
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_pink_chair.webp",
     "historicalDates": [
       "2025-06-19",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
-      0
+      0,
+      5
     ]
   },
   {
@@ -11869,28 +11950,31 @@
     "name": "Pink Cupcake",
     "englishName": "Pink Cupcake",
     "category": "Разное",
-    "value": 0.0375,
-    "valueLow": 0.025,
-    "valueHigh": 0.05,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.54,
+    "valueLow": 0.33,
+    "valueHigh": 0.75,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
-      0.0375
+      0.0375,
+      0.54
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_pink_cupcake.webp",
     "historicalDates": [
       "2025-06-19",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
-      0
+      0,
+      5
     ]
   },
   {
@@ -12142,28 +12226,31 @@
     "name": "Window",
     "englishName": "Window",
     "category": "Разное",
-    "value": 0.0375,
-    "valueLow": 0.025,
-    "valueHigh": 0.05,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.225,
+    "valueLow": 0.2,
+    "valueHigh": 0.25,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.0375,
-      0.0375
+      0.0375,
+      0.225
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_window.webp",
     "historicalDates": [
       "2025-06-19",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
-      0
+      0,
+      4
     ]
   },
   {
@@ -12308,34 +12395,37 @@
     "name": "Lightning",
     "englishName": "Lightning",
     "category": "Разное",
-    "value": 0.075,
-    "valueLow": 0.05,
-    "valueHigh": 0.1,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 1.25,
+    "valueLow": 1.0,
+    "valueHigh": 1.5,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Продать сложно, цену сильно занижают. Мало покупателей, частые заниженные предложения, продаётся долго.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.0375,
       0.0375,
       0.075,
-      0.075
+      0.075,
+      1.25
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_lightning.webp",
     "historicalDates": [
       "2025-06-19",
       "2026-02-21",
       "2026-05-18",
-      "2026-06-14"
+      "2026-06-14",
+      "2026-12-25"
     ],
     "historicalDemand": [
       null,
       0,
       0,
-      1
+      1,
+      5
     ]
   },
   {
@@ -12407,31 +12497,34 @@
     "name": "Shrugging Heart",
     "englishName": "Shrugging Heart",
     "category": "Разное",
-    "value": 0.0625,
-    "valueLow": 0.05,
-    "valueHigh": 0.075,
-    "demand": "Низкий",
-    "stability": "Падает",
+    "value": 0.54,
+    "valueLow": 0.33,
+    "valueHigh": 0.75,
+    "demand": "Хайп",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       0.075,
       0.075,
-      0.0625
+      0.0625,
+      0.54
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_shrugging_heart.webp",
     "historicalDates": [
       "2025-06-19",
       "2026-02-21",
-      "2026-07-23"
+      "2026-07-23",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
       0,
-      0
+      0,
+      5
     ]
   },
   {
@@ -12494,28 +12587,31 @@
     "name": "Waxing Crescent Moon",
     "englishName": "Waxing Crescent Moon",
     "category": "Разное",
-    "value": 0.075,
-    "valueLow": 0.05,
-    "valueHigh": 0.1,
-    "demand": "Низкий",
-    "stability": "Стабильно",
+    "value": 0.29,
+    "valueLow": 0.25,
+    "valueHigh": 0.33,
+    "demand": "Высокий",
+    "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
+    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
     "historicalPrices": [
       0.075,
-      0.075
+      0.075,
+      0.29
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_waxing_crescent_moon.webp",
     "historicalDates": [
       "2025-06-19",
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
-      0
+      0,
+      4
     ]
   },
   {
@@ -12704,8 +12800,8 @@
     "name": "Cyan Star",
     "englishName": "Cyan Star",
     "category": "Разное",
-    "value": 1.0,
-    "valueLow": 0.75,
+    "value": 1.125,
+    "valueLow": 1.0,
     "valueHigh": 1.25,
     "demand": "Высокий",
     "stability": "Растет",
@@ -12728,7 +12824,8 @@
       0.225,
       0.415,
       0.225,
-      1.0
+      1.0,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_cyan_star.webp",
     "historicalDates": [
@@ -12745,7 +12842,8 @@
       "2026-03-21",
       "2026-05-15",
       "2026-06-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -12761,6 +12859,7 @@
       1,
       1,
       1,
+      4,
       4
     ]
   },
@@ -12865,8 +12964,8 @@
     "name": "Shining Star",
     "englishName": "Shining Star",
     "category": "Разное",
-    "value": 1.0,
-    "valueLow": 0.75,
+    "value": 1.125,
+    "valueLow": 1.0,
     "valueHigh": 1.25,
     "demand": "Высокий",
     "stability": "Растет",
@@ -12890,7 +12989,8 @@
       0.225,
       0.415,
       0.225,
-      1.0
+      1.0,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_shining_star.webp",
     "historicalDates": [
@@ -12908,7 +13008,8 @@
       "2026-03-21",
       "2026-05-15",
       "2026-06-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -12925,6 +13026,7 @@
       3,
       1,
       1,
+      4,
       4
     ]
   },
@@ -13126,9 +13228,9 @@
     "name": "Black Star",
     "englishName": "Black Star",
     "category": "Разное",
-    "value": 1.5,
-    "valueLow": 1.25,
-    "valueHigh": 1.75,
+    "value": 1.125,
+    "valueLow": 1.0,
+    "valueHigh": 1.25,
     "demand": "Высокий",
     "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -13150,7 +13252,8 @@
       0.875,
       0.625,
       0.365,
-      1.5
+      1.0,
+      1.125
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_black_star.webp",
     "historicalDates": [
@@ -13167,7 +13270,8 @@
       "2026-05-15",
       "2026-06-14",
       "2026-06-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
@@ -13183,6 +13287,7 @@
       3,
       2,
       2,
+      4,
       4
     ]
   },
@@ -17229,11 +17334,11 @@
           },
           {
             "rollName": "{HB} 3 Bap + 2 Atl",
-            "valueLow": 192.5,
-            "valueHigh": 192.5,
-            "value": 192.5,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Хайп",
-            "valueText": ">=4*{Bee Cub}",
+            "valueText": ">=4*{Bee Cub}+{Snow Cub}",
             "isFloor": true
           }
         ]
@@ -17488,11 +17593,11 @@
           },
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 4 Atl + {HB} 1 Bap",
-            "valueLow": 192.5,
-            "valueHigh": 192.5,
-            "value": 192.5,
+            "valueLow": 297.5,
+            "valueHigh": 297.5,
+            "value": 297.5,
             "demand": "Хайп",
-            "valueText": ">={Bee Cub}",
+            "valueText": ">={Bee Cub}+{Snow Cub}",
             "isFloor": true
           }
         ]
@@ -20218,9 +20323,9 @@
           },
           {
             "rollName": "24 Red Gather Amount",
-            "valueLow": 1.0,
-            "valueHigh": 2.0,
-            "value": 1.5,
+            "valueLow": 2.0,
+            "valueHigh": 3.0,
+            "value": 2.5,
             "demand": "Низкий"
           },
           {
@@ -20232,31 +20337,31 @@
           },
           {
             "rollName": "26 Red Gather Amount",
-            "valueLow": 20.0,
-            "valueHigh": 22.0,
-            "value": 21.0,
+            "valueLow": 12.0,
+            "valueHigh": 14.0,
+            "value": 13.0,
             "demand": "Средний"
           },
           {
             "rollName": "27 Red Gather Amount",
-            "valueLow": 32.0,
-            "valueHigh": 36.0,
-            "value": 34.0,
+            "valueLow": 22.0,
+            "valueHigh": 25.0,
+            "value": 23.5,
             "demand": "Высокий"
           },
           {
             "rollName": "28 Red Gather Amount",
-            "valueLow": 72.0,
-            "valueHigh": 78.0,
-            "value": 75.0,
-            "demand": "Высокий"
+            "valueLow": 57.0,
+            "valueHigh": 62.0,
+            "value": 59.5,
+            "demand": "Хайп"
           },
           {
             "rollName": "29 Red Gather Amount",
-            "valueLow": 165.0,
-            "valueHigh": 175.0,
-            "value": 170.0,
-            "demand": "Высокий"
+            "valueLow": 125.0,
+            "valueHigh": 135.0,
+            "value": 130.0,
+            "demand": "Хайп"
           },
           {
             "rollName": "30 Red Gather Amount",
@@ -20335,30 +20440,30 @@
         "rolls": [
           {
             "rollName": "23 Red Gather Amount + {HB} 1 Red Pollen",
-            "valueLow": 3.0,
-            "valueHigh": 4.0,
-            "value": 3.5,
+            "valueLow": 2.0,
+            "valueHigh": 3.0,
+            "value": 2.5,
             "demand": "Низкий"
           },
           {
             "rollName": "24 Red Gather Amount + {HB} 1 Red Pollen",
-            "valueLow": 7.0,
-            "valueHigh": 8.0,
-            "value": 7.5,
+            "valueLow": 4.0,
+            "valueHigh": 5.0,
+            "value": 4.5,
             "demand": "Средний"
           },
           {
             "rollName": "25 Red Gather Amount + {HB} 1 Red Pollen",
-            "valueLow": 20.0,
-            "valueHigh": 22.0,
-            "value": 21.0,
+            "valueLow": 12.0,
+            "valueHigh": 14.0,
+            "value": 13.0,
             "demand": "Высокий"
           },
           {
             "rollName": "26 Red Gather Amount + {HB} 1 Red Pollen",
-            "valueLow": 32.0,
-            "valueHigh": 36.0,
-            "value": 34.0,
+            "valueLow": 22.0,
+            "valueHigh": 25.0,
+            "value": 23.5,
             "demand": "Высокий"
           },
           {
@@ -20370,9 +20475,9 @@
           },
           {
             "rollName": "28 Red Gather Amount + {HB} 1 Red Pollen",
-            "valueLow": 140.0,
-            "valueHigh": 145.0,
-            "value": 142.5,
+            "valueLow": 125.0,
+            "valueHigh": 135.0,
+            "value": 130.0,
             "demand": "Хайп"
           },
           {
@@ -21077,17 +21182,19 @@
     "valueLow": 0.0,
     "valueHigh": 300.0,
     "demand": "Низкий",
-    "stability": "Растет",
+    "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
     "historicalPrices": [
       7.5,
       2.5,
-      7.0
+      7.0,
+      4.5
     ],
     "historicalDates": [
       "2026-06-10",
       "2026-08-14",
-      "2026-09-23"
+      "2026-09-23",
+      "2026-12-25"
     ],
     "image": "https://bssmvalues.com/images/Whistle.png",
     "beequipData": [
@@ -21096,37 +21203,37 @@
         "rolls": [
           {
             "rollName": "{HB} 1 Bms + {HB} 1 Scp",
-            "valueLow": 6.0,
-            "valueHigh": 8.0,
-            "value": 7.0,
+            "valueLow": 4.0,
+            "valueHigh": 5.0,
+            "value": 4.5,
             "demand": "Низкий"
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 2 Scp",
-            "valueLow": 20.0,
-            "valueHigh": 24.0,
-            "value": 22.0,
+            "valueLow": 17.0,
+            "valueHigh": 18.0,
+            "value": 17.5,
             "demand": "Средний"
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 3 Scp",
-            "valueLow": 50.0,
-            "valueHigh": 55.0,
-            "value": 52.5,
+            "valueLow": 37.0,
+            "valueHigh": 41.0,
+            "value": 39.0,
             "demand": "Высокий"
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 4 Scp",
-            "valueLow": 125.0,
-            "valueHigh": 130.0,
-            "value": 127.5,
-            "demand": "Высокий"
+            "valueLow": 77.0,
+            "valueHigh": 82.0,
+            "value": 79.5,
+            "demand": "Хайп"
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 5 Scp",
-            "valueLow": 215.0,
-            "valueHigh": 225.0,
-            "value": 220.0,
+            "valueLow": 153.0,
+            "valueHigh": 160.0,
+            "value": 156.5,
             "demand": "Высокий"
           },
           {
@@ -21149,11 +21256,11 @@
           },
           {
             "rollName": "{HB} 1 Bms + {HB} 8 Scp",
-            "valueLow": 297.5,
-            "valueHigh": 297.5,
-            "value": 297.5,
-            "demand": "Хайп",
-            "valueText": ">=5*{Bee Cub}+{Snow Cub}",
+            "valueLow": 242.5,
+            "valueHigh": 242.5,
+            "value": 242.5,
+            "demand": "Средний",
+            "valueText": ">=5*{Bee Cub}+{Gloomy Cub}",
             "isFloor": true
           }
         ]
@@ -21368,6 +21475,7 @@
     ],
     "historicalDemand": [
       3,
+      2,
       2,
       2
     ]

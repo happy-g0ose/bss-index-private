@@ -3891,10 +3891,10 @@
             "image": "/images/Hive_model_icy_crowned.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T17:25:21.992Z",
+            "last_updated": "2026-12-26T07:32:28.235Z",
             "demand": 3,
-            "value_min": "32",
-            "value_max": "35",
+            "value_min": "31",
+            "value_max": "34",
             "history": [
               {
                 "date": "2025-06-20",
@@ -4225,6 +4225,12 @@
                 "demand": 3,
                 "value_min": "32",
                 "value_max": "35"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 3,
+                "value_min": "31",
+                "value_max": "34"
               }
             ]
           },
@@ -4632,6 +4638,33 @@
                 "demand": 2,
                 "value_min": "0.1",
                 "value_max": "0.15"
+              }
+            ]
+          },
+          "Black Crowned Hive Skin": {
+            "image": "/images/black_crowned_hive_skin_1798230420622_bbe4f700.webp",
+            "acronyms": null,
+            "note": null,
+            "last_updated": "2026-12-25T20:27:00.890Z",
+            "demand": 5,
+            "value_min": "TBD",
+            "value_max": null,
+            "history": []
+          },
+          "Hex Trim Hive Skin": {
+            "image": "/images/hex_trim_hive_skin_1798230504982_2eab8afa.webp",
+            "acronyms": "HTH",
+            "note": null,
+            "last_updated": "2026-12-26T06:37:22.135Z",
+            "demand": 4,
+            "value_min": "35",
+            "value_max": "45",
+            "history": [
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "35",
+                "value_max": "45"
               }
             ]
           }
@@ -5899,8 +5932,8 @@
             "image": "/images/Ticket_Voucher.webp",
             "acronyms": "TV",
             "note": null,
-            "last_updated": "2026-12-24T00:46:04.677Z",
-            "demand": 5,
+            "last_updated": "2026-12-26T07:42:52.128Z",
+            "demand": 4,
             "value_min": "0.7",
             "value_max": "0.8",
             "history": [
@@ -6081,6 +6114,12 @@
               {
                 "date": "2026-12-24",
                 "demand": 5,
+                "value_min": "0.7",
+                "value_max": "0.8"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
                 "value_min": "0.7",
                 "value_max": "0.8"
               }
@@ -6264,11 +6303,11 @@
           "Drooping Stubborn Bee": {
             "image": "/images/Hivesticker_drooping_stubborn_bee.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-10-14T22:04:23.911Z",
-            "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.5",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:44:13.338Z",
+            "demand": 5,
+            "value_min": "0.66",
+            "value_max": "1",
             "history": [
               {
                 "date": "2026-02-21",
@@ -6293,17 +6332,23 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.5"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.66",
+                "value_max": "1"
               }
             ]
           },
           "Flying Brave Bee": {
             "image": "/images/Hivesticker_flying_brave_bee.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-06-14T23:28:03.852Z",
-            "demand": 1,
-            "value_min": "0.15",
-            "value_max": "0.2",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T07:35:04.958Z",
+            "demand": 5,
+            "value_min": "0.66",
+            "value_max": "1",
             "history": [
               {
                 "date": "2025-05-11",
@@ -6340,17 +6385,23 @@
                 "demand": 1,
                 "value_min": "0.15",
                 "value_max": "0.2"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.66",
+                "value_max": "1"
               }
             ]
           },
           "Flying Ninja Bee": {
             "image": "/images/Hivesticker_flying_ninja_bee.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-06-14T23:27:59.562Z",
-            "demand": 1,
-            "value_min": "0.15",
-            "value_max": "0.2",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T07:35:05.169Z",
+            "demand": 5,
+            "value_min": "0.66",
+            "value_max": "1",
             "history": [
               {
                 "date": "2025-06-19",
@@ -6387,6 +6438,12 @@
                 "demand": 1,
                 "value_min": "0.15",
                 "value_max": "0.2"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.66",
+                "value_max": "1"
               }
             ]
           },
@@ -6422,11 +6479,11 @@
           "Flying Rad Bee": {
             "image": "/images/Hivesticker_flying_rad_bee.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-06-14T23:27:55.829Z",
-            "demand": 1,
-            "value_min": "0.15",
-            "value_max": "0.2",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T07:44:26.710Z",
+            "demand": 5,
+            "value_min": "0.66",
+            "value_max": "1",
             "history": [
               {
                 "date": "2025-06-19",
@@ -6463,6 +6520,12 @@
                 "demand": 1,
                 "value_min": "0.15",
                 "value_max": "0.2"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.66",
+                "value_max": "1"
               }
             ]
           },
@@ -6894,11 +6957,11 @@
           "Wobbly Looker Bee": {
             "image": "/images/Hivesticker_wobbly_looker_bee.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-10-14T22:04:29.196Z",
-            "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.5",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:44:21.495Z",
+            "demand": 5,
+            "value_min": "0.66",
+            "value_max": "1",
             "history": [
               {
                 "date": "2026-01-23",
@@ -6941,6 +7004,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.5"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.66",
+                "value_max": "1"
               }
             ]
           }
@@ -7164,11 +7233,11 @@
           "Honey Bee Bear": {
             "image": "/images/Hivesticker_honey_bee_bear.webp",
             "acronyms": "HBB",
-            "note": null,
-            "last_updated": "2026-05-22T22:30:07.394Z",
-            "demand": 0,
-            "value_min": "0.025",
-            "value_max": "0.05",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T07:38:47.248Z",
+            "demand": 5,
+            "value_min": "0.33",
+            "value_max": "0.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -7181,6 +7250,12 @@
                 "demand": 0,
                 "value_min": "0.025",
                 "value_max": "0.05"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.33",
+                "value_max": "0.75"
               }
             ]
           },
@@ -8258,9 +8333,9 @@
           "Walking Stick Nymph": {
             "image": "/images/Hivesticker_walking_stick_nymph.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-12-25T02:46:57.407Z",
-            "demand": 4,
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T07:30:15.388Z",
+            "demand": 5,
             "value_min": "1",
             "value_max": "1.5",
             "history": [
@@ -8345,6 +8420,12 @@
               {
                 "date": "2026-12-25",
                 "demand": 4,
+                "value_min": "1",
+                "value_max": "1.5"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
                 "value_min": "1",
                 "value_max": "1.5"
               }
@@ -8537,10 +8618,10 @@
             "image": "/images/Hivesticker_ionic_column_base.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-20T02:47:22.086Z",
+            "last_updated": "2026-12-26T07:44:56.042Z",
             "demand": 3,
-            "value_min": "19",
-            "value_max": "21",
+            "value_min": "15",
+            "value_max": "17",
             "history": [
               {
                 "date": "2025-05-29",
@@ -8679,6 +8760,12 @@
                 "demand": 3,
                 "value_min": "19",
                 "value_max": "21"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 3,
+                "value_min": "15",
+                "value_max": "17"
               }
             ]
           },
@@ -8686,10 +8773,10 @@
             "image": "/images/Hivesticker_ionic_column_middle.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-05-22T22:30:08.416Z",
+            "last_updated": "2026-12-26T07:45:15.268Z",
             "demand": 3,
-            "value_min": "5",
-            "value_max": "6",
+            "value_min": "4",
+            "value_max": "5",
             "history": [
               {
                 "date": "2025-06-19",
@@ -8750,6 +8837,12 @@
                 "demand": 3,
                 "value_min": "5",
                 "value_max": "6"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 3,
+                "value_min": "4",
+                "value_max": "5"
               }
             ]
           },
@@ -8757,10 +8850,10 @@
             "image": "/images/Hivesticker_ionic_column_top.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-20T02:47:32.900Z",
+            "last_updated": "2026-12-26T07:45:08.295Z",
             "demand": 3,
-            "value_min": "19",
-            "value_max": "21",
+            "value_min": "15",
+            "value_max": "17",
             "history": [
               {
                 "date": "2025-05-29",
@@ -8893,6 +8986,12 @@
                 "demand": 3,
                 "value_min": "19",
                 "value_max": "21"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 3,
+                "value_min": "15",
+                "value_max": "17"
               }
             ]
           },
@@ -11270,10 +11369,10 @@
             "image": "/images/Hivesticker_blowing_leaf.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-05-22T22:30:08.206Z",
+            "last_updated": "2026-12-26T07:22:24.760Z",
             "demand": 0,
             "value_min": "0",
-            "value_max": "0.025",
+            "value_max": "0.03",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11286,17 +11385,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 0,
+                "value_min": "0",
+                "value_max": "0.03"
               }
             ]
           },
           "Cordate Leaf": {
             "image": "/images/Hivesticker_cordate_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.529Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:27:06.159Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11339,17 +11444,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Cunate Leaf": {
             "image": "/images/Hivesticker_cunate_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.216Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:27:23.432Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11392,17 +11503,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Elliptic Leaf": {
             "image": "/images/Hivesticker_elliptic_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.591Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:27:38.830Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11439,17 +11556,23 @@
                 "demand": 1,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Hastate Leaf": {
             "image": "/images/Hivesticker_hastate_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.220Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:29:38.597Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11486,17 +11609,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Lanceolate Leaf": {
             "image": "/images/Hivesticker_lanceolate_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.594Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:27:25.060Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11533,17 +11662,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Lyrate Leaf": {
             "image": "/images/Hivesticker_lyrate_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.369Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:27:25.059Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11586,17 +11721,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Oblique Leaf": {
             "image": "/images/Hivesticker_oblique_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.224Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:29:19.908Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11627,17 +11768,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Reniform Leaf": {
             "image": "/images/Hivesticker_reniform_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.227Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:27:44.217Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11680,17 +11827,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Rhomboid Leaf": {
             "image": "/images/Hivesticker_rhomboid_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.231Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:29:29.955Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11733,17 +11886,23 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
           "Spatulate Leaf": {
             "image": "/images/Hivesticker_spatulate_leaf.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-22T22:30:08.234Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value (especially when purchased in bulk).",
+            "last_updated": "2026-12-26T07:28:36.087Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -11786,6 +11945,12 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           }
@@ -12053,11 +12218,11 @@
           "Petal Wand": {
             "image": "/images/Hivesticker_petal_wand.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-06-07T22:57:22.696Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:45:32.419Z",
+            "demand": 5,
+            "value_min": "0.33",
+            "value_max": "0.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -12076,6 +12241,12 @@
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.33",
+                "value_max": "0.75"
               }
             ]
           },
@@ -15010,11 +15181,11 @@
           "Barcode": {
             "image": "/images/Hivesticker_barcode.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
-            "demand": 0,
-            "value_min": "0.025",
-            "value_max": "0.05",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:50:53.686Z",
+            "demand": 5,
+            "value_min": "0.33",
+            "value_max": "0.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -15027,6 +15198,12 @@
                 "demand": 0,
                 "value_min": "0.025",
                 "value_max": "0.05"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.33",
+                "value_max": "0.75"
               }
             ]
           },
@@ -15145,11 +15322,11 @@
           "Black Star": {
             "image": "/images/Hivesticker_black_star.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-12-25T07:45:14.203Z",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:46:33.442Z",
             "demand": 4,
-            "value_min": "1.25",
-            "value_max": "1.75",
+            "value_min": "1",
+            "value_max": "1.25",
             "history": [
               {
                 "date": "2025-06-19",
@@ -15232,8 +15409,14 @@
               {
                 "date": "2026-12-25",
                 "demand": 4,
-                "value_min": "1.25",
-                "value_max": "1.75"
+                "value_min": "0.75",
+                "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "1",
+                "value_max": "1.25"
               }
             ]
           },
@@ -15491,10 +15674,10 @@
           "Cyan Star": {
             "image": "/images/Hivesticker_cyan_star.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-12-25T07:45:37.815Z",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:46:30.368Z",
             "demand": 4,
-            "value_min": "0.75",
+            "value_min": "1",
             "value_max": "1.25",
             "history": [
               {
@@ -15579,6 +15762,12 @@
                 "date": "2026-12-25",
                 "demand": 4,
                 "value_min": "0.75",
+                "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "1",
                 "value_max": "1.25"
               }
             ]
@@ -16184,10 +16373,10 @@
             "image": "/images/Hivesticker_lightning.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-06-14T22:56:31.083Z",
-            "demand": 1,
-            "value_min": "0.05",
-            "value_max": "0.1",
+            "last_updated": "2026-12-25T19:40:56.810Z",
+            "demand": 5,
+            "value_min": "1",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2025-06-19",
@@ -16212,6 +16401,12 @@
                 "demand": 1,
                 "value_min": "0.05",
                 "value_max": "0.1"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           },
@@ -16328,11 +16523,11 @@
           "Pink Chair": {
             "image": "/images/Hivesticker_pink_chair.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
-            "demand": 0,
-            "value_min": "0.025",
-            "value_max": "0.05",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:50:31.214Z",
+            "demand": 5,
+            "value_min": "0.33",
+            "value_max": "0.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -16345,17 +16540,23 @@
                 "demand": 0,
                 "value_min": "0.025",
                 "value_max": "0.05"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.33",
+                "value_max": "0.75"
               }
             ]
           },
           "Pink Cupcake": {
             "image": "/images/Hivesticker_pink_cupcake.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
-            "demand": 0,
-            "value_min": "0.025",
-            "value_max": "0.05",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:51:00.970Z",
+            "demand": 5,
+            "value_min": "0.33",
+            "value_max": "0.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -16368,6 +16569,12 @@
                 "demand": 0,
                 "value_min": "0.025",
                 "value_max": "0.05"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.33",
+                "value_max": "0.75"
               }
             ]
           },
@@ -16692,10 +16899,10 @@
           "Shining Star": {
             "image": "/images/Hivesticker_shining_star.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-12-25T07:46:28.833Z",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:46:26.793Z",
             "demand": 4,
-            "value_min": "0.75",
+            "value_min": "1",
             "value_max": "1.25",
             "history": [
               {
@@ -16787,17 +16994,23 @@
                 "demand": 4,
                 "value_min": "0.75",
                 "value_max": "1.25"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "1",
+                "value_max": "1.25"
               }
             ]
           },
           "Shrugging Heart": {
             "image": "/images/Hivesticker_shrugging_heart.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-07-23T06:12:31.075Z",
-            "demand": 0,
-            "value_min": "0.05",
-            "value_max": "0.075",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:46:43.257Z",
+            "demand": 5,
+            "value_min": "0.33",
+            "value_max": "0.75",
             "history": [
               {
                 "date": "2025-06-19",
@@ -16816,6 +17029,12 @@
                 "demand": 0,
                 "value_min": "0.05",
                 "value_max": "0.075"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 5,
+                "value_min": "0.33",
+                "value_max": "0.75"
               }
             ]
           },
@@ -17268,17 +17487,23 @@
           "Traffic Light": {
             "image": "/images/Hivesticker_traffic_light.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
-            "demand": 0,
-            "value_min": "0",
-            "value_max": "0.025",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value.",
+            "last_updated": "2026-12-26T06:47:45.768Z",
+            "demand": 4,
+            "value_min": "0.15",
+            "value_max": "0.2",
             "history": [
               {
                 "date": "2026-02-21",
                 "demand": 0,
                 "value_min": "0",
                 "value_max": "0.025"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.15",
+                "value_max": "0.2"
               }
             ]
           },
@@ -17408,11 +17633,11 @@
           "Waxing Crescent Moon": {
             "image": "/images/Hivesticker_waxing_crescent_moon.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
-            "demand": 0,
-            "value_min": "0.05",
-            "value_max": "0.1",
+            "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
+            "last_updated": "2026-12-26T06:47:04.856Z",
+            "demand": 4,
+            "value_min": "0.25",
+            "value_max": "0.33",
             "history": [
               {
                 "date": "2025-06-19",
@@ -17425,6 +17650,12 @@
                 "demand": 0,
                 "value_min": "0.05",
                 "value_max": "0.1"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.25",
+                "value_max": "0.33"
               }
             ]
           },
@@ -17454,11 +17685,11 @@
           "Window": {
             "image": "/images/Hivesticker_window.webp",
             "acronyms": null,
-            "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
-            "demand": 0,
-            "value_min": "0.025",
-            "value_max": "0.05",
+            "note": "This sticker is required for certain Beesmas quests and may receive overpays above its listed value.",
+            "last_updated": "2026-12-26T06:49:02.677Z",
+            "demand": 4,
+            "value_min": "0.2",
+            "value_max": "0.25",
             "history": [
               {
                 "date": "2025-06-19",
@@ -17471,6 +17702,12 @@
                 "demand": 0,
                 "value_min": "0.025",
                 "value_max": "0.05"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "0.2",
+                "value_max": "0.25"
               }
             ]
           },
@@ -27786,7 +28023,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-24T00:41:31.917Z",
+      "last_updated": "2026-12-25T20:55:42.070Z",
       "stat_groups": {
         "Ability Token Lifespan (Full Waxed)": {
           "{HB} 2 Atl": {
@@ -28365,7 +28602,7 @@
           },
           "{HB} 3 Bap + 2 Atl": {
             "demand": 5,
-            "value_min": ">=4*{Bee Cub}",
+            "value_min": ">=4*{Bee Cub}+{Snow Cub}",
             "value_max": null,
             "history": [
               {
@@ -28438,6 +28675,12 @@
                 "date": "2026-12-17",
                 "demand": 5,
                 "value_min": ">=4*{Bee Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": ">=4*{Bee Cub}+{Snow Cub}",
                 "value_max": null
               }
             ]
@@ -28533,7 +28776,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-25T04:42:54.089Z",
+      "last_updated": "2026-12-25T20:56:28.309Z",
       "stat_groups": {
         "Potential (Unwaxed)": {
           "4★ Pot": {
@@ -29338,7 +29581,7 @@
           },
           "{+Ability from wax} Token Link + {HB} 4 Atl + {HB} 1 Bap": {
             "demand": 5,
-            "value_min": ">={Bee Cub}",
+            "value_min": ">={Bee Cub}+{Snow Cub}",
             "value_max": null,
             "history": [
               {
@@ -29369,6 +29612,12 @@
                 "date": "2026-07-04",
                 "demand": 5,
                 "value_min": ">={Bee Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": ">={Bee Cub}+{Snow Cub}",
                 "value_max": null
               }
             ]
@@ -41493,7 +41742,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-22T19:28:03.342Z",
+      "last_updated": "2026-12-26T00:59:16.078Z",
       "stat_groups": {
         "Red Gather Amount (Full Waxed)": {
           "23 Red Gather Amount": {
@@ -41511,8 +41760,8 @@
           },
           "24 Red Gather Amount": {
             "demand": 2,
-            "value_min": "1",
-            "value_max": "2",
+            "value_min": "2",
+            "value_max": "3",
             "history": [
               {
                 "date": "2026-06-20",
@@ -41544,13 +41793,19 @@
                 "demand": 2,
                 "value_min": "3.5",
                 "value_max": "4"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 2,
+                "value_min": "4",
+                "value_max": "5"
               }
             ]
           },
           "26 Red Gather Amount": {
             "demand": 3,
-            "value_min": "20",
-            "value_max": "22",
+            "value_min": "12",
+            "value_max": "14",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41581,13 +41836,19 @@
                 "demand": 3,
                 "value_min": "20",
                 "value_max": "22"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 3,
+                "value_min": "12",
+                "value_max": "14"
               }
             ]
           },
           "27 Red Gather Amount": {
             "demand": 4,
-            "value_min": "32",
-            "value_max": "36",
+            "value_min": "22",
+            "value_max": "25",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41612,13 +41873,19 @@
                 "demand": 4,
                 "value_min": "32",
                 "value_max": "36"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 4,
+                "value_min": "22",
+                "value_max": "25"
               }
             ]
           },
           "28 Red Gather Amount": {
-            "demand": 4,
-            "value_min": "72",
-            "value_max": "78",
+            "demand": 5,
+            "value_min": "57",
+            "value_max": "62",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41643,13 +41910,19 @@
                 "demand": 4,
                 "value_min": "72",
                 "value_max": "78"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": "57",
+                "value_max": "62"
               }
             ]
           },
           "29 Red Gather Amount": {
-            "demand": 4,
-            "value_min": "165",
-            "value_max": "175",
+            "demand": 5,
+            "value_min": "125",
+            "value_max": "135",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41674,6 +41947,12 @@
                 "demand": 4,
                 "value_min": "165",
                 "value_max": "175"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": "125",
+                "value_max": "135"
               }
             ]
           },
@@ -41791,8 +42070,8 @@
         "Red Gather Amount + Red Pollen (Full Waxed)": {
           "23 Red Gather Amount + {HB} 1 Red Pollen": {
             "demand": 2,
-            "value_min": "3",
-            "value_max": "4",
+            "value_min": "2",
+            "value_max": "3",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41811,13 +42090,19 @@
                 "demand": 2,
                 "value_min": "3",
                 "value_max": "4"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 2,
+                "value_min": "2",
+                "value_max": "3"
               }
             ]
           },
           "24 Red Gather Amount + {HB} 1 Red Pollen": {
             "demand": 3,
-            "value_min": "7",
-            "value_max": "8",
+            "value_min": "4",
+            "value_max": "5",
             "history": [
               {
                 "date": "2026-04-09",
@@ -41836,13 +42121,19 @@
                 "demand": 3,
                 "value_min": "7",
                 "value_max": "8"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
+                "value_min": "4",
+                "value_max": "5"
               }
             ]
           },
           "25 Red Gather Amount + {HB} 1 Red Pollen": {
             "demand": 4,
-            "value_min": "20",
-            "value_max": "22",
+            "value_min": "12",
+            "value_max": "14",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41861,13 +42152,19 @@
                 "demand": 4,
                 "value_min": "20",
                 "value_max": "22"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "12",
+                "value_max": "14"
               }
             ]
           },
           "26 Red Gather Amount + {HB} 1 Red Pollen": {
             "demand": 4,
-            "value_min": "32",
-            "value_max": "36",
+            "value_min": "22",
+            "value_max": "25",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41898,6 +42195,12 @@
                 "demand": 4,
                 "value_min": "32",
                 "value_max": "36"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "22",
+                "value_max": "25"
               }
             ]
           },
@@ -41940,8 +42243,8 @@
           },
           "28 Red Gather Amount + {HB} 1 Red Pollen": {
             "demand": 5,
-            "value_min": "140",
-            "value_max": "145",
+            "value_min": "125",
+            "value_max": "135",
             "history": [
               {
                 "date": "2026-04-03",
@@ -41972,6 +42275,12 @@
                 "demand": 5,
                 "value_min": "140",
                 "value_max": "145"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": "125",
+                "value_max": "135"
               }
             ]
           },
@@ -44018,13 +44327,13 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-25T03:03:46.531Z",
+      "last_updated": "2026-12-25T20:52:59.647Z",
       "stat_groups": {
         "Bee Movespeed + Super Crit Power (Full Waxed)": {
           "{HB} 1 Bms + {HB} 1 Scp": {
             "demand": 2,
-            "value_min": "6",
-            "value_max": "8",
+            "value_min": "4",
+            "value_max": "5",
             "history": [
               {
                 "date": "2026-06-10",
@@ -44043,13 +44352,19 @@
                 "demand": 2,
                 "value_min": "6",
                 "value_max": "8"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 2,
+                "value_min": "4",
+                "value_max": "5"
               }
             ]
           },
           "{HB} 1 Bms + {HB} 2 Scp": {
             "demand": 3,
-            "value_min": "20",
-            "value_max": "24",
+            "value_min": "17",
+            "value_max": "18",
             "history": [
               {
                 "date": "2026-06-10",
@@ -44068,13 +44383,19 @@
                 "demand": 3,
                 "value_min": "20",
                 "value_max": "24"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
+                "value_min": "17",
+                "value_max": "18"
               }
             ]
           },
           "{HB} 1 Bms + {HB} 3 Scp": {
             "demand": 4,
-            "value_min": "50",
-            "value_max": "55",
+            "value_min": "37",
+            "value_max": "41",
             "history": [
               {
                 "date": "2026-06-10",
@@ -44099,13 +44420,19 @@
                 "demand": 4,
                 "value_min": "50",
                 "value_max": "55"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "37",
+                "value_max": "41"
               }
             ]
           },
           "{HB} 1 Bms + {HB} 4 Scp": {
-            "demand": 4,
-            "value_min": "125",
-            "value_max": "130",
+            "demand": 5,
+            "value_min": "77",
+            "value_max": "82",
             "history": [
               {
                 "date": "2026-06-10",
@@ -44130,13 +44457,19 @@
                 "demand": 4,
                 "value_min": "125",
                 "value_max": "130"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 5,
+                "value_min": "77",
+                "value_max": "82"
               }
             ]
           },
           "{HB} 1 Bms + {HB} 5 Scp": {
             "demand": 4,
-            "value_min": "215",
-            "value_max": "225",
+            "value_min": "153",
+            "value_max": "160",
             "history": [
               {
                 "date": "2026-04-03",
@@ -44167,6 +44500,12 @@
                 "demand": 4,
                 "value_min": "215",
                 "value_max": "225"
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 4,
+                "value_min": "153",
+                "value_max": "160"
               }
             ]
           },
@@ -44251,8 +44590,8 @@
             ]
           },
           "{HB} 1 Bms + {HB} 8 Scp": {
-            "demand": 5,
-            "value_min": ">=5*{Bee Cub}+{Snow Cub}",
+            "demand": 3,
+            "value_min": ">=5*{Bee Cub}+{Gloomy Cub}",
             "value_max": null,
             "history": [
               {
@@ -44277,6 +44616,12 @@
                 "date": "2026-08-14",
                 "demand": 5,
                 "value_min": ">=5*{Bee Cub}+{Snow Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-25",
+                "demand": 3,
+                "value_min": ">=5*{Bee Cub}+{Gloomy Cub}",
                 "value_max": null
               }
             ]
