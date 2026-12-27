@@ -3356,9 +3356,9 @@
     "name": "Offline Voucher (OFV)",
     "englishName": "Offline Voucher",
     "category": "Ваучеры",
-    "value": 0.0,
-    "valueLow": 0.0,
-    "valueHigh": 0.0,
+    "value": 11.5,
+    "valueLow": 11.0,
+    "valueHigh": 12.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -3430,7 +3430,9 @@
       25.5,
       23.5,
       23.5,
-      0.0
+      0.0,
+      13.5,
+      11.5
     ],
     "image": "https://bssmvalues.com/images/Offline_Voucher.webp",
     "historicalDates": [
@@ -3497,7 +3499,9 @@
       "2026-11-29",
       "2026-12-18",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27"
     ],
     "historicalDemand": [
       5,
@@ -3563,6 +3567,8 @@
       3,
       4,
       3,
+      2,
+      2,
       2
     ]
   },
@@ -4025,11 +4031,11 @@
     "name": "Flying Photon Bee",
     "englishName": "Flying Photon Bee",
     "category": "Стикеры пчел",
-    "value": 0.415,
-    "valueLow": 0.33,
-    "valueHigh": 0.5,
+    "value": 0.29,
+    "valueLow": 0.25,
+    "valueHigh": 0.33,
     "demand": "Средний",
-    "stability": "Растет",
+    "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
@@ -4038,17 +4044,20 @@
     "historicalPrices": [
       0.29,
       0.29,
-      0.415
+      0.415,
+      0.29
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_flying_photon_bee.webp",
     "historicalDates": [
       "2025-06-19",
       "2026-02-21",
-      "2026-04-05"
+      "2026-04-05",
+      "2026-12-26"
     ],
     "historicalDemand": [
       null,
       1,
+      3,
       3
     ]
   },

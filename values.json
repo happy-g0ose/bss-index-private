@@ -4655,16 +4655,22 @@
             "image": "/images/hex_trim_hive_skin_1798230504982_2eab8afa.webp",
             "acronyms": "HTH",
             "note": null,
-            "last_updated": "2026-12-26T06:37:22.135Z",
-            "demand": 4,
-            "value_min": "35",
-            "value_max": "45",
+            "last_updated": "2026-12-27T04:07:30.448Z",
+            "demand": 3,
+            "value_min": "30",
+            "value_max": "35",
             "history": [
               {
                 "date": "2026-12-26",
                 "demand": 4,
-                "value_min": "35",
-                "value_max": "45"
+                "value_min": "32",
+                "value_max": "37"
+              },
+              {
+                "date": "2026-12-27",
+                "demand": 3,
+                "value_min": "30",
+                "value_max": "35"
               }
             ]
           }
@@ -5537,10 +5543,10 @@
             "image": "/images/Offline_Voucher.webp",
             "acronyms": "OFV",
             "note": "OFV may be released during Beesmas via the shop or other methods. Consider this risk before investing.",
-            "last_updated": "2026-12-25T07:46:42.652Z",
+            "last_updated": "2026-12-27T04:07:17.982Z",
             "demand": 2,
-            "value_min": "TBD",
-            "value_max": null,
+            "value_min": "11",
+            "value_max": "12",
             "history": [
               {
                 "date": "2025-12-27",
@@ -5925,6 +5931,18 @@
                 "demand": 2,
                 "value_min": "TBD",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 2,
+                "value_min": "12",
+                "value_max": "15"
+              },
+              {
+                "date": "2026-12-27",
+                "demand": 2,
+                "value_min": "11",
+                "value_max": "12"
               }
             ]
           },
@@ -6451,10 +6469,10 @@
             "image": "/images/Hivesticker_flying_photon_bee.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-05-22T22:30:07.297Z",
+            "last_updated": "2026-12-26T20:18:34.512Z",
             "demand": 3,
-            "value_min": "0.33",
-            "value_max": "0.5",
+            "value_min": "0.25",
+            "value_max": "0.33",
             "history": [
               {
                 "date": "2025-06-19",
@@ -6473,6 +6491,12 @@
                 "demand": 3,
                 "value_min": "0.33",
                 "value_max": "0.5"
+              },
+              {
+                "date": "2026-12-26",
+                "demand": 3,
+                "value_min": "0.25",
+                "value_max": "0.33"
               }
             ]
           },
