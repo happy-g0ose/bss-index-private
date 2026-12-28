@@ -651,7 +651,7 @@ function injectIntoTemplate(template, item, seo, url, altUrl, related, selectedR
     ${absolutise(cssLink)}
     ${absolutise(moduleScript)}
     ${THEME_BOOT}
-    <link rel="preload" href="/stickers/atlas.json" as="fetch" crossorigin="anonymous">
+    <link rel="preload" href="/stickers/sheet.json" as="fetch" crossorigin="anonymous">
     <script src="/sticker-wall.js" defer></script>
     <script>
       /* Static pages have no React, so the wall is mounted here. The engine
@@ -1245,7 +1245,7 @@ function buildLanding(template, items, isEn) {
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="preload" href="/sticker-wall.js" as="script" />
-    <link rel="preload" href="/stickers/atlas.json" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="/stickers/sheet.json" as="fetch" crossorigin="anonymous" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">

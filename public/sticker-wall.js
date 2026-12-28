@@ -24,7 +24,7 @@
   'use strict';
 
   var DIR = '/stickers/';
-  var ATLAS_META = '/stickers/atlas.json';
+  var SHEET_META = '/stickers/sheet.json';
   var SEED = 7;
   var OVERLAP = 1.55;
   var ROTATION = 11;
@@ -94,7 +94,7 @@
   }
 
   function makeSprite(img, side, angle, rect) {
-    // rect = [x, y, w, h] inside the atlas image; absent when the old
+    // rect = [x, y, w, h] inside the sheet image; absent when the old
     // per-file fallback loaded a standalone sticker.
     var sw = rect ? rect[2] : (img.naturalWidth || img.width);
     var sh = rect ? rect[3] : (img.naturalHeight || img.height);
@@ -249,11 +249,11 @@
   }
 
   /**
-   * Load the whole wall as one atlas image: two requests (metadata + webp)
-   * instead of one request per sticker (~330). If the atlas is missing or
+   * Load the whole wall as one sheet image: two requests (metadata + webp)
+   * instead of one request per sticker (~330). If the sheet is missing or
    * broken, fall back to the old per-file loader without changing the layout.
    */
-  function loadAtlas(files, rects, slots, onProgress) {
+  function loadSheet(files, rects, slots, onProgress) {
     var cancelled = false;
     var fallbackCancel = null;
     var img = new Image();
@@ -271,7 +271,7 @@
       if (cancelled) return;
       fallbackCancel = loadImages(files, slots, onProgress);
     };
-    img.src = DIR + 'atlas.webp';
+    img.src = DIR + 'sheet.webp';
     return function cancel() {
       cancelled = true;
       if (fallbackCancel) fallbackCancel();
@@ -474,7 +474,7 @@
       });
     }
 
-    fetch(ATLAS_META)
+    fetch(SHEET_META)
       .then(function (res) {
         return res.ok ? res.json() : Promise.reject(new Error('no list'));
       })
@@ -487,7 +487,7 @@
         slots = layoutSlots(Math.min(files.length, tileBudget()), dim.w, dim.h);
 
         var staticOnly = reducedMotion();
-        cancelLoading = loadAtlas(files, rects, slots, function (loaded, settled) {
+        cancelLoading = loadSheet(files, rects, slots, function (loaded, settled) {
           if (cancelled) return;
           if (staticOnly) {
             // No animation: one finished frame, as soon as everything is here.

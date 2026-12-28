@@ -1,7 +1,7 @@
-"""Pack public/stickers/*.webp into one atlas + rect table.
+"""Pack public/stickers/*.webp into one sheet + rect table.
 
 The sticker wall used to request all 330 webp files one by one on every page
-load (330 CDN requests per visit). One atlas image + one small JSON replaces
+load (330 CDN requests per visit). One sheet image + one small JSON replaces
 that with two requests, with no change to the artwork.
 """
 import json
@@ -43,14 +43,14 @@ for i in order:
 total_h = y + row_h
 total_w = MAX_W
 
-atlas = Image.new('RGBA', (total_w, total_h), (0, 0, 0, 0))
+sheet = Image.new('RGBA', (total_w, total_h), (0, 0, 0, 0))
 for i, px, py in placed:
-    atlas.paste(imgs[i][1], (px, py))
+    sheet.paste(imgs[i][1], (px, py))
 
-out_img = os.path.join(DIR, 'atlas.webp')
-out_meta = os.path.join(DIR, 'atlas.json')
-atlas.save(out_img, 'WEBP', quality=88, method=6)
+out_img = os.path.join(DIR, 'sheet.webp')
+out_meta = os.path.join(DIR, 'sheet.json')
+sheet.save(out_img, 'WEBP', quality=88, method=6)
 with open(out_meta, 'w', encoding='utf-8') as fh:
-    json.dump({'image': 'atlas.webp', 'width': total_w, 'height': total_h, 'files': names, 'rects': rects}, fh, separators=(',', ':'))
+    json.dump({'image': 'sheet.webp', 'width': total_w, 'height': total_h, 'files': names, 'rects': rects}, fh, separators=(',', ':'))
 
-print('atlas', total_w, 'x', total_h, 'img', os.path.getsize(out_img), 'meta', os.path.getsize(out_meta), 'files', len(names))
+print('sheet', total_w, 'x', total_h, 'img', os.path.getsize(out_img), 'meta', os.path.getsize(out_meta), 'files', len(names))
