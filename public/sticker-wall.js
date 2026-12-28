@@ -24,6 +24,7 @@
   'use strict';
 
   var DIR = '/stickers/';
+  var ATLAS_META = '/stickers/atlas.json';
   var SEED = 7;
   var OVERLAP = 1.55;
   var ROTATION = 11;
@@ -92,10 +93,14 @@
     return theme === 'light' || document.documentElement.classList.contains('light');
   }
 
-  function makeSprite(img, side, angle) {
-    var k = side / Math.max(img.naturalWidth || img.width, img.naturalHeight || img.height);
-    var w = Math.max(1, Math.round((img.naturalWidth || img.width) * k));
-    var h = Math.max(1, Math.round((img.naturalHeight || img.height) * k));
+  function makeSprite(img, side, angle, rect) {
+    // rect = [x, y, w, h] inside the atlas image; absent when the old
+    // per-file fallback loaded a standalone sticker.
+    var sw = rect ? rect[2] : (img.naturalWidth || img.width);
+    var sh = rect ? rect[3] : (img.naturalHeight || img.height);
+    var k = side / Math.max(sw, sh);
+    var w = Math.max(1, Math.round(sw * k));
+    var h = Math.max(1, Math.round(sh * k));
     var diag = Math.ceil(Math.hypot(w, h)) + 2;
     var canvas = document.createElement('canvas');
     canvas.width = diag;
@@ -104,7 +109,8 @@
     if (!g) return canvas;
     g.translate(diag / 2, diag / 2);
     g.rotate((angle * Math.PI) / 180);
-    g.drawImage(img, -w / 2, -h / 2, w, h);
+    if (rect) g.drawImage(img, rect[0], rect[1], sw, sh, -w / 2, -h / 2, w, h);
+    else g.drawImage(img, -w / 2, -h / 2, w, h);
     return canvas;
   }
 
@@ -177,12 +183,17 @@
     var step = Math.round(tile * 0.8);
     for (var x = -tile / 3; x < w; x += step) {
       for (var y = -tile / 3; y < h; y += step) {
-        var img = images[Math.floor(rng() * images.length)];
-        if (!img) continue;
-        var nw = img.naturalWidth || img.width;
-        var nh = img.naturalHeight || img.height;
+        var cell = images[Math.floor(rng() * images.length)];
+        if (!cell || !cell.img) continue;
+        var img = cell.img;
+        var rect = cell.rect;
+        var nw = rect ? rect[2] : (img.naturalWidth || img.width);
+        var nh = rect ? rect[3] : (img.naturalHeight || img.height);
         var k = tile / Math.min(nw, nh);
-        g.drawImage(img, x + (tile - nw * k) / 2, y + (tile - nh * k) / 2, nw * k, nh * k);
+        var dx = x + (tile - nw * k) / 2;
+        var dy = y + (tile - nh * k) / 2;
+        if (rect) g.drawImage(img, rect[0], rect[1], nw, nh, dx, dy, nw * k, nh * k);
+        else g.drawImage(img, dx, dy, nw * k, nh * k);
       }
     }
     return canvas;
@@ -234,6 +245,36 @@
 
     return function cancel() {
       cancelled = true;
+    };
+  }
+
+  /**
+   * Load the whole wall as one atlas image: two requests (metadata + webp)
+   * instead of one request per sticker (~330). If the atlas is missing or
+   * broken, fall back to the old per-file loader without changing the layout.
+   */
+  function loadAtlas(files, rects, slots, onProgress) {
+    var cancelled = false;
+    var fallbackCancel = null;
+    var img = new Image();
+    img.decoding = 'async';
+    img.onload = function () {
+      if (cancelled) return;
+      for (var i = 0; i < slots.length; i += 1) {
+        var s = slots[i];
+        s.img = img;
+        s.rect = rects && rects[s.file] ? rects[s.file] : null;
+      }
+      onProgress(slots.length, slots.length);
+    };
+    img.onerror = function () {
+      if (cancelled) return;
+      fallbackCancel = loadImages(files, slots, onProgress);
+    };
+    img.src = DIR + 'atlas.webp';
+    return function cancel() {
+      cancelled = true;
+      if (fallbackCancel) fallbackCancel();
     };
   }
 
@@ -295,7 +336,7 @@
     function loadedImages() {
       var out = [];
       for (var i = 0; i < slots.length; i += 1) {
-        if (slots[i].img) out.push(slots[i].img);
+        if (slots[i].img) out.push({ img: slots[i].img, rect: slots[i].rect || null });
       }
       return out;
     }
@@ -341,7 +382,7 @@
       if (!cctx) return;
       list.forEach(function (s) {
         if (!s.img) return;
-        if (!s.canvas) s.canvas = makeSprite(s.img, s.side, s.angle);
+        if (!s.canvas) s.canvas = makeSprite(s.img, s.side, s.angle, s.rect);
         cctx.drawImage(s.canvas, s.x - s.canvas.width / 2, s.y - s.canvas.height / 2);
       });
       canvas.width = w;
@@ -367,7 +408,7 @@
         for (var i = 0; i < list.length; i += 1) {
           var s = list[i];
           if (!s.img) continue;
-          if (!s.canvas) s.canvas = makeSprite(s.img, s.side, s.angle);
+          if (!s.canvas) s.canvas = makeSprite(s.img, s.side, s.angle, s.rect);
 
           var alpha = 0;
           var ox = 0;
@@ -433,18 +474,20 @@
       });
     }
 
-    fetch(DIR + 'files.json')
+    fetch(ATLAS_META)
       .then(function (res) {
         return res.ok ? res.json() : Promise.reject(new Error('no list'));
       })
-      .then(function (list) {
+      .then(function (meta) {
+        var list = meta && meta.files;
         if (cancelled || !Array.isArray(list) || list.length === 0) return;
         files = list;
+        var rects = meta.rects || null;
         var dim = size();
         slots = layoutSlots(Math.min(files.length, tileBudget()), dim.w, dim.h);
 
         var staticOnly = reducedMotion();
-        cancelLoading = loadImages(files, slots, function (loaded, settled) {
+        cancelLoading = loadAtlas(files, rects, slots, function (loaded, settled) {
           if (cancelled) return;
           if (staticOnly) {
             // No animation: one finished frame, as soon as everything is here.
@@ -469,9 +512,9 @@
         // Carry decoded images over to the new layout so the wall does not
         // turn blank for a moment after a resize or phone rotation.
         var keep = {};
-        slots.forEach(function (s) { if (s.img) keep[s.file] = s.img; });
+        slots.forEach(function (s) { if (s.img) keep[s.file] = { img: s.img, rect: s.rect || null }; });
         slots = layoutSlots(Math.min(files.length, tileBudget()), dim.w, dim.h);
-        slots.forEach(function (s) { if (keep[s.file]) s.img = keep[s.file]; });
+        slots.forEach(function (s) { if (keep[s.file]) { s.img = keep[s.file].img; s.rect = keep[s.file].rect; } });
         var built = prepare(slots, dim.w, dim.h);
         if (!built) return;
         if (reducedMotion()) drawCompleted(built.slots, built.committed, built.w, built.h);
