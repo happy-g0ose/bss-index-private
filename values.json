@@ -4655,10 +4655,10 @@
             "image": "/images/hex_trim_hive_skin_1798230504982_2eab8afa.webp",
             "acronyms": "HTH",
             "note": null,
-            "last_updated": "2026-12-27T04:07:30.448Z",
+            "last_updated": "2026-12-28T05:16:52.061Z",
             "demand": 3,
-            "value_min": "30",
-            "value_max": "35",
+            "value_min": "26",
+            "value_max": "31",
             "history": [
               {
                 "date": "2026-12-26",
@@ -4671,6 +4671,12 @@
                 "demand": 3,
                 "value_min": "30",
                 "value_max": "35"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 3,
+                "value_min": "26",
+                "value_max": "31"
               }
             ]
           }
@@ -6322,10 +6328,10 @@
             "image": "/images/Hivesticker_drooping_stubborn_bee.webp",
             "acronyms": null,
             "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
-            "last_updated": "2026-12-26T06:44:13.338Z",
+            "last_updated": "2026-12-28T05:16:14.362Z",
             "demand": 5,
-            "value_min": "0.66",
-            "value_max": "1",
+            "value_min": "1",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2026-02-21",
@@ -6356,6 +6362,12 @@
                 "demand": 5,
                 "value_min": "0.66",
                 "value_max": "1"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 5,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           },
@@ -6982,10 +6994,10 @@
             "image": "/images/Hivesticker_wobbly_looker_bee.webp",
             "acronyms": null,
             "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
-            "last_updated": "2026-12-26T06:44:21.495Z",
+            "last_updated": "2026-12-28T05:16:24.499Z",
             "demand": 5,
-            "value_min": "0.66",
-            "value_max": "1",
+            "value_min": "1",
+            "value_max": "1.5",
             "history": [
               {
                 "date": "2026-01-23",
@@ -7034,6 +7046,12 @@
                 "demand": 5,
                 "value_min": "0.66",
                 "value_max": "1"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 5,
+                "value_min": "1",
+                "value_max": "1.5"
               }
             ]
           }
@@ -7258,10 +7276,10 @@
             "image": "/images/Hivesticker_honey_bee_bear.webp",
             "acronyms": "HBB",
             "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
-            "last_updated": "2026-12-26T07:38:47.248Z",
+            "last_updated": "2026-12-28T05:17:10.925Z",
             "demand": 5,
-            "value_min": "0.33",
-            "value_max": "0.75",
+            "value_min": "1.5",
+            "value_max": "2",
             "history": [
               {
                 "date": "2025-06-19",
@@ -7280,6 +7298,12 @@
                 "demand": 5,
                 "value_min": "0.33",
                 "value_max": "0.75"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 5,
+                "value_min": "1.5",
+                "value_max": "2"
               }
             ]
           },
@@ -21027,7 +21051,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-24T19:09:08.498Z",
+      "last_updated": "2026-12-27T22:48:41.597Z",
       "stat_groups": {
         "Bubble Pollen (Full Waxed)": {
           "{HB} 15 Bp": {
@@ -22395,7 +22419,7 @@
             "history": []
           },
           "{HB} 1.07 Pepper Patch Pollen": {
-            "demand": 4,
+            "demand": 5,
             "value_min": "30",
             "value_max": "33",
             "history": [
@@ -22420,6 +22444,12 @@
               {
                 "date": "2026-10-10",
                 "demand": 4,
+                "value_min": "30",
+                "value_max": "33"
+              },
+              {
+                "date": "2026-12-27",
+                "demand": 5,
                 "value_min": "30",
                 "value_max": "33"
               }
@@ -22515,7 +22545,7 @@
             ]
           },
           "{HB} 1.06 Pepper Patch Pollen + {HB} Honey From Instant Conversion": {
-            "demand": 4,
+            "demand": 5,
             "value_min": "29",
             "value_max": "32",
             "history": [
@@ -22546,6 +22576,12 @@
               {
                 "date": "2026-10-10",
                 "demand": 4,
+                "value_min": "29",
+                "value_max": "32"
+              },
+              {
+                "date": "2026-12-27",
+                "demand": 5,
                 "value_min": "29",
                 "value_max": "32"
               }
@@ -37441,12 +37477,12 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-25T02:04:18.386Z",
+      "last_updated": "2026-12-27T22:44:39.996Z",
       "stat_groups": {
         "Baby Love (Full Waxed)": {
           "{+Ability from wax} Baby Love": {
-            "demand": 5,
-            "value_min": ">=5*{Bee Cub}",
+            "demand": 4,
+            "value_min": ">=4*{Bee Cub}+{Snow Cub}",
             "value_max": null,
             "history": [
               {
@@ -37525,6 +37561,12 @@
                 "date": "2026-12-10",
                 "demand": 5,
                 "value_min": ">=5*{Bee Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-27",
+                "demand": 4,
+                "value_min": ">=4*{Bee Cub}+{Snow Cub}",
                 "value_max": null
               }
             ]
@@ -43081,7 +43123,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-20T23:35:08.514Z",
+      "last_updated": "2026-12-27T22:37:30.677Z",
       "stat_groups": {
         "Bee Ability Pollen (Full Waxed)": {
           "{HB} 1 Bap": {
@@ -43432,7 +43474,7 @@
             ]
           },
           "{HB} 6 Bap": {
-            "demand": 5,
+            "demand": 3,
             "value_min": ">={Bee Cub}",
             "value_max": null,
             "history": [
@@ -43511,6 +43553,12 @@
               {
                 "date": "2026-12-20",
                 "demand": 5,
+                "value_min": ">={Bee Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-27",
+                "demand": 3,
                 "value_min": ">={Bee Cub}",
                 "value_max": null
               }
