@@ -1,10 +1,9 @@
 /**
  * Checks the landing pages (/ and /ru/).
  *
- * The Russian landing page is a real page: a heading, links and structured
- * data of its own. The English home page is the app and nothing else — it
- * only carries the metadata in its head, because a visible block there would
- * just repeat what the app already shows.
+ * Both homes carry a crawlable static block (h1, price table, internal links)
+ * outside #app. The block is marked hidden so the SPA below it is the only
+ * thing visitors see.
  */
 const fs = require('fs');
 const path = require('path');
@@ -57,22 +56,21 @@ for (const [rel, isEn] of [
     }
   }
 
-  if (isEn) {
-    // The home page is the app — nothing else in the body.
-    check('no static block in the body', !/<!--bss-static-->/.test(h));
-    check('no duplicate heading in the body', !/<main class="wrap">/.test(h));
-  } else {
-    // The Russian landing page is a page of its own.
-    const h1 = (h.match(/<h1[^>]*>([^<]*)/) || [])[1];
-    check('has an h1', !!h1, h1 || '');
-    const links = [...h.matchAll(/<a\s[^>]*href="([^"]+)"/g)].map((m) => m[1]);
-    check('has internal links', links.filter((u) => u.startsWith('/')).length > 0);
-    check('links to the item index', links.some((u) => u === '/ru/items/'));
-    check('links to the API', links.some((u) => u === '/api/'));
-    check('links to item pages', links.filter((u) => /^\/ru\/item\/[^/]+\/$/.test(u)).length >= 20);
-    check('static block sits outside #app', h.indexOf('<main class="wrap">') < h.indexOf('<div id="app">'));
-    check('totals leave beequips out', /excluding beequips|без биквипов/.test(h));
-  }
+  // The static SEO block: crawlable in raw HTML, hidden from visitors, and
+  // outside #app so React never wipes it.
+  const prefix = isEn ? '' : '/ru';
+  check('has the static block', /<!--bss-static-->/.test(h));
+  check('static block is hidden from visitors', /<div id="bss-static" hidden>/.test(h));
+  check('static block sits outside #app', h.indexOf('<main class="wrap">') < h.indexOf('<div id="app">'));
+  check('static block sits before #app', h.indexOf('<main class="wrap">') > 0 && h.indexOf('<main class="wrap">') < h.indexOf('<div id="app">'));
+  const h1 = (h.match(/<h1[^>]*>([^<]*)/) || [])[1];
+  check('has an h1', !!h1, h1 || '');
+  const links = [...h.matchAll(/<a\s[^>]*href="([^"]+)"/g)].map((m) => m[1]);
+  check('has internal links', links.filter((u) => u.startsWith('/')).length > 0);
+  check('links to the item index', links.some((u) => u === prefix + '/items/'));
+  check('links to the API', links.some((u) => u === '/api/'));
+  check('links to item pages', links.filter((u) => new RegExp('^' + prefix + '/item/[^/]+/$').test(u)).length >= 20);
+  check('totals leave beequips out', /excluding beequips|без биквипов/.test(h));
   console.log('');
 }
 
