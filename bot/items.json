@@ -1020,13 +1020,13 @@
     "value": 50.0,
     "valueLow": 48.0,
     "valueHigh": 52.0,
-    "demand": "Высокий",
-    "stability": "Падает",
+    "demand": "Хайп",
+    "stability": "Стабильно",
     "glowColor": "rgba(245, 158, 11, 0.25)",
     "borderColor": "border-amber-500/30 group-hover:border-amber-500/60",
     "badgeColor": "bg-amber-500/10 text-amber-400 border-amber-500/25",
     "textColor": "text-amber-400",
-    "description": "Обычно продаётся по своей цене или близко к ней. Быстрые продажи, честные предложения, заниженные цены редки.",
+    "description": "Огромный спрос и высокая скорость продаж. Высокий спрос, продаётся мгновенно, часто переплачивают.",
     "historicalPrices": [
       6.0,
       6.5,
@@ -1078,6 +1078,7 @@
       68.0,
       66.0,
       56.0,
+      50.0,
       50.0
     ],
     "image": "https://bssmvalues.com/images/Gloomy_Cub.webp",
@@ -1132,7 +1133,8 @@
       "2026-10-28",
       "2026-11-27",
       "2026-11-29",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-28"
     ],
     "historicalDemand": [
       null,
@@ -1185,7 +1187,8 @@
       4,
       4,
       4,
-      4
+      4,
+      5
     ]
   },
   {
@@ -3356,9 +3359,9 @@
     "name": "Offline Voucher (OFV)",
     "englishName": "Offline Voucher",
     "category": "Ваучеры",
-    "value": 11.5,
-    "valueLow": 11.0,
-    "valueHigh": 12.0,
+    "value": 10.5,
+    "valueLow": 10.0,
+    "valueHigh": 11.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -3432,7 +3435,8 @@
       23.5,
       0.0,
       13.5,
-      11.5
+      11.5,
+      10.5
     ],
     "image": "https://bssmvalues.com/images/Offline_Voucher.webp",
     "historicalDates": [
@@ -3501,7 +3505,8 @@
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "historicalDemand": [
       5,
@@ -3567,6 +3572,7 @@
       3,
       4,
       3,
+      2,
       2,
       2,
       2
@@ -4724,9 +4730,9 @@
     "name": "Glowering Gummy Bear",
     "englishName": "Glowering Gummy Bear",
     "category": "Стикеры медведей",
-    "value": 12.5,
-    "valueLow": 12.0,
-    "valueHigh": 13.0,
+    "value": 8.5,
+    "valueLow": 8.0,
+    "valueHigh": 9.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
@@ -4753,7 +4759,8 @@
       15.5,
       14.5,
       13.5,
-      12.5
+      12.5,
+      8.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_glowering_gummy_bear.webp",
     "historicalDates": [
@@ -4775,7 +4782,8 @@
       "2026-09-19",
       "2026-09-20",
       "2026-10-04",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-28"
     ],
     "historicalDemand": [
       null,
@@ -4796,6 +4804,7 @@
       2,
       2,
       2,
+      2,
       2
     ]
   },
@@ -4804,16 +4813,16 @@
     "name": "Stranded Sun Bear",
     "englishName": "Stranded Sun Bear",
     "category": "Стикеры медведей",
-    "value": 13.5,
-    "valueLow": 13.0,
-    "valueHigh": 14.0,
+    "value": 10.5,
+    "valueLow": 10.0,
+    "valueHigh": 11.0,
     "demand": "Низкий",
     "stability": "Падает",
     "glowColor": "rgba(168, 85, 247, 0.25)",
     "borderColor": "border-purple-500/30 group-hover:border-purple-500/60",
     "badgeColor": "bg-purple-500/10 text-purple-400 border-purple-500/25",
     "textColor": "text-purple-400",
-    "description": "Продаётся медленно, часто предлагают меньше. Медленные продажи, в основном заниженные цены, мало реальных покупателей.",
+    "description": "Продать сложно, цену сильно занижают. Мало покупателей, частые заниженные предложения, продаётся долго.",
     "historicalPrices": [
       1.625,
       1.875,
@@ -4845,7 +4854,8 @@
       18.5,
       16.5,
       14.5,
-      13.5
+      13.5,
+      10.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_stranded_sun_bear.webp",
     "historicalDates": [
@@ -4879,7 +4889,8 @@
       "2026-09-22",
       "2026-10-02",
       "2026-11-29",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-28"
     ],
     "historicalDemand": [
       null,
@@ -4912,7 +4923,8 @@
       2,
       2,
       2,
-      2
+      2,
+      1
     ]
   },
   {
@@ -14414,9 +14426,9 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Token Link + {HB} 1 Bap",
-            "valueLow": 26.0,
-            "valueHigh": 29.0,
-            "value": 27.5,
+            "valueLow": 29.0,
+            "valueHigh": 32.0,
+            "value": 30.5,
             "demand": "Высокий"
           },
           {

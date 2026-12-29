@@ -1282,8 +1282,8 @@
             "image": "/images/Gloomy_Cub.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T17:24:08.247Z",
-            "demand": 4,
+            "last_updated": "2026-12-28T23:38:25.327Z",
+            "demand": 5,
             "value_min": "48",
             "value_max": "52",
             "history": [
@@ -1590,6 +1590,12 @@
               {
                 "date": "2026-12-18",
                 "demand": 4,
+                "value_min": "48",
+                "value_max": "52"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 5,
                 "value_min": "48",
                 "value_max": "52"
               }
@@ -4655,10 +4661,10 @@
             "image": "/images/hex_trim_hive_skin_1798230504982_2eab8afa.webp",
             "acronyms": "HTH",
             "note": null,
-            "last_updated": "2026-12-28T05:16:52.061Z",
-            "demand": 3,
-            "value_min": "26",
-            "value_max": "31",
+            "last_updated": "2026-12-28T23:39:07.296Z",
+            "demand": 2,
+            "value_min": "25",
+            "value_max": "28",
             "history": [
               {
                 "date": "2026-12-26",
@@ -4674,9 +4680,9 @@
               },
               {
                 "date": "2026-12-28",
-                "demand": 3,
-                "value_min": "26",
-                "value_max": "31"
+                "demand": 2,
+                "value_min": "25",
+                "value_max": "28"
               }
             ]
           }
@@ -5549,10 +5555,10 @@
             "image": "/images/Offline_Voucher.webp",
             "acronyms": "OFV",
             "note": "OFV may be released during Beesmas via the shop or other methods. Consider this risk before investing.",
-            "last_updated": "2026-12-27T04:07:17.982Z",
+            "last_updated": "2026-12-28T23:38:38.391Z",
             "demand": 2,
-            "value_min": "11",
-            "value_max": "12",
+            "value_min": "10",
+            "value_max": "11",
             "history": [
               {
                 "date": "2025-12-27",
@@ -5949,6 +5955,12 @@
                 "demand": 2,
                 "value_min": "11",
                 "value_max": "12"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 2,
+                "value_min": "10",
+                "value_max": "11"
               }
             ]
           },
@@ -7151,10 +7163,10 @@
             "image": "/images/Hivesticker_glowering_gummy_bear.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-11-29T22:54:37.791Z",
+            "last_updated": "2026-12-28T23:37:50.125Z",
             "demand": 2,
-            "value_min": "12",
-            "value_max": "13",
+            "value_min": "8",
+            "value_max": "9",
             "history": [
               {
                 "date": "2025-06-19",
@@ -7269,6 +7281,12 @@
                 "demand": 2,
                 "value_min": "12",
                 "value_max": "13"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 2,
+                "value_min": "8",
+                "value_max": "9"
               }
             ]
           },
@@ -7521,10 +7539,10 @@
             "image": "/images/Hivesticker_stranded_sun_bear.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-12-18T17:29:25.151Z",
-            "demand": 2,
-            "value_min": "13",
-            "value_max": "14",
+            "last_updated": "2026-12-28T23:38:12.910Z",
+            "demand": 1,
+            "value_min": "10",
+            "value_max": "11",
             "history": [
               {
                 "date": "2025-05-31",
@@ -7711,6 +7729,12 @@
                 "demand": 2,
                 "value_min": "13",
                 "value_max": "14"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 1,
+                "value_min": "10",
+                "value_max": "11"
               }
             ]
           },
@@ -18952,7 +18976,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-25T02:54:30.748Z",
+      "last_updated": "2026-12-28T19:26:42.861Z",
       "stat_groups": {
         "Potential (Unwaxed)": {
           "3★ Pot": {
@@ -19055,8 +19079,8 @@
         "Token Link + {HB} Bee Ability Pollen (Full Waxed)": {
           "{+Ability from wax} Token Link + {HB} 1 Bap": {
             "demand": 4,
-            "value_min": "26",
-            "value_max": "29",
+            "value_min": "29",
+            "value_max": "32",
             "history": [
               {
                 "date": "2026-03-09",
@@ -19093,6 +19117,12 @@
                 "demand": 4,
                 "value_min": "26",
                 "value_max": "29"
+              },
+              {
+                "date": "2026-12-28",
+                "demand": 4,
+                "value_min": "29",
+                "value_max": "32"
               }
             ]
           },
@@ -43123,7 +43153,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-27T22:37:30.677Z",
+      "last_updated": "2026-12-28T19:26:16.667Z",
       "stat_groups": {
         "Bee Ability Pollen (Full Waxed)": {
           "{HB} 1 Bap": {
