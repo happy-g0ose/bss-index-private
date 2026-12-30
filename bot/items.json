@@ -2743,11 +2743,11 @@
     "name": "Ticket Voucher (TV)",
     "englishName": "Ticket Voucher",
     "category": "Ваучеры",
-    "value": 0.75,
-    "valueLow": 0.7,
-    "valueHigh": 0.8,
+    "value": 0.55,
+    "valueLow": 0.5,
+    "valueHigh": 0.6,
     "demand": "Высокий",
-    "stability": "Стабильно",
+    "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
@@ -2784,7 +2784,8 @@
       0.95,
       0.85,
       0.75,
-      0.75
+      0.75,
+      0.55
     ],
     "image": "https://bssmvalues.com/images/Ticket_Voucher.webp",
     "historicalDates": [
@@ -2818,7 +2819,8 @@
       "2026-11-29",
       "2026-12-18",
       "2026-12-24",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-30"
     ],
     "historicalDemand": [
       5,
@@ -2851,6 +2853,7 @@
       4,
       5,
       5,
+      4,
       4
     ]
   },
@@ -21015,10 +21018,10 @@
           },
           {
             "rollName": "5★ Pot",
-            "valueLow": 16.0,
-            "valueHigh": 18.0,
-            "value": 17.0,
-            "demand": "Хайп"
+            "valueLow": 10.0,
+            "valueHigh": 12.0,
+            "value": 11.0,
+            "demand": "Высокий"
           },
           {
             "rollName": "≤2★ Pot",

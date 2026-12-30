@@ -4661,10 +4661,10 @@
             "image": "/images/hex_trim_hive_skin_1798230504982_2eab8afa.webp",
             "acronyms": "HTH",
             "note": null,
-            "last_updated": "2026-12-28T23:39:07.296Z",
+            "last_updated": "2026-12-30T05:02:03.224Z",
             "demand": 2,
-            "value_min": "25",
-            "value_max": "28",
+            "value_min": "18",
+            "value_max": "21",
             "history": [
               {
                 "date": "2026-12-26",
@@ -4683,6 +4683,12 @@
                 "demand": 2,
                 "value_min": "25",
                 "value_max": "28"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 2,
+                "value_min": "18",
+                "value_max": "21"
               }
             ]
           }
@@ -5968,10 +5974,10 @@
             "image": "/images/Ticket_Voucher.webp",
             "acronyms": "TV",
             "note": null,
-            "last_updated": "2026-12-26T07:42:52.128Z",
+            "last_updated": "2026-12-30T03:06:13.532Z",
             "demand": 4,
-            "value_min": "0.7",
-            "value_max": "0.8",
+            "value_min": "0.5",
+            "value_max": "0.6",
             "history": [
               {
                 "date": "2025-12-27",
@@ -6158,6 +6164,12 @@
                 "demand": 4,
                 "value_min": "0.7",
                 "value_max": "0.8"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 4,
+                "value_min": "0.5",
+                "value_max": "0.6"
               }
             ]
           }
@@ -43153,7 +43165,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-28T19:26:16.667Z",
+      "last_updated": "2026-12-30T03:53:54.264Z",
       "stat_groups": {
         "Bee Ability Pollen (Full Waxed)": {
           "{HB} 1 Bap": {
@@ -43871,9 +43883,9 @@
             ]
           },
           "5★ Pot": {
-            "demand": 5,
-            "value_min": "16",
-            "value_max": "18",
+            "demand": 4,
+            "value_min": "10",
+            "value_max": "12",
             "history": [
               {
                 "date": "2026-03-26",
@@ -43970,6 +43982,12 @@
                 "demand": 5,
                 "value_min": "16",
                 "value_max": "18"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 4,
+                "value_min": "10",
+                "value_max": "12"
               }
             ]
           },
