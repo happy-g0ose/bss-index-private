@@ -4075,9 +4075,9 @@
     "name": "Drooping Stubborn Bee",
     "englishName": "Drooping Stubborn Bee",
     "category": "Стикеры пчел",
-    "value": 1.25,
-    "valueLow": 1.0,
-    "valueHigh": 1.5,
+    "value": 2.5,
+    "valueLow": 2.0,
+    "valueHigh": 3.0,
     "demand": "Хайп",
     "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -4091,7 +4091,8 @@
       0.58,
       0.415,
       0.83,
-      1.25
+      1.25,
+      2.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_drooping_stubborn_bee.webp",
     "historicalDates": [
@@ -4100,13 +4101,15 @@
       "2026-06-24",
       "2026-10-14",
       "2026-12-26",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-30"
     ],
     "historicalDemand": [
       1,
       3,
       3,
       3,
+      5,
       5,
       5
     ]
@@ -4116,9 +4119,9 @@
     "name": "Wobbly Looker Bee",
     "englishName": "Wobbly Looker Bee",
     "category": "Стикеры пчел",
-    "value": 1.25,
-    "valueLow": 1.0,
-    "valueHigh": 1.5,
+    "value": 2.5,
+    "valueLow": 2.0,
+    "valueHigh": 3.0,
     "demand": "Хайп",
     "stability": "Растет",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -4135,7 +4138,8 @@
       0.58,
       0.415,
       0.83,
-      1.25
+      1.25,
+      2.5
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_wobbly_looker_bee.webp",
     "historicalDates": [
@@ -4147,7 +4151,8 @@
       "2026-07-22",
       "2026-10-14",
       "2026-12-26",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-30"
     ],
     "historicalDemand": [
       4,
@@ -4157,6 +4162,7 @@
       3,
       3,
       3,
+      5,
       5,
       5
     ]
@@ -12661,16 +12667,19 @@
     "borderColor": "border-emerald-500/20 group-hover:border-emerald-500/50",
     "badgeColor": "bg-emerald-500/10 text-emerald-400 border-emerald-500/25",
     "textColor": "text-emerald-400",
-    "description": "Стикер из категории Разное.",
+    "description": "Почти не продаётся. Никому не нужен, предложений нет, только очень низкие цены.",
     "historicalPrices": [
+      0.075,
       0.075
     ],
     "image": "https://bssmvalues.com/images/Hivesticker_wishbone.webp",
     "historicalDates": [
-      "2026-02-21"
+      "2026-02-21",
+      "2026-12-30"
     ],
     "historicalDemand": [
-      null
+      null,
+      0
     ]
   },
   {
@@ -15267,8 +15276,8 @@
     "name": "Камфорный бальзам",
     "englishName": "Camphor Lip Balm",
     "category": "Биквипы",
-    "value": 425.05,
-    "valueLow": 0.1,
+    "value": 425.0,
+    "valueLow": 0.0,
     "valueHigh": 850.0,
     "demand": "Низкий",
     "stability": "Стабильно",
@@ -15652,11 +15661,11 @@
           },
           {
             "rollName": "{HB} 1.08 Pepper Patch Pollen + {HB} Honey From Instant Conversion",
-            "valueLow": 297.5,
+            "valueLow": 0.0,
             "valueHigh": 0.0,
-            "value": 148.75,
+            "value": 0.0,
             "demand": "Хайп",
-            "valueText": "6*{Bee Cub}+{Snow Cub}",
+            "valueText": "TBD",
             "isFloor": false
           }
         ]
@@ -17246,8 +17255,8 @@
     "name": "Бумажный ангел",
     "englishName": "Paper Angel",
     "category": "Биквипы",
-    "value": 148.915,
-    "valueLow": 0.33,
+    "value": 148.75,
+    "valueLow": 0.0,
     "valueHigh": 297.5,
     "demand": "Низкий",
     "stability": "Стабильно",
@@ -17302,10 +17311,12 @@
           },
           {
             "rollName": "{HB} 3 Bap",
-            "valueLow": 195.0,
-            "valueHigh": 205.0,
-            "value": 200.0,
-            "demand": "Хайп"
+            "valueLow": 0.0,
+            "valueHigh": 0.0,
+            "value": 0.0,
+            "demand": "Хайп",
+            "valueText": "TBD",
+            "isFloor": false
           }
         ]
       },
@@ -19381,9 +19392,9 @@
     "name": "Оленьи рога",
     "englishName": "Reindeer Antlers",
     "category": "Биквипы",
-    "value": 149.75,
-    "valueLow": 2.0,
-    "valueHigh": 297.5,
+    "value": 121.25,
+    "valueLow": 0.0,
+    "valueHigh": 242.5,
     "demand": "Низкий",
     "stability": "Стабильно",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -19393,6 +19404,7 @@
       0.0,
       1500.0,
       2150.0,
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -19417,7 +19429,8 @@
       "2026-09-02",
       "2026-10-18",
       "2026-12-10",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-31"
     ],
     "image": "https://bssmvalues.com/images/Reindeer_Antlers.png",
     "beequipData": [
@@ -19426,12 +19439,12 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Baby Love",
-            "valueLow": 297.5,
-            "valueHigh": 297.5,
-            "value": 297.5,
+            "valueLow": 0.0,
+            "valueHigh": 0.0,
+            "value": 0.0,
             "demand": "Высокий",
-            "valueText": ">=4*{Bee Cub}+{Snow Cub}",
-            "isFloor": true
+            "valueText": "TBD",
+            "isFloor": false
           }
         ]
       },
@@ -19553,6 +19566,7 @@
       4,
       5,
       5,
+      4,
       4
     ]
   },
@@ -20910,9 +20924,9 @@
     "name": "Игрушечный барабан",
     "englishName": "Toy Drum",
     "category": "Биквипы",
-    "value": 149.0,
-    "valueLow": 0.5,
-    "valueHigh": 297.5,
+    "value": 55.0,
+    "valueLow": 0.0,
+    "valueHigh": 110.0,
     "demand": "Низкий",
     "stability": "Падает",
     "description": "Экипировка для пчелы. Нажмите для подробного просмотра всех роллов и их стоимости.",
@@ -20972,30 +20986,30 @@
           },
           {
             "rollName": "{HB} 6 Bap",
-            "valueLow": 192.5,
-            "valueHigh": 192.5,
-            "value": 192.5,
+            "valueLow": 0.0,
+            "valueHigh": 0.0,
+            "value": 0.0,
             "demand": "Средний",
-            "valueText": ">={Bee Cub}",
-            "isFloor": true
+            "valueText": "TBD",
+            "isFloor": false
           },
           {
             "rollName": "{HB} 7 Bap",
-            "valueLow": 297.5,
-            "valueHigh": 297.5,
-            "value": 297.5,
+            "valueLow": 0.0,
+            "valueHigh": 0.0,
+            "value": 0.0,
             "demand": "Средний",
-            "valueText": ">=2*{Bee Cub}+{Snow Cub}",
-            "isFloor": true
+            "valueText": "TBD",
+            "isFloor": false
           },
           {
             "rollName": "{HB} 8 Bap",
-            "valueLow": 297.5,
-            "valueHigh": 297.5,
-            "value": 297.5,
+            "valueLow": 0.0,
+            "valueHigh": 0.0,
+            "value": 0.0,
             "demand": "Средний",
-            "valueText": ">=5*{Bee Cub}+{Snow Cub}",
-            "isFloor": true
+            "valueText": "TBD",
+            "isFloor": false
           }
         ]
       },
@@ -21011,9 +21025,9 @@
           },
           {
             "rollName": "4★ Pot",
-            "valueLow": 7.0,
-            "valueHigh": 8.0,
-            "value": 7.5,
+            "valueLow": 5.0,
+            "valueHigh": 6.0,
+            "value": 5.5,
             "demand": "Высокий"
           },
           {
@@ -21306,10 +21320,10 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Melody",
-            "valueLow": 100.0,
-            "valueHigh": 110.0,
-            "value": 105.0,
-            "demand": "Низкий"
+            "valueLow": 135.0,
+            "valueHigh": 145.0,
+            "value": 140.0,
+            "demand": "Хайп"
           }
         ]
       },

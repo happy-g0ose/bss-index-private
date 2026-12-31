@@ -6352,10 +6352,10 @@
             "image": "/images/Hivesticker_drooping_stubborn_bee.webp",
             "acronyms": null,
             "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
-            "last_updated": "2026-12-28T05:16:14.362Z",
+            "last_updated": "2026-12-30T16:38:45.421Z",
             "demand": 5,
-            "value_min": "1",
-            "value_max": "1.5",
+            "value_min": "2",
+            "value_max": "3",
             "history": [
               {
                 "date": "2026-02-21",
@@ -6392,6 +6392,12 @@
                 "demand": 5,
                 "value_min": "1",
                 "value_max": "1.5"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 5,
+                "value_min": "2",
+                "value_max": "3"
               }
             ]
           },
@@ -7018,10 +7024,10 @@
             "image": "/images/Hivesticker_wobbly_looker_bee.webp",
             "acronyms": null,
             "note": "This sticker is required for certain Beesmas quests and may receive SUBSTANTIAL OVERPAYS above its listed value.",
-            "last_updated": "2026-12-28T05:16:24.499Z",
+            "last_updated": "2026-12-30T16:38:58.418Z",
             "demand": 5,
-            "value_min": "1",
-            "value_max": "1.5",
+            "value_min": "2",
+            "value_max": "3",
             "history": [
               {
                 "date": "2026-01-23",
@@ -7076,6 +7082,12 @@
                 "demand": 5,
                 "value_min": "1",
                 "value_max": "1.5"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 5,
+                "value_min": "2",
+                "value_max": "3"
               }
             ]
           }
@@ -17799,14 +17811,20 @@
             "image": "/images/Hivesticker_wishbone.webp",
             "acronyms": null,
             "note": null,
-            "last_updated": "2026-05-23T20:34:09.869Z",
-            "demand": null,
+            "last_updated": "2026-12-30T16:37:47.604Z",
+            "demand": 0,
             "value_min": "0.05",
             "value_max": "0.1",
             "history": [
               {
                 "date": "2026-02-21",
                 "demand": null,
+                "value_min": "0.05",
+                "value_max": "0.1"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 0,
                 "value_min": "0.05",
                 "value_max": "0.1"
               }
@@ -21093,7 +21111,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-27T22:48:41.597Z",
+      "last_updated": "2026-12-31T01:41:19.210Z",
       "stat_groups": {
         "Bubble Pollen (Full Waxed)": {
           "{HB} 15 Bp": {
@@ -22728,8 +22746,8 @@
           },
           "{HB} 1.08 Pepper Patch Pollen + {HB} Honey From Instant Conversion": {
             "demand": 5,
-            "value_min": "6*{Bee Cub}+{Snow Cub}",
-            "value_max": "7*{Bee Cub}",
+            "value_min": "TBD",
+            "value_max": null,
             "history": [
               {
                 "date": "2026-03-26",
@@ -22766,6 +22784,12 @@
                 "demand": 5,
                 "value_min": "6*{Bee Cub}+{Snow Cub}",
                 "value_max": "7*{Bee Cub}"
+              },
+              {
+                "date": "2026-12-31",
+                "demand": 5,
+                "value_min": "TBD",
+                "value_max": null
               }
             ]
           }
@@ -28125,7 +28149,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-25T20:55:42.070Z",
+      "last_updated": "2026-12-31T01:38:40.992Z",
       "stat_groups": {
         "Ability Token Lifespan (Full Waxed)": {
           "{HB} 2 Atl": {
@@ -28286,8 +28310,8 @@
           },
           "{HB} 3 Bap": {
             "demand": 5,
-            "value_min": "195",
-            "value_max": "205",
+            "value_min": "TBD",
+            "value_max": null,
             "history": [
               {
                 "date": "2026-03-09",
@@ -28366,6 +28390,12 @@
                 "demand": 5,
                 "value_min": "195",
                 "value_max": "205"
+              },
+              {
+                "date": "2026-12-31",
+                "demand": 5,
+                "value_min": "TBD",
+                "value_max": null
               }
             ]
           }
@@ -37519,12 +37549,12 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-27T22:44:39.996Z",
+      "last_updated": "2026-12-31T01:40:54.515Z",
       "stat_groups": {
         "Baby Love (Full Waxed)": {
           "{+Ability from wax} Baby Love": {
             "demand": 4,
-            "value_min": ">=4*{Bee Cub}+{Snow Cub}",
+            "value_min": "TBD",
             "value_max": null,
             "history": [
               {
@@ -37609,6 +37639,12 @@
                 "date": "2026-12-27",
                 "demand": 4,
                 "value_min": ">=4*{Bee Cub}+{Snow Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-31",
+                "demand": 4,
+                "value_min": "TBD",
                 "value_max": null
               }
             ]
@@ -43165,7 +43201,7 @@
       "acronyms": null,
       "is_beesmas": true,
       "note": null,
-      "last_updated": "2026-12-30T03:53:54.264Z",
+      "last_updated": "2026-12-31T01:38:13.911Z",
       "stat_groups": {
         "Bee Ability Pollen (Full Waxed)": {
           "{HB} 1 Bap": {
@@ -43517,7 +43553,7 @@
           },
           "{HB} 6 Bap": {
             "demand": 3,
-            "value_min": ">={Bee Cub}",
+            "value_min": "TBD",
             "value_max": null,
             "history": [
               {
@@ -43603,12 +43639,18 @@
                 "demand": 3,
                 "value_min": ">={Bee Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-31",
+                "demand": 3,
+                "value_min": "TBD",
+                "value_max": null
               }
             ]
           },
           "{HB} 7 Bap": {
             "demand": 3,
-            "value_min": ">=2*{Bee Cub}+{Snow Cub}",
+            "value_min": "TBD",
             "value_max": null,
             "history": [
               {
@@ -43682,12 +43724,18 @@
                 "demand": 3,
                 "value_min": ">=2*{Bee Cub}+{Snow Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-31",
+                "demand": 3,
+                "value_min": "TBD",
+                "value_max": null
               }
             ]
           },
           "{HB} 8 Bap": {
             "demand": 3,
-            "value_min": ">=5*{Bee Cub}+{Snow Cub}",
+            "value_min": "TBD",
             "value_max": null,
             "history": [
               {
@@ -43767,6 +43815,18 @@
                 "demand": 3,
                 "value_min": ">=5*{Bee Cub}+{Snow Cub}",
                 "value_max": null
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 3,
+                "value_min": ">=4*{Bee Cub}+{Snow Cub}",
+                "value_max": null
+              },
+              {
+                "date": "2026-12-31",
+                "demand": 3,
+                "value_min": "TBD",
+                "value_max": null
               }
             ]
           }
@@ -43811,8 +43871,8 @@
           },
           "4★ Pot": {
             "demand": 4,
-            "value_min": "7",
-            "value_max": "8",
+            "value_min": "5",
+            "value_max": "6",
             "history": [
               {
                 "date": "2026-03-26",
@@ -43879,6 +43939,12 @@
                 "demand": 4,
                 "value_min": "7",
                 "value_max": "8"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 4,
+                "value_min": "5",
+                "value_max": "6"
               }
             ]
           },
@@ -44447,7 +44513,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-25T20:52:59.647Z",
+      "last_updated": "2026-12-30T19:10:27.670Z",
       "stat_groups": {
         "Bee Movespeed + Super Crit Power (Full Waxed)": {
           "{HB} 1 Bms + {HB} 1 Scp": {
@@ -44749,9 +44815,9 @@
         },
         "Melody (Full Waxed)": {
           "{+Ability from wax} Melody": {
-            "demand": 2,
-            "value_min": "100",
-            "value_max": "110",
+            "demand": 5,
+            "value_min": "135",
+            "value_max": "145",
             "history": [
               {
                 "date": "2026-03-09",
@@ -44806,6 +44872,12 @@
                 "demand": 2,
                 "value_min": "100",
                 "value_max": "110"
+              },
+              {
+                "date": "2026-12-30",
+                "demand": 5,
+                "value_min": "135",
+                "value_max": "145"
               }
             ]
           }
