@@ -5974,10 +5974,10 @@
             "image": "/images/Ticket_Voucher.webp",
             "acronyms": "TV",
             "note": null,
-            "last_updated": "2026-12-30T03:06:13.532Z",
+            "last_updated": "2027-01-01T05:15:00.508Z",
             "demand": 4,
-            "value_min": "0.5",
-            "value_max": "0.6",
+            "value_min": "0.33",
+            "value_max": "0.4",
             "history": [
               {
                 "date": "2025-12-27",
@@ -6170,6 +6170,12 @@
                 "demand": 4,
                 "value_min": "0.5",
                 "value_max": "0.6"
+              },
+              {
+                "date": "2027-01-01",
+                "demand": 4,
+                "value_min": "0.33",
+                "value_max": "0.4"
               }
             ]
           }
@@ -44513,7 +44519,7 @@
       "acronyms": null,
       "is_beesmas": false,
       "note": null,
-      "last_updated": "2026-12-30T19:10:27.670Z",
+      "last_updated": "2027-01-01T02:28:08.781Z",
       "stat_groups": {
         "Bee Movespeed + Super Crit Power (Full Waxed)": {
           "{HB} 1 Bms + {HB} 1 Scp": {
@@ -44924,8 +44930,8 @@
         "Melody + Super Crit Power (Full Waxed)": {
           "{+Ability from wax} Melody + {HB} 1 Scp": {
             "demand": 3,
-            "value_min": "155",
-            "value_max": "160",
+            "value_min": "TBD",
+            "value_max": "TBD",
             "history": [
               {
                 "date": "2026-04-03",
@@ -44962,6 +44968,12 @@
                 "demand": 3,
                 "value_min": "155",
                 "value_max": "160"
+              },
+              {
+                "date": "2027-01-01",
+                "demand": 3,
+                "value_min": "TBD",
+                "value_max": "TBD"
               }
             ]
           },

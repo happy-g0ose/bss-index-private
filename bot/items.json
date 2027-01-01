@@ -2743,9 +2743,9 @@
     "name": "Ticket Voucher (TV)",
     "englishName": "Ticket Voucher",
     "category": "Ваучеры",
-    "value": 0.55,
-    "valueLow": 0.5,
-    "valueHigh": 0.6,
+    "value": 0.365,
+    "valueLow": 0.33,
+    "valueHigh": 0.4,
     "demand": "Высокий",
     "stability": "Падает",
     "glowColor": "rgba(16, 185, 129, 0.2)",
@@ -2785,7 +2785,8 @@
       0.85,
       0.75,
       0.75,
-      0.55
+      0.55,
+      0.365
     ],
     "image": "https://bssmvalues.com/images/Ticket_Voucher.webp",
     "historicalDates": [
@@ -2820,7 +2821,8 @@
       "2026-12-18",
       "2026-12-24",
       "2026-12-26",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "historicalDemand": [
       5,
@@ -2853,6 +2855,7 @@
       4,
       5,
       5,
+      4,
       4,
       4
     ]
@@ -21346,10 +21349,12 @@
         "rolls": [
           {
             "rollName": "{+Ability from wax} Melody + {HB} 1 Scp",
-            "valueLow": 155.0,
-            "valueHigh": 160.0,
-            "value": 157.5,
-            "demand": "Средний"
+            "valueLow": 0.0,
+            "valueHigh": 0.0,
+            "value": 0.0,
+            "demand": "Средний",
+            "valueText": "TBD",
+            "isFloor": false
           },
           {
             "rollName": "{+Ability from wax} Melody + {HB} 2 Scp",
