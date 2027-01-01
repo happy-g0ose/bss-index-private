@@ -1,0 +1,23 @@
+
+# Cache static assets aggressively
+/sticker-wall.js
+  Cache-Control: public, max-age=31536000, immutable
+/stickers/sheet.webp
+  Cache-Control: public, max-age=31536000, immutable
+/stickers/sheet.json
+  Cache-Control: public, max-age=31536000, immutable
+/stickers/files.json
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/favicon.ico
+  Cache-Control: public, max-age=31536000, immutable
+/logo*.png
+  Cache-Control: public, max-age=31536000, immutable
+/api/*
+  Cache-Control: public, max-age=300, must-revalidate
+/w/*
+  Cache-Control: public, max-age=31536000, immutable
+# HTML pages - short cache for freshness
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
